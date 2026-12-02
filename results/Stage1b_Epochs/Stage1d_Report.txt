@@ -1,0 +1,160 @@
+STAGE 1d - OSF/VAHID EPOCH STORE   2026-09-12 15:41:02
+group 1: 10129 trials, 44 subjects (max index 44), 44 names in sub_name_stim
+group 2: 13031 trials, 52 subjects (max index 52), 52 names in sub_name_stim
+group 3: 10742 trials, 48 subjects (max index 48), 48 names in sub_name_stim
+  d1.mat: 5000 trials x 56 ch x 385 samples
+  d2.mat: 5000 trials x 56 ch x 385 samples
+  d3.mat: 5000 trials x 56 ch x 385 samples
+  d4.mat: 5000 trials x 56 ch x 385 samples
+  d5.mat: 5000 trials x 56 ch x 385 samples
+  d6.mat: 5000 trials x 56 ch x 385 samples
+  d7.mat: 3902 trials x 56 ch x 385 samples
+  subject   1 (G1_01) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject   2 (G1_02) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject   3 (G1_03) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject   4 (G1_04) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject   5 (G1_05) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject   6 (G1_06) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject   7 (G1_07) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject   8 (G1_08) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject   9 (G1_09) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  10 (G1_10) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  11 (G1_11) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  12 (G1_12) label=0 subtype=0  trials total=120 rejected=  2 kept= 60
+  subject  13 (G1_13) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  14 (G1_14) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  15 (G1_15) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  16 (G1_16) label=0 subtype=0  trials total=115 rejected=  0 kept= 60
+  subject  17 (G1_17) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  18 (G1_18) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  19 (G1_19) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  20 (G1_20) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  21 (G1_21) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  22 (G1_22) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  23 (G1_23) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  24 (G1_24) label=0 subtype=0  trials total= 99 rejected=  0 kept= 60
+  subject  25 (G1_25) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  26 (G1_26) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  27 (G1_27) label=0 subtype=0  trials total= 79 rejected=  0 kept= 60
+  subject  28 (G1_28) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  29 (G1_29) label=0 subtype=0  trials total=102 rejected=  0 kept= 60
+  subject  30 (G1_30) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  31 (G1_31) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  32 (G1_32) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  33 (G1_33) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  34 (G1_34) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  35 (G1_35) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  36 (G1_36) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  37 (G1_37) label=0 subtype=0  trials total=120 rejected=  1 kept= 60
+  subject  38 (G1_38) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  39 (G1_39) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  40 (G1_40) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  41 (G1_41) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  42 (G1_42) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  43 (G1_43) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  44 (G1_44) label=0 subtype=0  trials total=120 rejected=  0 kept= 60
+  subject  45 (G2_01) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  46 (G2_02) label=1 subtype=1  trials total=120 rejected=  3 kept= 60
+  subject  47 (G2_03) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  48 (G2_04) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  49 (G2_05) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  50 (G2_06) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  51 (G2_07) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  52 (G2_08) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  53 (G2_09) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  54 (G2_10) label=1 subtype=1  trials total=120 rejected=  1 kept= 60
+  subject  55 (G2_11) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  56 (G2_12) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  57 (G2_13) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  58 (G2_14) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  59 (G2_15) label=1 subtype=1  trials total=120 rejected=  1 kept= 60
+  subject  60 (G2_16) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  61 (G2_17) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  62 (G2_18) label=1 subtype=1  trials total=120 rejected=  1 kept= 60
+  subject  63 (G2_19) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  64 (G2_20) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  65 (G2_21) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  66 (G2_22) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  67 (G2_23) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  68 (G2_24) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  69 (G2_25) label=1 subtype=1  trials total=120 rejected=  2 kept= 60
+  subject  70 (G2_26) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  71 (G2_27) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  72 (G2_28) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  73 (G2_29) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  74 (G2_30) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  75 (G2_31) label=1 subtype=1  trials total=120 rejected=  4 kept= 60
+  subject  76 (G2_32) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  77 (G2_33) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  78 (G2_34) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  79 (G2_35) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  80 (G2_36) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  81 (G2_37) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  82 (G2_38) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  83 (G2_39) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  84 (G2_40) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  85 (G2_41) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  86 (G2_42) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  87 (G2_43) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  88 (G2_44) label=1 subtype=1  trials total=120 rejected=  1 kept= 60
+  subject  89 (G2_45) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  90 (G2_46) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  91 (G2_47) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  92 (G2_48) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  93 (G2_49) label=1 subtype=1  trials total=120 rejected=  1 kept= 60
+  subject  94 (G2_50) label=1 subtype=1  trials total=120 rejected=  1 kept= 60
+  subject  95 (G2_51) label=1 subtype=1  trials total=120 rejected=  1 kept= 60
+  subject  96 (G2_52) label=1 subtype=1  trials total=120 rejected=  0 kept= 60
+  subject  97 (G3_01) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject  98 (G3_02) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject  99 (G3_03) label=1 subtype=2  trials total= 46 rejected=  0 kept= 46
+  subject 100 (G3_04) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 101 (G3_05) label=1 subtype=2  trials total=120 rejected=  1 kept= 60
+  subject 102 (G3_06) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 103 (G3_07) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 104 (G3_08) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 105 (G3_09) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 106 (G3_10) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 107 (G3_11) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 108 (G3_12) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 109 (G3_13) label=1 subtype=2  trials total=120 rejected=  1 kept= 60
+  subject 110 (G3_14) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 111 (G3_15) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 112 (G3_16) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 113 (G3_17) label=1 subtype=2  trials total=120 rejected=  1 kept= 60
+  subject 114 (G3_18) label=1 subtype=2  trials total=120 rejected=  3 kept= 60
+  subject 115 (G3_19) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 116 (G3_20) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 117 (G3_21) label=1 subtype=2  trials total=120 rejected=  1 kept= 60
+  subject 118 (G3_22) label=1 subtype=2  trials total=120 rejected=  1 kept= 60
+  subject 119 (G3_23) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 120 (G3_24) label=1 subtype=2  trials total=120 rejected=  1 kept= 60
+  subject 121 (G3_25) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 122 (G3_26) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 123 (G3_27) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 124 (G3_28) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 125 (G3_29) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 126 (G3_30) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 127 (G3_31) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 128 (G3_32) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 129 (G3_33) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 130 (G3_34) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 131 (G3_35) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 132 (G3_36) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 133 (G3_37) label=1 subtype=2  trials total=120 rejected=  2 kept= 60
+  subject 134 (G3_38) label=1 subtype=2  trials total= 51 rejected=  0 kept= 51
+  subject 135 (G3_39) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 136 (G3_40) label=1 subtype=2  trials total=120 rejected=  1 kept= 60
+  subject 137 (G3_41) label=1 subtype=2  trials total=120 rejected=  1 kept= 60
+  subject 138 (G3_42) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 139 (G3_43) label=1 subtype=2  trials total=120 rejected=  2 kept= 60
+  subject 140 (G3_44) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 141 (G3_45) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 142 (G3_46) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 143 (G3_47) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+  subject 144 (G3_48) label=1 subtype=2  trials total=120 rejected=  0 kept= 60
+
+D5 OSF: subjects=144 (ADHD 100 [ADD 52, ADHD-C 48] / HC 44) epochs=8617, 193 samples (1.51 s) x 56 channels
+saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage1b_Epochs\D5_OSF_epochs.mat
+
+DONE. Send Stage1d_Report.txt.

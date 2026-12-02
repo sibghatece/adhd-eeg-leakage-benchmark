@@ -1,0 +1,150 @@
+STAGE 1c - BALLADEER EPOCH STORE   2026-09-12 15:24:32
+demographics: 158 subjects | diagnosed yes 88, no 50, undetermined 20
+  UB0004  no           age=11 sex=0  dur= 304.9s  badCh=0  total=152 rejected= 30 kept= 60
+  UB0007  undetermined age=10 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 10 kept= 60
+  UB0020  no           age= 8 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 40 kept= 60
+  UB0021  yes          age=10 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  8 kept= 60
+  UB0022  no           age=10 sex=0  dur= 308.6s  badCh=0  total=154 rejected= 74 kept= 60
+  UB0023  yes          age= 9 sex=1  dur= 308.6s  badCh=0  total=154 rejected=107 kept= 47
+  UB0024  yes          age= 7 sex=1  dur= 305.1s  badCh=0  total=152 rejected= 11 kept= 60
+  UB0025  yes          age=17 sex=1  dur= 305.0s  badCh=1 (Cz)  total=152 rejected=  9 kept= 60
+  UB0026  yes          age=14 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  4 kept= 60
+  UB0027  no           age=18 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  9 kept= 60
+  UB0028  yes          age=10 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 51 kept= 60
+  UB0029  yes          age=10 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 40 kept= 60
+  UB0030  no           age=18 sex=1  dur= 305.1s  badCh=2 (Fz CP6)  total=152 rejected= 59 kept= 60
+  UB0031  no           age=18 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 12 kept= 60
+  UB0032  no           age=18 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  5 kept= 60
+  UB0033  no           age=18 sex=1  dur= 305.0s  badCh=1 (F4)  total=152 rejected= 17 kept= 60
+  UB0035  no           age=18 sex=1  dur= 305.0s  badCh=1 (F7)  total=152 rejected=  6 kept= 60
+  UB0036  no           age=18 sex=0  dur= 305.0s  badCh=0  total=152 rejected=  8 kept= 60
+  UB0037  no           age=18 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 18 kept= 60
+  UB0038  no           age=18 sex=1  dur= 308.6s  badCh=0  total=154 rejected= 59 kept= 60
+  UB0039  undetermined age=18 sex=1  dur= 305.1s  badCh=0  total=152 rejected=  8 kept= 60
+  UB0041  no           age=18 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 26 kept= 60
+  UB0042  no           age=18 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 27 kept= 60
+  UB0043  no           age=18 sex=0  dur= 305.1s  badCh=0  total=152 rejected= 81 kept= 60
+  UB0044  no           age=17 sex=1  dur= 308.6s  badCh=0  total=154 rejected= 53 kept= 60
+  UB0046  no           age=18 sex=0  dur= 308.6s  badCh=1 (CP6)  total=154 rejected= 19 kept= 60
+  UB0047  no           age=18 sex=1  dur= 308.5s  badCh=1 (Fpz)  total=154 rejected= 35 kept= 60
+  UB0049  undetermined age=18 sex=1  dur= 308.5s  badCh=0  total=154 rejected= 17 kept= 60
+  UB0051  no           age=13 sex=0  dur= 305.1s  badCh=1 (CP6)  total=152 rejected= 10 kept= 60
+  UB0052  no           age=11 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 13 kept= 60
+  UB0054  undetermined age=15 sex=0  dur= 308.5s  badCh=0  total=154 rejected= 97 kept= 57
+  UB0053  undetermined age=13 sex=0  dur= 305.0s  badCh=0  total=152 rejected=  5 kept= 60
+  UB0056  no           age=18 sex=0  dur= 308.5s  badCh=0  total=154 rejected= 36 kept= 60
+  UB0057  no           age=13 sex=0  dur= 308.8s  badCh=0  total=154 rejected=115 kept= 39
+  UB0058  undetermined age= 7 sex=1  dur= 308.5s  badCh=0  total=154 rejected=121 kept= 33
+  UB0059  undetermined age=13 sex=0  dur= 308.5s  badCh=0  total=154 rejected= 86 kept= 60
+  UB0060  yes          age=10 sex=0  dur= 308.6s  badCh=0  total=154 rejected= 30 kept= 60
+  UB0061  no           age=13 sex=0  dur= 308.6s  badCh=0  total=154 rejected=  2 kept= 60
+  UB0062  yes          age=16 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 13 kept= 60
+  UB0050  yes          age=12 sex=1  dur= 308.6s  badCh=0  total=154 rejected= 78 kept= 60
+  UB0064  no           age= 8 sex=1  dur= 304.9s  badCh=0  total=152 rejected= 53 kept= 60
+  UB0066  yes          age= 8 sex=0  dur= 307.1s  badCh=0  total=153 rejected= 74 kept= 60
+  UB0067  yes          age=15 sex=1  dur= 308.6s  badCh=0  total=154 rejected= 45 kept= 60
+  UB0068  yes          age= 6 sex=1  dur= 308.7s  badCh=0  total=154 rejected= 39 kept= 60
+  UB0069  yes          age= 9 sex=0  dur= 308.8s  badCh=0  total=154 rejected= 36 kept= 60
+  UB0070  yes          age=15 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  3 kept= 60
+  UB0072  no           age= 7 sex=1  dur= 308.5s  badCh=0  total=154 rejected=  7 kept= 60
+  UB0071  yes          age=11 sex=0  dur= 308.4s  badCh=0  total=154 rejected=  4 kept= 60
+  UB0073  yes          age=14 sex=1  dur= 305.0s  badCh=1 (T7)  total=152 rejected= 54 kept= 60
+  UB0074  yes          age=14 sex=1  dur= 305.1s  badCh=0  total=152 rejected= 36 kept= 60
+  UB0075  no           age= 9 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 81 kept= 60
+  UB0076  yes          age=11 sex=1  dur= 304.9s  badCh=0  total=152 rejected= 47 kept= 60
+  UB0077  yes          age=16 sex=0  dur= 305.1s  badCh=0  total=152 rejected=  8 kept= 60
+  UB0078  yes          age=14 sex=0  dur= 304.9s  badCh=1 (CP6)  total=152 rejected= 16 kept= 60
+  UB0063  undetermined age=12 sex=0  dur= 305.0s  badCh=0  total=152 rejected=  5 kept= 60
+  UB0080  no           age=16 sex=0  dur= 305.0s  badCh=1 (CP6)  total=152 rejected= 34 kept= 60
+  UB0079  no           age=13 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 20 kept= 60
+  UB0081  no           age= 9 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 22 kept= 60
+  UB0082  yes          age=11 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 43 kept= 60
+  UB0084  yes          age=16 sex=1  dur= 305.0s  badCh=1 (CP6)  total=152 rejected= 62 kept= 60
+  UB0085  yes          age= 7 sex=1  dur= 305.0s  badCh=1 (CP6)  total=152 rejected= 94 kept= 58
+  UB0086  yes          age=16 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 14 kept= 60
+  UB0087  yes          age=12 sex=1  dur= 305.0s  badCh=1 (CP6)  total=152 rejected=  7 kept= 60
+  UB0088  yes          age= 9 sex=1  dur= 305.0s  badCh=1 (CP6)  total=152 rejected= 64 kept= 60
+  UB0089  undetermined age=18 sex=0  dur= 305.0s  badCh=8 (AF7 Oz PO8 O2 O1 P7 P8 PO7)  total=152 rejected= 10 kept= 60
+  UB0090  no           age=17 sex=1  dur= 305.1s  badCh=0  total=152 rejected= 18 kept= 60
+  UB0091  yes          age=16 sex=1  dur= 305.0s  badCh=1 (C4)  total=152 rejected=  4 kept= 60
+  UB0092  yes          age=10 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 57 kept= 60
+  UB0093  undetermined age= 7 sex=1  dur= 305.0s  badCh=1 (CP6)  total=152 rejected= 15 kept= 60
+  UB0094  no           age=15 sex=1  dur= 305.1s  badCh=2 (Fp2 AF8)  total=152 rejected= 23 kept= 60
+  UB0095  yes          age=13 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 58 kept= 60
+  UB0096  yes          age=14 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 12 kept= 60
+  UB0097  yes          age= 7 sex=1  dur= 305.0s  badCh=2 (Fpz Fp2)  total=152 rejected= 28 kept= 60
+  UB0098  yes          age= 6 sex=1  dur= 305.0s  badCh=1 (CP6)  total=152 rejected= 51 kept= 60
+  UB0099  yes          age= 8 sex=1  dur= 305.0s  badCh=1 (CP6)  total=152 rejected=109 kept= 43
+  UB0100  yes          age=11 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 23 kept= 60
+  UB0101  undetermined age= 7 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 37 kept= 60
+  UB0102  yes          age=11 sex=1  dur= 305.1s  badCh=4 (C4 CP6 Cz Pz)  total=152 rejected=127 kept= 25
+  UB0103  yes          age= 9 sex=0  dur= 305.1s  badCh=0  total=152 rejected=  5 kept= 60
+  UB0105  undetermined age=13 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 78 kept= 60
+  UB0106  yes          age=18 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 27 kept= 60
+  UB0107  yes          age=11 sex=0  dur= 305.0s  badCh=2 (CP6 O2)  total=152 rejected=137 kept= 15
+  UB0109  no           age=17 sex=0  dur= 305.0s  badCh=1 (P8)  total=152 rejected= 16 kept= 60
+  UB0110  no           age=13 sex=1  dur= 305.0s  badCh=1 (Fpz)  total=152 rejected= 91 kept= 60
+  UB0111  yes          age=13 sex=1  dur= 305.0s  badCh=1 (Pz)  total=152 rejected= 77 kept= 60
+  UB0113  no           age= 8 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 33 kept= 60
+  UB0114  undetermined age= 6 sex=1  dur= 305.0s  badCh=0  total=152 rejected=109 kept= 43
+  UB0115  yes          age=12 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 12 kept= 60
+  UB0116  yes          age=12 sex=0  dur= 305.0s  badCh=1 (CP6)  total=152 rejected= 36 kept= 60
+  UB0117  no           age= 9 sex=1  dur= 305.0s  badCh=1 (P3)  total=152 rejected= 42 kept= 60
+  UB0118  yes          age=10 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  8 kept= 60
+  UB0119  yes          age=12 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 21 kept= 60
+  UB0120  yes          age=12 sex=1  dur= 305.0s  badCh=0  total=152 rejected=117 kept= 35
+  UB0121  yes          age=12 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 42 kept= 60
+  UB0122  no           age= 8 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 91 kept= 60
+  UB0123  undetermined age=18 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 49 kept= 60
+  UB0124  yes          age= 9 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 45 kept= 60
+  UB0125  yes          age=17 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  5 kept= 60
+  UB0126  undetermined age=12 sex=0  dur= 305.0s  badCh=1 (Oz)  total=152 rejected=  8 kept= 60
+  UB0127  yes          age= 8 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 58 kept= 60
+  UB0128  yes          age= 9 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 20 kept= 60
+  UB0129  yes          age= 9 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  7 kept= 60
+  UB0131  no           age= 8 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 24 kept= 60
+  UB0132  yes          age= 9 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 25 kept= 60
+  UB0133  no           age=11 sex=1  dur= 305.0s  badCh=1 (CP6)  total=152 rejected= 18 kept= 60
+  UB0134  yes          age=15 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  4 kept= 60
+  UB0136  yes          age=14 sex=1  dur= 305.0s  badCh=1 (P8)  total=152 rejected= 73 kept= 60
+  UB0137  yes          age=11 sex=1  dur= 305.0s  badCh=1 (Fpz)  total=152 rejected=  6 kept= 60
+  UB0138  yes          age=15 sex=1  dur= 305.1s  badCh=0  total=152 rejected= 54 kept= 60
+  UB0139  yes          age=12 sex=1  dur= 305.0s  badCh=0  total=152 rejected=117 kept= 35
+  UB0140  yes          age=14 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 50 kept= 60
+  UB0141  yes          age=12 sex=0  dur= 305.0s  badCh=1 (O2)  total=152 rejected= 81 kept= 60
+  UB0142  yes          age= 9 sex=0  dur= 305.1s  badCh=0  total=152 rejected=  5 kept= 60
+  UB0143  yes          age=10 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 10 kept= 60
+  UB0144  yes          age=13 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 46 kept= 60
+  UB0146  no           age= 7 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  1 kept= 60
+  UB0147  no           age= 7 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 50 kept= 60
+  UB0148  yes          age= 8 sex=0  dur= 305.0s  badCh=1 (CP6)  total=152 rejected=117 kept= 35
+  UB0149  no           age=13 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 20 kept= 60
+  UB0150  yes          age=17 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 24 kept= 60
+  UB0152  yes          age=11 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 29 kept= 60
+  UB0155  no           age= 8 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  2 kept= 60
+  UB0158  undetermined age= 8 sex=1  dur= 305.0s  badCh=1 (AF8)  total=152 rejected= 29 kept= 60
+  UB0157  yes          age= 8 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 10 kept= 60
+  UB0159  yes          age=10 sex=1  dur= 305.0s  badCh=0  total=152 rejected=130 kept= 22
+  UB0160  yes          age=12 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 53 kept= 60
+  UB0161  yes          age=12 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 55 kept= 60
+  UB0162  yes          age= 8 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 34 kept= 60
+  UB0156  no           age= 6 sex=0  dur= 305.0s  badCh=1 (CP6)  total=152 rejected= 72 kept= 60
+  UB0164  yes          age=15 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  4 kept= 60
+  UB0165  yes          age= 8 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 35 kept= 60
+  UB0166  yes          age= 9 sex=1  dur= 305.0s  badCh=0  total=152 rejected=  3 kept= 60
+  UB0167  yes          age=12 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 39 kept= 60
+  UB0168  yes          age= 7 sex=0  dur= 305.1s  badCh=3 (C4 Cz Pz)  total=152 rejected= 84 kept= 60
+  UB0170  yes          age=10 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 51 kept= 60
+  UB0171  undetermined age=17 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 22 kept= 60
+  UB0173  yes          age= 7 sex=1  dur= 305.1s  badCh=0  total=152 rejected=  9 kept= 60
+  UB0174  yes          age=13 sex=1  dur= 305.0s  badCh=0  total=152 rejected= 13 kept= 60
+  UB0175  yes          age=15 sex=1  dur= 305.0s  badCh=2 (Fz CP6)  total=152 rejected= 33 kept= 60
+  UB0176  yes          age=14 sex=0  dur= 305.0s  badCh=0  total=152 rejected= 20 kept= 60
+timestamp-derived sampling rate across files: median 500.1 Hz (min 500.0, max 500.1); nominal 500 Hz used
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage1b_Epochs\D4_BALLADEER_epochs.mat  (X: 7134 x 256 x 29)
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage1b_Epochs\D4u_BALLADEER_undetermined_epochs.mat  (X: 973 x 256 x 29)
+
+D4 BALLADEER: subjects=123 (ADHD 80 / HC 43) epochs=7134 | ADHD mean age 11.5 male 72% | HC mean age 13.4 male 56%
+Undetermined store: 17 subjects
+
+DONE. Send Stage1c_Report.txt.
