@@ -1,0 +1,42 @@
+STAGE 5 - TDBRAIN METADATA CHECK   2026-09-12 06:46:35
+Store: 233 subjects (ADHD 56, HC 177)
+Reading MDD: 120 candidates
+  MDD loaded: 120
+Reading OCD: 36 candidates
+  OCD loaded: 36
+Reading INSOMNIA: 30 candidates
+  INSOMNIA loaded: 30
+
+=== Global log power 1-30 Hz by group (mean +/- sd, n)
+  HC         4.698 +/- 0.596  (n=177, age 40.3, male 42%)
+  ADHD       4.297 +/- 0.538  (n= 56, age 34.5, male 57%)
+  MDD        4.351 +/- 0.545  (n=120, age 43.2, male 51%)
+  OCD        4.270 +/- 0.475  (n= 36, age 33.7, male 64%)
+  INSOMNIA   4.169 +/- 0.624  (n= 30, age 49.2, male 30%)
+
+=== Within ADHD: study membership
+  ADHD in ADHD_NF study: n=40, other ADHD: n=16
+  ADHD(ADHD_NF) vs ADHD(other)     n= 40/ 16  diff=-0.245  d=-0.50  AUC=0.353  t=-1.82  p=7.65e-02
+  ADHD(ADHD_NF) vs HC              n= 40/177  diff=-0.471  d=-0.80  AUC=0.289  t=-4.65  p=1.91e-05
+  ADHD(other)   vs HC              n= 16/177  diff=-0.226  d=-0.45  AUC=0.387  t=-2.08  p=4.94e-02
+  ADHD(all)     vs HC              n= 56/177  diff=-0.401  d=-0.71  AUC=0.317  t=-4.73  p=7.17e-06
+
+=== Other clinical groups vs HC (if these match ADHD vs HC, the effect is clinic-vs-healthy)
+  MDD      vs HC                   n=120/177  diff=-0.348  d=-0.61  AUC=0.342  t=-5.19  p=4.13e-07
+  OCD      vs HC                   n= 36/177  diff=-0.428  d=-0.79  AUC=0.297  t=-4.71  p=1.54e-05
+  INSOMNIA vs HC                   n= 30/177  diff=-0.530  d=-0.87  AUC=0.282  t=-4.32  p=1.05e-04
+  ADHD vs MDD                      n= 56/120  diff=-0.054  d=-0.10  AUC=0.479  t=-0.61  p=5.41e-01
+  ADHD vs OCD                      n= 56/ 36  diff=+0.027  d=+0.05  AUC=0.520  t=+0.25  p=8.02e-01
+  ADHD vs INSOMNIA                 n= 56/ 30  diff=+0.128  d=+0.22  AUC=0.560  t=+0.95  p=3.45e-01
+
+=== HC by Dataset column (are the healthy controls from one study?)
+  HC dataset "nan": n=177
+
+=== Season / time of day within groups (one-way ANOVA p on global log power)
+  HC    season p = 0.466  (fall 4.78 (n=57), spring 4.55 (n=20), summer 4.77 (n=40), winter 4.68 (n=35))
+  HC    time   p = 0.077  (afternoon 4.83 (n=101), morning 4.62 (n=31))
+  ADHD  season p = 0.612  (fall 4.22 (n=15), spring 4.24 (n=12), summer 4.47 (n=14), winter 4.26 (n=15))
+
+=== Age and sex vs global log power (all subjects): r_age = -0.142 (p=0.004), male-female d = -0.23
+
+DONE. Send Stage5_Report.txt and Stage5_groups.png.
