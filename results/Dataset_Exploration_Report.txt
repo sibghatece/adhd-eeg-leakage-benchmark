@@ -1,0 +1,1154 @@
+==========================================================================
+ADHD THREE-DATASET DEEP EXPLORATION REPORT
+Root   : C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper
+Date   : 2026-09-11 20:21:38
+MATLAB : 23.2.0.2409890 (R2023b) Update 3
+==========================================================================
+
+[1] Collecting inventory (this can take a minute on large folders)...
+    Folders : 4097
+    Files   : 9270
+    Total   : 19.64 GB
+
+    Files by extension:
+      .bdf           2940 files     19550.44 MB
+      .ced              1 files         0.00 MB
+      .docx             1 files         0.01 MB
+      .json          3101 files         0.92 MB
+      .m                1 files         0.03 MB
+      .mat            125 files        85.83 MB
+      .tsv           3100 files         4.27 MB
+      .xlsx             1 files         0.60 MB
+
+    Top-level folders (dataset candidates):
+      Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)    123 files        33.12 MB
+      Dataset2_TDBRAIN_Dataset_V3_1_Encr              9216 files     19556.95 MB
+      Dataset3_MENDELEY_DATA_EEG_ADHD_GCPDS              4 files        52.72 MB
+    Loose files directly in ROOT: 1
+
+    Empty folders:
+      (none)
+
+    Archives present (need extracting before use):
+      (none)
+
+    File names with spaces / special / non-ASCII characters: 0
+
+[2] FOLDER TREE (max 40 entries shown per folder)
+--------------------------------------------------------------------------
+[DIR] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)   (123 files, 33.1 MB)
+    [DIR] ADHD_part1   (30 files, 9.2 MB)
+        [DIR] ADHD_part1   (30 files, 9.2 MB)
+                  v10p.mat   (0.30 MB)
+                  v12p.mat   (0.28 MB)
+                  v14p.mat   (0.29 MB)
+                  v15p.mat   (0.62 MB)
+                  v173.mat   (0.28 MB)
+                  v18p.mat   (0.35 MB)
+                  v19p.mat   (0.29 MB)
+                  v1p.mat   (0.18 MB)
+                  v20p.mat   (0.45 MB)
+                  v21p.mat   (0.21 MB)
+                  v22p.mat   (0.18 MB)
+                  v24p.mat   (0.31 MB)
+                  v25p.mat   (0.14 MB)
+                  v27p.mat   (0.42 MB)
+                  v28p.mat   (0.41 MB)
+                  v29p.mat   (0.34 MB)
+                  v30p.mat   (0.28 MB)
+                  v31p.mat   (0.15 MB)
+                  v32p.mat   (0.32 MB)
+                  v33p.mat   (0.59 MB)
+                  v34p.mat   (0.38 MB)
+                  v35p.mat   (0.19 MB)
+                  v36p.mat   (0.24 MB)
+                  v37p.mat   (0.11 MB)
+                  v38p.mat   (0.33 MB)
+                  v39p.mat   (0.34 MB)
+                  v3p.mat   (0.39 MB)
+                  v40p.mat   (0.26 MB)
+                  v6p.mat   (0.29 MB)
+                  v8p.mat   (0.23 MB)
+    [DIR] ADHD_part2   (31 files, 8.3 MB)
+        [DIR] ADHD_part2   (31 files, 8.3 MB)
+                  v177.mat   (0.34 MB)
+                  v179.mat   (0.23 MB)
+                  v181.mat   (0.12 MB)
+                  v183.mat   (0.22 MB)
+                  v190.mat   (0.33 MB)
+                  v196.mat   (0.15 MB)
+                  v198.mat   (0.32 MB)
+                  v200.mat   (0.15 MB)
+                  v204.mat   (0.25 MB)
+                  v206.mat   (0.26 MB)
+                  v209.mat   (0.38 MB)
+                  v213.mat   (0.14 MB)
+                  v215.mat   (0.25 MB)
+                  v219.mat   (0.55 MB)
+                  v227.mat   (0.28 MB)
+                  v231.mat   (0.23 MB)
+                  v234.mat   (0.37 MB)
+                  v236.mat   (0.16 MB)
+                  v238.mat   (0.11 MB)
+                  v244.mat   (0.73 MB)
+                  v246.mat   (0.31 MB)
+                  v250.mat   (0.23 MB)
+                  v254.mat   (0.13 MB)
+                  v263.mat   (0.25 MB)
+                  v265.mat   (0.35 MB)
+                  v270.mat   (0.29 MB)
+                  v274.mat   (0.20 MB)
+                  v279.mat   (0.24 MB)
+                  v284.mat   (0.26 MB)
+                  v286.mat   (0.15 MB)
+                  v288.mat   (0.37 MB)
+    [DIR] Channel_Labels   (1 files, 0.0 MB)
+              Channel_Labels.docx   (0.01 MB)
+    [DIR] Control_part1   (30 files, 7.3 MB)
+        [DIR] Control_part1   (30 files, 7.3 MB)
+                  v107.mat   (0.29 MB)
+                  v108.mat   (0.24 MB)
+                  v109.mat   (0.28 MB)
+                  v110.mat   (0.37 MB)
+                  v111.mat   (0.33 MB)
+                  v112.mat   (0.20 MB)
+                  v113.mat   (0.22 MB)
+                  v114.mat   (0.24 MB)
+                  v115.mat   (0.23 MB)
+                  v116.mat   (0.27 MB)
+                  v41p.mat   (0.17 MB)
+                  v42p.mat   (0.43 MB)
+                  v43p.mat   (0.31 MB)
+                  v44p.mat   (0.15 MB)
+                  v45p.mat   (0.13 MB)
+                  v46p.mat   (0.15 MB)
+                  v47p.mat   (0.18 MB)
+                  v48p.mat   (0.25 MB)
+                  v49p.mat   (0.24 MB)
+                  v50p.mat   (0.23 MB)
+                  v51p.mat   (0.11 MB)
+                  v52p.mat   (0.21 MB)
+                  v53p.mat   (0.31 MB)
+                  v54p.mat   (0.31 MB)
+                  v55p.mat   (0.29 MB)
+                  v56p.mat   (0.23 MB)
+                  v57p.mat   (0.32 MB)
+                  v58p.mat   (0.20 MB)
+                  v59p.mat   (0.22 MB)
+                  v60p.mat   (0.21 MB)
+    [DIR] Control_part2   (30 files, 8.3 MB)
+        [DIR] Control_part2   (30 files, 8.3 MB)
+                  v117.mat   (0.38 MB)
+                  v118.mat   (0.20 MB)
+                  v120.mat   (0.19 MB)
+                  v121.mat   (0.23 MB)
+                  v123.mat   (0.23 MB)
+                  v125.mat   (0.15 MB)
+                  v127.mat   (0.17 MB)
+                  v129.mat   (0.13 MB)
+                  v131.mat   (0.19 MB)
+                  v133.mat   (0.16 MB)
+                  v134.mat   (0.17 MB)
+                  v138.mat   (0.23 MB)
+                  v140.mat   (0.21 MB)
+                  v143.mat   (0.22 MB)
+                  v147.mat   (0.19 MB)
+                  v149.mat   (0.23 MB)
+                  v151.mat   (0.39 MB)
+                  v297.mat   (0.28 MB)
+                  v298.mat   (0.31 MB)
+                  v299.mat   (0.35 MB)
+                  v300.mat   (0.46 MB)
+                  v302.mat   (0.39 MB)
+                  v303.mat   (0.32 MB)
+                  v304.mat   (0.31 MB)
+                  v305.mat   (0.53 MB)
+                  v306.mat   (0.24 MB)
+                  v307.mat   (0.34 MB)
+                  v308.mat   (0.27 MB)
+                  v309.mat   (0.58 MB)
+                  v310.mat   (0.25 MB)
+    [DIR] Standard-10-20-Cap19new   (1 files, 0.0 MB)
+              Standard-10-20-Cap19new.ced   (0.00 MB)
+[DIR] Dataset2_TDBRAIN_Dataset_V3_1_Encr   (9216 files, 19556.9 MB)
+    [DIR] TDBRAIN_Dataset_V3_1   (9215 files, 19556.4 MB)
+        [1300 sibling folders like "sub-87957837" ... "sub-88079017" - showing first 3]
+        [DIR] sub-87957837   (11 files, 24.0 MB)
+            [DIR] ses-1   (10 files, 24.0 MB)
+                [DIR] eeg   (9 files, 24.0 MB)
+                          .DS_Store   (0.01 MB)
+                          sub-87957837_ses-1_task-oddball_channels.tsv   (0.00 MB)
+                          sub-87957837_ses-1_task-oddball_eeg.bdf   (17.94 MB)
+                          sub-87957837_ses-1_task-oddball_eeg.json   (0.00 MB)
+                          sub-87957837_ses-1_task-oddball_events.json   (0.00 MB)
+                          sub-87957837_ses-1_task-oddball_events.tsv   (0.02 MB)
+                          sub-87957837_ses-1_task-restEC_channels.tsv   (0.00 MB)
+                          sub-87957837_ses-1_task-restEC_eeg.bdf   (6.00 MB)
+                          sub-87957837_ses-1_task-restEC_eeg.json   (0.00 MB)
+                      .DS_Store   (0.01 MB)
+                  .DS_Store   (0.01 MB)
+        [DIR] sub-87957881   (8 files, 24.0 MB)
+            [DIR] ses-1   (7 files, 23.9 MB)
+                [DIR] eeg   (6 files, 23.9 MB)
+                          sub-87957881_ses-1_task-oddball_channels.tsv   (0.00 MB)
+                          sub-87957881_ses-1_task-oddball_eeg.bdf   (17.94 MB)
+                          sub-87957881_ses-1_task-oddball_eeg.json   (0.00 MB)
+                          sub-87957881_ses-1_task-restEC_channels.tsv   (0.00 MB)
+                          sub-87957881_ses-1_task-restEC_eeg.bdf   (6.00 MB)
+                          sub-87957881_ses-1_task-restEC_eeg.json   (0.00 MB)
+                      .DS_Store   (0.01 MB)
+                  .DS_Store   (0.01 MB)
+        [DIR] sub-87957969   (10 files, 24.0 MB)
+            [DIR] ses-1   (9 files, 24.0 MB)
+                [DIR] eeg   (8 files, 24.0 MB)
+                          sub-87957969_ses-1_task-oddball_channels.tsv   (0.00 MB)
+                          sub-87957969_ses-1_task-oddball_eeg.bdf   (17.94 MB)
+                          sub-87957969_ses-1_task-oddball_eeg.json   (0.00 MB)
+                          sub-87957969_ses-1_task-oddball_events.json   (0.00 MB)
+                          sub-87957969_ses-1_task-oddball_events.tsv   (0.02 MB)
+                          sub-87957969_ses-1_task-restEC_channels.tsv   (0.00 MB)
+                          sub-87957969_ses-1_task-restEC_eeg.bdf   (6.00 MB)
+                          sub-87957969_ses-1_task-restEC_eeg.json   (0.00 MB)
+                      .DS_Store   (0.01 MB)
+                  .DS_Store   (0.01 MB)
+              .DS_Store   (0.26 MB)
+              dataset_description.json   (0.00 MB)
+          TDBRAIN_participants_V3.xlsx   (0.60 MB)
+[DIR] Dataset3_MENDELEY_DATA_EEG_ADHD_GCPDS   (4 files, 52.7 MB)
+    [DIR] MENDELEY_DATA_EEG_ADHD_GCPDS   (4 files, 52.7 MB)
+              FADHD.mat   (7.16 MB)
+              FC.mat   (8.51 MB)
+              MADHD.mat   (18.20 MB)
+              MC.mat   (18.86 MB)
+      explore_adhd_datasets.m   (0.03 MB)
+
+[3] FILE-BY-FILE INSPECTION
+--------------------------------------------------------------------------
+    Folder "Dataset2_TDBRAIN_Dataset_V3_1_Encr" has 9142 files -> sampling 6 per extension (all .mat .xlsx .xls .docx .ced .m opened).
+
+--- [1/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v10p.mat   (0.30 MB)
+    Variables (1):
+      v10p                      double     [14304 19]                   2.17 MB
+      v10p : double 14304x19  min=-2208 max=4802 mean=149.7 std=163.8  NaN=0 Inf=0  [integer-valued]
+
+--- [2/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v12p.mat   (0.28 MB)
+    Variables (1):
+      v12p                      double     [17604 19]                   2.68 MB
+      v12p : double 17604x19  min=-2891 max=2408 mean=152.6 std=280.4  NaN=0 Inf=0  [integer-valued]
+
+--- [3/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v14p.mat   (0.29 MB)
+    Variables (1):
+      v14p                      double     [17562 19]                   2.67 MB
+      v14p : double 17562x19  min=-2976 max=3711 mean=151.8 std=299.7  NaN=0 Inf=0  [integer-valued]
+
+--- [4/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v15p.mat   (0.62 MB)
+    Variables (1):
+      v15p                      double     [43252 19]                   6.57 MB
+      v15p : double 43252x19  min=-3774 max=4248 mean=144.8 std=206.2  NaN=0 Inf=0  [integer-valued]
+
+--- [5/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v173.mat   (0.28 MB)
+    Variables (1):
+      v173                      double     [24241 19]                   3.68 MB
+      v173 : double 24241x19  min=-1713 max=2260 mean=140.3 std=127.8  NaN=0 Inf=0  [integer-valued]
+
+--- [6/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v18p.mat   (0.35 MB)
+    Variables (1):
+      v18p                      double     [25003 19]                   3.80 MB
+      v18p : double 25003x19  min=-3921 max=4432 mean=142.3 std=256.4  NaN=0 Inf=0  [integer-valued]
+
+--- [7/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v19p.mat   (0.29 MB)
+    Variables (1):
+      v19p                      double     [23063 19]                   3.51 MB
+      v19p : double 23063x19  min=-2375 max=2849 mean=146.7 std=221.6  NaN=0 Inf=0  [integer-valued]
+
+--- [8/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v1p.mat   (0.18 MB)
+    Variables (1):
+      v1p                       double     [12258 19]                   1.86 MB
+      v1p : double 12258x19  min=-3921 max=4211 mean=146.9 std=264  NaN=0 Inf=0  [integer-valued]
+
+--- [9/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v20p.mat   (0.45 MB)
+    Variables (1):
+      v20p                      double     [35328 19]                   5.37 MB
+      v20p : double 35328x19  min=-3111 max=3843 mean=146.4 std=178  NaN=0 Inf=0  [integer-valued]
+
+--- [10/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v21p.mat   (0.21 MB)
+    Variables (1):
+      v21p                      double     [16574 19]                   2.52 MB
+      v21p : double 16574x19  min=-3443 max=2776 mean=146.5 std=173.2  NaN=0 Inf=0  [integer-valued]
+
+--- [11/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v22p.mat   (0.18 MB)
+    Variables (1):
+      v22p                      double     [12100 19]                   1.84 MB
+      v22p : double 12100x19  min=-1.324e+04 max=1.381e+04 mean=147.2 std=225.7  NaN=0 Inf=0  [integer-valued]
+
+--- [12/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v24p.mat   (0.31 MB)
+    Variables (1):
+      v24p                      double     [16385 19]                   2.49 MB
+      v24p : double 16385x19  min=-2765 max=4098 mean=140.4 std=170.4  NaN=0 Inf=0  [integer-valued]
+
+--- [13/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v25p.mat   (0.14 MB)
+    Variables (1):
+      v25p                      double     [9894 19]                    1.50 MB
+      v25p : double 9894x19  min=-3811 max=3328 mean=143.4 std=261.7  NaN=0 Inf=0  [integer-valued]
+
+--- [14/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v27p.mat   (0.42 MB)
+    Variables (1):
+      v27p                      double     [28880 19]                   4.39 MB
+      v27p : double 28880x19  min=-3958 max=4284 mean=144.4 std=257.5  NaN=0 Inf=0  [integer-valued]
+
+--- [15/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v28p.mat   (0.41 MB)
+    Variables (1):
+      v28p                      double     [27612 19]                   4.20 MB
+      v28p : double 27612x19  min=-3075 max=2444 mean=143.8 std=192.6  NaN=0 Inf=0  [integer-valued]
+
+--- [16/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v29p.mat   (0.34 MB)
+    Variables (1):
+      v29p                      double     [24193 19]                   3.68 MB
+      v29p : double 24193x19  min=-3921 max=3289 mean=143.5 std=297.9  NaN=0 Inf=0  [integer-valued]
+
+--- [17/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v30p.mat   (0.28 MB)
+    Variables (1):
+      v30p                      double     [21663 19]                   3.29 MB
+      v30p : double 21663x19  min=-2800 max=2444 mean=142.6 std=208.6  NaN=0 Inf=0  [integer-valued]
+
+--- [18/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v31p.mat   (0.15 MB)
+    Variables (1):
+      v31p                      double     [11679 19]                   1.78 MB
+      v31p : double 11679x19  min=-1161 max=1672 mean=142.3 std=148.6  NaN=0 Inf=0  [integer-valued]
+
+--- [19/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v32p.mat   (0.32 MB)
+    Variables (1):
+      v32p                      double     [18049 19]                   2.74 MB
+      v32p : double 18049x19  min=-3921 max=5020 mean=140.6 std=161.5  NaN=0 Inf=0  [integer-valued]
+
+--- [20/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v33p.mat   (0.59 MB)
+    Variables (1):
+      v33p                      double     [29217 19]                   4.44 MB
+      v33p : double 29217x19  min=-3958 max=5020 mean=129.3 std=200.8  NaN=0 Inf=0  [integer-valued]
+
+--- [21/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v34p.mat   (0.38 MB)
+    Variables (1):
+      v34p                      double     [19555 19]                   2.97 MB
+      v34p : double 19555x19  min=-2228 max=5020 mean=130.3 std=181.9  NaN=0 Inf=0  [integer-valued]
+
+--- [22/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v35p.mat   (0.19 MB)
+    Variables (1):
+      v35p                      double     [15305 19]                   2.33 MB
+      v35p : double 15305x19  min=-1161 max=1193 mean=134.7 std=144.9  NaN=0 Inf=0  [integer-valued]
+
+--- [23/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v36p.mat   (0.24 MB)
+    Variables (1):
+      v36p                      double     [17401 19]                   2.64 MB
+      v36p : double 17401x19  min=-3774 max=2260 mean=131.5 std=205.9  NaN=0 Inf=0  [integer-valued]
+
+--- [24/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v37p.mat   (0.11 MB)
+    Variables (1):
+      v37p                      double     [9286 19]                    1.41 MB
+      v37p : double 9286x19  min=-3958 max=2040 mean=131.1 std=151.6  NaN=0 Inf=0  [integer-valued]
+
+--- [25/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v38p.mat   (0.33 MB)
+    Variables (1):
+      v38p                      double     [24695 19]                   3.75 MB
+      v38p : double 24695x19  min=-3774 max=5064 mean=138.1 std=287.1  NaN=0 Inf=0  [integer-valued]
+
+--- [26/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v39p.mat   (0.34 MB)
+    Variables (1):
+      v39p                      double     [18177 19]                   2.76 MB
+      v39p : double 18177x19  min=-2155 max=4802 mean=143 std=185.4  NaN=0 Inf=0  [integer-valued]
+
+--- [27/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v3p.mat   (0.39 MB)
+    Variables (1):
+      v3p                       double     [33570 19]                   5.10 MB
+      v3p : double 33570x19  min=-1357 max=2444 mean=134.8 std=154.7  NaN=0 Inf=0  [integer-valued]
+
+--- [28/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v40p.mat   (0.26 MB)
+    Variables (1):
+      v40p                      double     [20097 19]                   3.05 MB
+      v40p : double 20097x19  min=-3663 max=2996 mean=144.9 std=239.4  NaN=0 Inf=0  [integer-valued]
+
+--- [29/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v6p.mat   (0.29 MB)
+    Variables (1):
+      v6p                       double     [17561 19]                   2.67 MB
+      v6p : double 17561x19  min=-1.324e+04 max=1.381e+04 mean=146.9 std=278.1  NaN=0 Inf=0  [integer-valued]
+
+--- [30/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part1\ADHD_part1\v8p.mat   (0.23 MB)
+    Variables (1):
+      v8p                       double     [15776 19]                   2.40 MB
+      v8p : double 15776x19  min=-1934 max=2479 mean=139.8 std=235.1  NaN=0 Inf=0  [integer-valued]
+
+--- [31/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v177.mat   (0.34 MB)
+    Variables (1):
+      v177                      double     [16697 19]                   2.54 MB
+      v177 : double 16697x19  min=-3921 max=5020 mean=143.3 std=200.3  NaN=0 Inf=0  [integer-valued]
+
+--- [32/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v179.mat   (0.23 MB)
+    Variables (1):
+      v179                      double     [12673 19]                   1.93 MB
+      v179 : double 12673x19  min=-2155 max=2076 mean=141.9 std=129.9  NaN=0 Inf=0  [integer-valued]
+
+--- [33/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v181.mat   (0.12 MB)
+    Variables (1):
+      v181                      double     [10668 19]                   1.62 MB
+      v181 : double 10668x19  min=-3295 max=2003 mean=141.8 std=158.1  NaN=0 Inf=0  [integer-valued]
+
+--- [34/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v183.mat   (0.22 MB)
+    Variables (1):
+      v183                      double     [18591 19]                   2.83 MB
+      v183 : double 18591x19  min=-3479 max=3475 mean=142.2 std=186.9  NaN=0 Inf=0  [integer-valued]
+
+--- [35/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v190.mat   (0.33 MB)
+    Variables (1):
+      v190                      double     [15465 19]                   2.35 MB
+      v190 : double 15465x19  min=-2007 max=2187 mean=143.6 std=190.5  NaN=0 Inf=0  [integer-valued]
+
+--- [36/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v196.mat   (0.15 MB)
+    Variables (1):
+      v196                      double     [13395 19]                   2.04 MB
+      v196 : double 13395x19  min=-970 max=1458 mean=143.2 std=124.4  NaN=0 Inf=0  [integer-valued]
+
+--- [37/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v198.mat   (0.32 MB)
+    Variables (1):
+      v198                      double     [19621 19]                   2.98 MB
+      v198 : double 19621x19  min=-2160 max=5020 mean=143.2 std=122.8  NaN=0 Inf=0  [integer-valued]
+
+--- [38/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v200.mat   (0.15 MB)
+    Variables (1):
+      v200                      double     [12739 19]                   1.94 MB
+      v200 : double 12739x19  min=-2302 max=4802 mean=142.9 std=147.3  NaN=0 Inf=0  [integer-valued]
+
+--- [39/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v204.mat   (0.25 MB)
+    Variables (1):
+      v204                      double     [20456 19]                   3.11 MB
+      v204 : double 20456x19  min=-3786 max=2268 mean=144.2 std=167  NaN=0 Inf=0  [integer-valued]
+
+--- [40/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v206.mat   (0.26 MB)
+    Variables (1):
+      v206                      double     [20173 19]                   3.07 MB
+      v206 : double 20173x19  min=-2964 max=3475 mean=143.6 std=137.8  NaN=0 Inf=0  [integer-valued]
+
+--- [41/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v209.mat   (0.38 MB)
+    Variables (1):
+      v209                      double     [30273 19]                   4.60 MB
+      v209 : double 30273x19  min=-3921 max=4689 mean=143.8 std=224.4  NaN=0 Inf=0  [integer-valued]
+
+--- [42/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v213.mat   (0.14 MB)
+    Variables (1):
+      v213                      double     [12353 19]                   1.88 MB
+      v213 : double 12353x19  min=-1124 max=1782 mean=141.2 std=144.4  NaN=0 Inf=0  [integer-valued]
+
+--- [43/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v215.mat   (0.25 MB)
+    Variables (1):
+      v215                      double     [21372 19]                   3.25 MB
+      v215 : double 21372x19  min=-1455 max=4802 mean=140.8 std=127.5  NaN=0 Inf=0  [integer-valued]
+
+--- [44/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v219.mat   (0.55 MB)
+    Variables (1):
+      v219                      double     [27157 19]                   4.13 MB
+      v219 : double 27157x19  min=-2064 max=5020 mean=141.6 std=158.3  NaN=0 Inf=0  [integer-valued]
+
+--- [45/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v227.mat   (0.28 MB)
+    Variables (1):
+      v227                      double     [28080 19]                   4.27 MB
+      v227 : double 28080x19  min=-2191 max=4802 mean=141.5 std=109.4  NaN=0 Inf=0  [integer-valued]
+
+--- [46/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v231.mat   (0.23 MB)
+    Variables (1):
+      v231                      double     [19713 19]                   3.00 MB
+      v231 : double 19713x19  min=-3884 max=4358 mean=141.6 std=164.9  NaN=0 Inf=0  [integer-valued]
+
+--- [47/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v234.mat   (0.37 MB)
+    Variables (1):
+      v234                      double     [34191 19]                   5.20 MB
+      v234 : double 34191x19  min=-3406 max=3622 mean=140.8 std=132  NaN=0 Inf=0  [integer-valued]
+
+--- [48/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v236.mat   (0.16 MB)
+    Variables (1):
+      v236                      double     [13502 19]                   2.05 MB
+      v236 : double 13502x19  min=-2707 max=2334 mean=140.8 std=207.4  NaN=0 Inf=0  [integer-valued]
+
+--- [49/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v238.mat   (0.11 MB)
+    Variables (1):
+      v238                      double     [9852 19]                    1.50 MB
+      v238 : double 9852x19  min=-3369 max=2092 mean=141.6 std=142.5  NaN=0 Inf=0  [integer-valued]
+
+--- [50/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v244.mat   (0.73 MB)
+    Variables (1):
+      v244                      double     [39030 19]                   5.93 MB
+      v244 : double 39030x19  min=-2176 max=4802 mean=138.7 std=174.3  NaN=0 Inf=0  [integer-valued]
+
+--- [51/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v246.mat   (0.31 MB)
+    Variables (1):
+      v246                      double     [21307 19]                   3.24 MB
+      v246 : double 21307x19  min=-2743 max=3438 mean=127 std=220  NaN=0 Inf=0  [integer-valued]
+
+--- [52/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v250.mat   (0.23 MB)
+    Variables (1):
+      v250                      double     [13853 19]                   2.11 MB
+      v250 : double 13853x19  min=-2695 max=2886 mean=133.8 std=170.9  NaN=0 Inf=0  [integer-valued]
+
+--- [53/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v254.mat   (0.13 MB)
+    Variables (1):
+      v254                      double     [10477 19]                   1.59 MB
+      v254 : double 10477x19  min=-1146 max=1599 mean=138.4 std=151.8  NaN=0 Inf=0  [integer-valued]
+
+--- [54/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v263.mat   (0.25 MB)
+    Variables (1):
+      v263                      double     [18657 19]                   2.84 MB
+      v263 : double 18657x19  min=-3995 max=2886 mean=113.7 std=283.1  NaN=0 Inf=0  [integer-valued]
+
+--- [55/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v265.mat   (0.35 MB)
+    Variables (1):
+      v265                      double     [18389 19]                   2.80 MB
+      v265 : double 18389x19  min=-3995 max=5020 mean=112.8 std=235.3  NaN=0 Inf=0  [integer-valued]
+
+--- [56/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v270.mat   (0.29 MB)
+    Variables (1):
+      v270                      double     [23681 19]                   3.60 MB
+      v270 : double 23681x19  min=-3921 max=2972 mean=130.9 std=183.9  NaN=0 Inf=0  [integer-valued]
+
+--- [57/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v274.mat   (0.20 MB)
+    Variables (1):
+      v274                      double     [17323 19]                   2.63 MB
+      v274 : double 17323x19  min=-3847 max=3806 mean=134.7 std=188.2  NaN=0 Inf=0  [integer-valued]
+
+--- [58/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v279.mat   (0.24 MB)
+    Variables (1):
+      v279                      double     [20134 19]                   3.06 MB
+      v279 : double 20134x19  min=-2191 max=2812 mean=128.7 std=151.1  NaN=0 Inf=0  [integer-valued]
+
+--- [59/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v284.mat   (0.26 MB)
+    Variables (1):
+      v284                      double     [15383 19]                   2.34 MB
+      v284 : double 15383x19  min=-3663 max=5020 mean=139 std=194.5  NaN=0 Inf=0  [integer-valued]
+
+--- [60/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v286.mat   (0.15 MB)
+    Variables (1):
+      v286                      double     [11465 19]                   1.74 MB
+      v286 : double 11465x19  min=-3884 max=2923 mean=136.6 std=153.4  NaN=0 Inf=0  [integer-valued]
+
+--- [61/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\ADHD_part2\ADHD_part2\v288.mat   (0.37 MB)
+    Variables (1):
+      v288                      double     [20115 19]                   3.06 MB
+      v288 : double 20115x19  min=-3958 max=5020 mean=135.1 std=221.5  NaN=0 Inf=0  [integer-valued]
+
+--- [62/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Channel_Labels\Channel_Labels.docx   (0.01 MB)
+    Document file, not opened.
+
+--- [63/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v107.mat   (0.29 MB)
+    Variables (1):
+      v107                      double     [19794 19]                   3.01 MB
+      v107 : double 19794x19  min=-3958 max=4100 mean=138 std=321.4  NaN=0 Inf=0  [integer-valued]
+
+--- [64/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v108.mat   (0.24 MB)
+    Variables (1):
+      v108                      double     [19026 19]                   2.89 MB
+      v108 : double 19026x19  min=-3700 max=2444 mean=135 std=224.2  NaN=0 Inf=0  [integer-valued]
+
+--- [65/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v109.mat   (0.28 MB)
+    Variables (1):
+      v109                      double     [16044 19]                   2.44 MB
+      v109 : double 16044x19  min=-3921 max=4802 mean=141.1 std=530.3  NaN=0 Inf=0  [integer-valued]
+
+--- [66/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v110.mat   (0.37 MB)
+    Variables (1):
+      v110                      double     [16549 19]                   2.52 MB
+      v110 : double 16549x19  min=-1955 max=1775 mean=142.6 std=242.6  NaN=0 Inf=0  [integer-valued]
+
+--- [67/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v111.mat   (0.33 MB)
+    Variables (1):
+      v111                      double     [15310 19]                   2.33 MB
+      v111 : double 15310x19  min=-2339 max=5020 mean=140.8 std=201.9  NaN=0 Inf=0  [integer-valued]
+
+--- [68/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v112.mat   (0.20 MB)
+    Variables (1):
+      v112                      double     [15943 19]                   2.42 MB
+      v112 : double 15943x19  min=-2596 max=3070 mean=140.1 std=205.2  NaN=0 Inf=0  [integer-valued]
+
+--- [69/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v113.mat   (0.22 MB)
+    Variables (1):
+      v113                      double     [15574 19]                   2.37 MB
+      v113 : double 15574x19  min=-1920 max=2655 mean=143.7 std=171.1  NaN=0 Inf=0  [integer-valued]
+
+--- [70/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v114.mat   (0.24 MB)
+    Variables (1):
+      v114                      double     [13304 19]                   2.02 MB
+      v114 : double 13304x19  min=-1075 max=5020 mean=137 std=144.5  NaN=0 Inf=0  [integer-valued]
+
+--- [71/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v115.mat   (0.23 MB)
+    Variables (1):
+      v115                      double     [15651 19]                   2.38 MB
+      v115 : double 15651x19  min=-2707 max=3622 mean=141.9 std=257.4  NaN=0 Inf=0  [integer-valued]
+
+--- [72/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v116.mat   (0.27 MB)
+    Variables (1):
+      v116                      double     [19301 19]                   2.93 MB
+      v116 : double 19301x19  min=-2891 max=2260 mean=139.3 std=267  NaN=0 Inf=0  [integer-valued]
+
+--- [73/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v41p.mat   (0.17 MB)
+    Variables (1):
+      v41p                      double     [12500 19]                   1.90 MB
+      v41p : double 12500x19  min=-2155 max=3401 mean=143.3 std=175.1  NaN=0 Inf=0  [integer-valued]
+
+--- [74/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v42p.mat   (0.43 MB)
+    Variables (1):
+      v42p                      double     [16704 19]                   2.54 MB
+      v42p : double 16704x19  min=-3921 max=4802 mean=144.3 std=480.1  NaN=0 Inf=0  [integer-valued]
+
+--- [75/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v43p.mat   (0.31 MB)
+    Variables (1):
+      v43p                      double     [12750 19]                   1.94 MB
+      v43p : double 12750x19  min=-1251 max=2197 mean=144.7 std=238.7  NaN=0 Inf=0  [integer-valued]
+
+--- [76/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v44p.mat   (0.15 MB)
+    Variables (1):
+      v44p                      double     [11393 19]                   1.73 MB
+      v44p : double 11393x19  min=-1463 max=5020 mean=130.7 std=161.2  NaN=0 Inf=0  [integer-valued]
+
+--- [77/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v45p.mat   (0.13 MB)
+    Variables (1):
+      v45p                      double     [10871 19]                   1.65 MB
+      v45p : double 10871x19  min=-2044 max=1493 mean=140.7 std=124.4  NaN=0 Inf=0  [integer-valued]
+
+--- [78/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v46p.mat   (0.15 MB)
+    Variables (1):
+      v46p                      double     [9823 19]                    1.49 MB
+      v46p : double 9823x19  min=-2237 max=2224 mean=142.4 std=222.3  NaN=0 Inf=0  [integer-valued]
+
+--- [79/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v47p.mat   (0.18 MB)
+    Variables (1):
+      v47p                      double     [10864 19]                   1.65 MB
+      v47p : double 10864x19  min=-2191 max=2297 mean=145.8 std=243.4  NaN=0 Inf=0  [integer-valued]
+
+--- [80/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v48p.mat   (0.25 MB)
+    Variables (1):
+      v48p                      double     [10452 19]                   1.59 MB
+      v48p : double 10452x19  min=-1709 max=2224 mean=144.9 std=273.9  NaN=0 Inf=0  [integer-valued]
+
+--- [81/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v49p.mat   (0.24 MB)
+    Variables (1):
+      v49p                      double     [16769 19]                   2.55 MB
+      v49p : double 16769x19  min=-3921 max=3180 mean=145.2 std=216.4  NaN=0 Inf=0  [integer-valued]
+
+--- [82/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v50p.mat   (0.23 MB)
+    Variables (1):
+      v50p                      double     [16239 19]                   2.47 MB
+      v50p : double 16239x19  min=-2155 max=2444 mean=145.8 std=194.2  NaN=0 Inf=0  [integer-valued]
+
+--- [83/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v51p.mat   (0.11 MB)
+    Variables (1):
+      v51p                      double     [7983 19]                    1.21 MB
+      v51p : double 7983x19  min=-1860 max=1892 mean=144.4 std=177.4  NaN=0 Inf=0  [integer-valued]
+
+--- [84/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v52p.mat   (0.21 MB)
+    Variables (1):
+      v52p                      double     [13883 19]                   2.11 MB
+      v52p : double 13883x19  min=-3148 max=2776 mean=144.7 std=224  NaN=0 Inf=0  [integer-valued]
+
+--- [85/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v53p.mat   (0.31 MB)
+    Variables (1):
+      v53p                      double     [19122 19]                   2.91 MB
+      v53p : double 19122x19  min=-3884 max=4395 mean=147.3 std=446.4  NaN=0 Inf=0  [integer-valued]
+
+--- [86/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v54p.mat   (0.31 MB)
+    Variables (1):
+      v54p                      double     [19234 19]                   2.92 MB
+      v54p : double 19234x19  min=-3884 max=4284 mean=145.4 std=376.7  NaN=0 Inf=0  [integer-valued]
+
+--- [87/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v55p.mat   (0.29 MB)
+    Variables (1):
+      v55p                      double     [14282 19]                   2.17 MB
+      v55p : double 14282x19  min=-2155 max=1819 mean=145.1 std=162.7  NaN=0 Inf=0  [integer-valued]
+
+--- [88/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v56p.mat   (0.23 MB)
+    Variables (1):
+      v56p                      double     [14139 19]                   2.15 MB
+      v56p : double 14139x19  min=-3047 max=2549 mean=148 std=263.7  NaN=0 Inf=0  [integer-valued]
+
+--- [89/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v57p.mat   (0.32 MB)
+    Variables (1):
+      v57p                      double     [14692 19]                   2.23 MB
+      v57p : double 14692x19  min=-2941 max=2233 mean=147.8 std=218  NaN=0 Inf=0  [integer-valued]
+
+--- [90/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v58p.mat   (0.20 MB)
+    Variables (1):
+      v58p                      double     [13918 19]                   2.12 MB
+      v58p : double 13918x19  min=-1455 max=2655 mean=146.3 std=187.7  NaN=0 Inf=0  [integer-valued]
+
+--- [91/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v59p.mat   (0.22 MB)
+    Variables (1):
+      v59p                      double     [16513 19]                   2.51 MB
+      v59p : double 16513x19  min=-2343 max=2338 mean=142.8 std=207.8  NaN=0 Inf=0  [integer-valued]
+
+--- [92/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part1\Control_part1\v60p.mat   (0.21 MB)
+    Variables (1):
+      v60p                      double     [12929 19]                   1.97 MB
+      v60p : double 12929x19  min=-3884 max=3070 mean=134.1 std=419.7  NaN=0 Inf=0  [integer-valued]
+
+--- [93/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v117.mat   (0.38 MB)
+    Variables (1):
+      v117                      double     [25659 19]                   3.90 MB
+      v117 : double 25659x19  min=-3443 max=2444 mean=140.9 std=230.9  NaN=0 Inf=0  [integer-valued]
+
+--- [94/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v118.mat   (0.20 MB)
+    Variables (1):
+      v118                      double     [12007 19]                   1.83 MB
+      v118 : double 12007x19  min=-1850 max=1745 mean=143.3 std=261.1  NaN=0 Inf=0  [integer-valued]
+
+--- [95/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v120.mat   (0.19 MB)
+    Variables (1):
+      v120                      double     [12033 19]                   1.83 MB
+      v120 : double 12033x19  min=-3921 max=4321 mean=148 std=298  NaN=0 Inf=0  [integer-valued]
+
+--- [96/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v121.mat   (0.23 MB)
+    Variables (1):
+      v121                      double     [16377 19]                   2.49 MB
+      v121 : double 16377x19  min=-2817 max=2187 mean=142.3 std=185.9  NaN=0 Inf=0  [integer-valued]
+
+--- [97/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v123.mat   (0.23 MB)
+    Variables (1):
+      v123                      double     [14550 19]                   2.21 MB
+      v123 : double 14550x19  min=-2780 max=2150 mean=144.2 std=279.7  NaN=0 Inf=0  [integer-valued]
+
+--- [98/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v125.mat   (0.15 MB)
+    Variables (1):
+      v125                      double     [15378 19]                   2.34 MB
+      v125 : double 15378x19  min=-1322 max=2021 mean=139.9 std=117.1  NaN=0 Inf=0  [integer-valued]
+
+--- [99/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v127.mat   (0.17 MB)
+    Variables (1):
+      v127                      double     [14721 19]                   2.24 MB
+      v127 : double 14721x19  min=-1111 max=1340 mean=138.7 std=151.4  NaN=0 Inf=0  [integer-valued]
+
+--- [100/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v129.mat   (0.13 MB)
+    Variables (1):
+      v129                      double     [11208 19]                   1.70 MB
+      v129 : double 11208x19  min=-1382 max=4802 mean=139.8 std=180.8  NaN=0 Inf=0  [integer-valued]
+
+--- [101/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v131.mat   (0.19 MB)
+    Variables (1):
+      v131                      double     [16686 19]                   2.54 MB
+      v131 : double 16686x19  min=-3811 max=2338 mean=141.6 std=168.2  NaN=0 Inf=0  [integer-valued]
+
+--- [102/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v133.mat   (0.16 MB)
+    Variables (1):
+      v133                      double     [15073 19]                   2.29 MB
+      v133 : double 15073x19  min=-2707 max=3732 mean=141.2 std=147.3  NaN=0 Inf=0  [integer-valued]
+
+--- [103/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v134.mat   (0.17 MB)
+    Variables (1):
+      v134                      double     [13359 19]                   2.03 MB
+      v134 : double 13359x19  min=-2695 max=2444 mean=141.5 std=192.6  NaN=0 Inf=0  [integer-valued]
+
+--- [104/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v138.mat   (0.23 MB)
+    Variables (1):
+      v138                      double     [12488 19]                   1.90 MB
+      v138 : double 12488x19  min=-2707 max=5020 mean=138.1 std=165.2  NaN=0 Inf=0  [integer-valued]
+
+--- [105/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v140.mat   (0.21 MB)
+    Variables (1):
+      v140                      double     [17187 19]                   2.61 MB
+      v140 : double 17187x19  min=-977 max=1634 mean=135.4 std=150.6  NaN=0 Inf=0  [integer-valued]
+
+--- [106/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v143.mat   (0.22 MB)
+    Variables (1):
+      v143                      double     [15607 19]                   2.37 MB
+      v143 : double 15607x19  min=-3082 max=4098 mean=136.4 std=275.2  NaN=0 Inf=0  [integer-valued]
+
+--- [107/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v147.mat   (0.19 MB)
+    Variables (1):
+      v147                      double     [14209 19]                   2.16 MB
+      v147 : double 14209x19  min=-2265 max=2303 mean=138.2 std=224.8  NaN=0 Inf=0  [integer-valued]
+
+--- [108/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v149.mat   (0.23 MB)
+    Variables (1):
+      v149                      double     [17098 19]                   2.60 MB
+      v149 : double 17098x19  min=-3921 max=3659 mean=139.3 std=385.2  NaN=0 Inf=0  [integer-valued]
+
+--- [109/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v151.mat   (0.39 MB)
+    Variables (1):
+      v151                      double     [20914 19]                   3.18 MB
+      v151 : double 20914x19  min=-3786 max=5020 mean=141.6 std=165.4  NaN=0 Inf=0  [integer-valued]
+
+--- [110/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v297.mat   (0.28 MB)
+    Variables (1):
+      v297                      double     [13697 19]                   2.08 MB
+      v297 : double 13697x19  min=-3786 max=3585 mean=138.6 std=207.1  NaN=0 Inf=0  [integer-valued]
+
+--- [111/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v298.mat   (0.31 MB)
+    Variables (1):
+      v298                      double     [17782 19]                   2.70 MB
+      v298 : double 17782x19  min=-1492 max=5020 mean=137.9 std=118.3  NaN=0 Inf=0  [integer-valued]
+
+--- [112/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v299.mat   (0.35 MB)
+    Variables (1):
+      v299                      double     [22260 19]                   3.38 MB
+      v299 : double 22260x19  min=-3259 max=3359 mean=139.7 std=287.9  NaN=0 Inf=0  [integer-valued]
+
+--- [113/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v300.mat   (0.46 MB)
+    Variables (1):
+      v300                      double     [25985 19]                   3.95 MB
+      v300 : double 25985x19  min=-3751 max=4174 mean=141.9 std=432.1  NaN=0 Inf=0  [integer-valued]
+
+--- [114/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v302.mat   (0.39 MB)
+    Variables (1):
+      v302                      double     [17841 19]                   2.71 MB
+      v302 : double 17841x19  min=-3332 max=4432 mean=133.4 std=279.1  NaN=0 Inf=0  [integer-valued]
+
+--- [115/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v303.mat   (0.32 MB)
+    Variables (1):
+      v303                      double     [19222 19]                   2.92 MB
+      v303 : double 19222x19  min=-2927 max=4802 mean=132.1 std=351.7  NaN=0 Inf=0  [integer-valued]
+
+--- [116/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v304.mat   (0.31 MB)
+    Variables (1):
+      v304                      double     [13400 19]                   2.04 MB
+      v304 : double 13400x19  min=-2976 max=4802 mean=129.8 std=282.8  NaN=0 Inf=0  [integer-valued]
+
+--- [117/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v305.mat   (0.53 MB)
+    Variables (1):
+      v305                      double     [22273 19]                   3.39 MB
+      v305 : double 22273x19  min=-3995 max=4802 mean=131.5 std=265.8  NaN=0 Inf=0  [integer-valued]
+
+--- [118/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v306.mat   (0.24 MB)
+    Variables (1):
+      v306                      double     [18301 19]                   2.78 MB
+      v306 : double 18301x19  min=-1455 max=1672 mean=133 std=145.8  NaN=0 Inf=0  [integer-valued]
+
+--- [119/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v307.mat   (0.34 MB)
+    Variables (1):
+      v307                      double     [22807 19]                   3.47 MB
+      v307 : double 22807x19  min=-2871 max=2665 mean=133.1 std=197.9  NaN=0 Inf=0  [integer-valued]
+
+--- [120/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v308.mat   (0.27 MB)
+    Variables (1):
+      v308                      double     [17025 19]                   2.59 MB
+      v308 : double 17025x19  min=-2265 max=3070 mean=133 std=237.1  NaN=0 Inf=0  [integer-valued]
+
+--- [121/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v309.mat   (0.58 MB)
+    Variables (1):
+      v309                      double     [24818 19]                   3.77 MB
+      v309 : double 24818x19  min=-3995 max=3548 mean=132.9 std=274.4  NaN=0 Inf=0  [integer-valued]
+
+--- [122/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Control_part2\Control_part2\v310.mat   (0.25 MB)
+    Variables (1):
+      v310                      double     [17793 19]                   2.70 MB
+      v310 : double 17793x19  min=-3700 max=2665 mean=132.2 std=178.5  NaN=0 Inf=0  [integer-valued]
+
+--- [123/9270] Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)\Standard-10-20-Cap19new\Standard-10-20-Cap19new.ced   (0.00 MB)
+    First 5 line(s):
+      | Number	labels	theta	radius	X	Y	Z	sph_theta	sph_phi	sph_radius	
+      | 1	Fp1	-18	0.511	0.95	0.309	-0.0349	 18	 -2	  1	
+      | 2	Fp2	 18	0.511	0.95	-0.309	-0.0349	-18	 -2	  1	
+      | 11	F7	-54	0.511	0.587	0.809	-0.0349	 54	 -2	  1	
+      | 3	F3	-39	0.333	0.673	0.545	0.5	 39	 30	  1	
+    20 lines, ~11 columns (delim TAB)  
+
+--- [124/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\dataset_description.json   (0.00 MB)
+    !! jsondecode failed: JSON syntax error at line 8, column 6 (character 174): expected ',' or ']' but found '"'.
+
+--- [125/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-87957837\ses-1\eeg\sub-87957837_ses-1_task-oddball_channels.tsv   (0.00 MB)
+    First 5 line(s):
+      | name	type	units
+      | Fp1	EEG	uV
+      | Fp2	EEG	uV
+      | F7	EEG	uV
+      | F3	EEG	uV
+    33 lines, ~3 columns (delim TAB)  
+
+--- [126/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-87957837\ses-1\eeg\sub-87957837_ses-1_task-oddball_eeg.bdf   (17.94 MB)
+    BDF (24-bit): 34 signals, 361 records x 1 s = 361.0 s, patient="87957837 X X X", rec="Startdate X X X X", start=01.01.85 00.00.00
+    Labels : Fp1, Fp2, F7, F3, Fz, F4, F8, FC3, FCz, FC4, T7, C3, Cz, C4, T8, CP3, CPz, CP4, P7, P3, Pz, P4, P8, O1, Oz, O2, VPVA, VNVB, HPHL, HNHR, Erbs, Mass, BDF Annotations, Status
+    Fs     : [60 500]
+    Units  : , uV
+    Prefilt:  | HP:0.0Hz LP:100Hz
+
+--- [1830/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-87964585\ses-1\eeg\sub-87964585_ses-1_task-oddball_events.json   (0.00 MB)
+    JSON decoded. Top-level class: struct
+      json : struct 1x1 with 5 fields: trial_type, response, response_time, error_type, finger
+          trial_type : struct 1x1 with 2 fields: Description, Levels
+              Description : char 1x14  "stimulus class"
+              Levels : struct 1x1 with 2 fields: target, standard
+                  target : char 1x28  "high-pitch oddball (1000 Hz)"
+                  standard : char 1x27  "low-pitch frequent (500 Hz)"
+          response : struct 1x1 with 2 fields: Description, Levels
+              Description : char 1x34  "whether a button response occurred"
+              Levels : struct 1x1 with 2 fields: x0, x1
+                  x0 : char 1x11  "no response"
+                  x1 : char 1x8  "response"
+          response_time : struct 1x1 with 2 fields: Description, Units
+              Description : char 1x46  "RT of fastest index finger from stimulus onset"
+              Units : char 1x1  "s"
+          error_type : struct 1x1 with 2 fields: Description, Levels
+              Description : char 1x13  "trial outcome"
+              Levels : struct 1x1 with 4 fields: hit, omission, commission, correct_rejection
+                  hit : char 1x19  "responded to target"
+                  omission : char 1x30  "missed target (omission error)"
+                  commission : char 1x54  "responded to standard (commission error / false alarm)"
+                  correct_rejection : char 1x23  "no response to standard"
+          finger : struct 1x1 with 2 fields: Description, Levels
+              Description : char 1x33  "responding index finger (fastest)"
+              Levels : struct 1x1 with 2 fields: left, right
+                  left : char 1x10  "left index"
+                  right : char 1x11  "right index"
+
+--- [1832/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-87964585\ses-1\eeg\sub-87964585_ses-1_task-restEC_channels.tsv   (0.00 MB)
+    First 5 line(s):
+      | name	type	units
+      | Fp1	EEG	uV
+      | Fp2	EEG	uV
+      | F7	EEG	uV
+      | F3	EEG	uV
+    33 lines, ~3 columns (delim TAB)  
+
+--- [2210/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-87968001\ses-1\eeg\sub-87968001_ses-1_task-restEC_eeg.bdf   (6.00 MB)
+    BDF (24-bit): 33 signals, 121 records x 1 s = 121.0 s, patient="87968001 X X X", rec="Startdate X X X X", start=01.01.85 00.00.00
+    Labels : Fp1, Fp2, F7, F3, Fz, F4, F8, FC3, FCz, FC4, T7, C3, Cz, C4, T8, CP3, CPz, CP4, P7, P3, Pz, P4, P8, O1, Oz, O2, VPVA, VNVB, HPHL, HNHR, Erbs, Mass, Status
+    Fs     : 500
+    Units  : , uV
+    Prefilt:  | HP:0.0Hz LP:100Hz
+
+--- [3684/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88010569\ses-1\eeg\sub-88010569_ses-1_task-restEO_eeg.json   (0.00 MB)
+    JSON decoded. Top-level class: struct
+      json : struct 1x1 with 8 fields: TaskName, SamplingFrequency, EEGReference, PowerLineFrequency, SoftwareFilters, EEGChannelCount, RecordingType, Manufacturer
+          TaskName : char 1x6  "restEO"
+          SamplingFrequency : double 1x1  min=500 max=500 mean=500 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 500   counts: 1
+            values: 500
+          EEGReference : char 1x22  "linked mastoids (A1A2)"
+          PowerLineFrequency : double 1x1  min=50 max=50 mean=50 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 50   counts: 1
+            values: 50
+          SoftwareFilters : char 1x3  "n/a"
+          EEGChannelCount : double 1x1  min=32 max=32 mean=32 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 32   counts: 1
+            values: 32
+          RecordingType : char 1x10  "continuous"
+          Manufacturer : char 1x30  "Neuroscan (Compumedics NuAmps)"
+
+--- [3685/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88010617\ses-1\eeg\sub-88010617_ses-1_task-restEC_channels.tsv   (0.00 MB)
+    First 5 line(s):
+      | name	type	units
+      | Fp1	EEG	uV
+      | Fp2	EEG	uV
+      | F7	EEG	uV
+      | F3	EEG	uV
+    33 lines, ~3 columns (delim TAB)  
+
+--- [3974/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88012865\ses-1\eeg\sub-88012865_ses-1_task-restEC_eeg.bdf   (6.00 MB)
+    BDF (24-bit): 33 signals, 121 records x 1 s = 121.0 s, patient="88012865 X X X", rec="Startdate X X X X", start=01.01.85 00.00.00
+    Labels : Fp1, Fp2, F7, F3, Fz, F4, F8, FC3, FCz, FC4, T7, C3, Cz, C4, T8, CP3, CPz, CP4, P7, P3, Pz, P4, P8, O1, Oz, O2, VPVA, VNVB, HPHL, HNHR, Erbs, Mass, Status
+    Fs     : 500
+    Units  : , uV
+    Prefilt:  | HP:0.0Hz LP:100Hz
+
+--- [5542/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88027581\ses-1\eeg\sub-88027581_ses-1_task-restEO_channels.tsv   (0.00 MB)
+    First 5 line(s):
+      | name	type	units
+      | Fp1	EEG	uV
+      | Fp2	EEG	uV
+      | F7	EEG	uV
+      | F3	EEG	uV
+    33 lines, ~3 columns (delim TAB)  
+
+--- [5544/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88027581\ses-1\eeg\sub-88027581_ses-1_task-restEO_eeg.json   (0.00 MB)
+    JSON decoded. Top-level class: struct
+      json : struct 1x1 with 8 fields: TaskName, SamplingFrequency, EEGReference, PowerLineFrequency, SoftwareFilters, EEGChannelCount, RecordingType, Manufacturer
+          TaskName : char 1x6  "restEO"
+          SamplingFrequency : double 1x1  min=500 max=500 mean=500 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 500   counts: 1
+            values: 500
+          EEGReference : char 1x22  "linked mastoids (A1A2)"
+          PowerLineFrequency : double 1x1  min=50 max=50 mean=50 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 50   counts: 1
+            values: 50
+          SoftwareFilters : char 1x3  "n/a"
+          EEGChannelCount : double 1x1  min=32 max=32 mean=32 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 32   counts: 1
+            values: 32
+          RecordingType : char 1x10  "continuous"
+          Manufacturer : char 1x30  "Neuroscan (Compumedics NuAmps)"
+
+--- [5735/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88030457\ses-1\eeg\sub-88030457_ses-1_task-restEO_eeg.bdf   (6.00 MB)
+    BDF (24-bit): 33 signals, 121 records x 1 s = 121.0 s, patient="88030457 X X X", rec="Startdate X X X X", start=01.01.85 00.00.00
+    Labels : Fp1, Fp2, F7, F3, Fz, F4, F8, FC3, FCz, FC4, T7, C3, Cz, C4, T8, CP3, CPz, CP4, P7, P3, Pz, P4, P8, O1, Oz, O2, VPVA, VNVB, HPHL, HNHR, Erbs, Mass, Status
+    Fs     : 500
+    Units  : , uV
+    Prefilt:  | HP:0.0Hz LP:100Hz
+
+--- [7402/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88053137\ses-1\eeg\sub-88053137_ses-1_task-restEO_channels.tsv   (0.00 MB)
+    First 5 line(s):
+      | name	type	units
+      | Fp1	EEG	uV
+      | Fp2	EEG	uV
+      | F7	EEG	uV
+      | F3	EEG	uV
+    33 lines, ~3 columns (delim TAB)  
+
+--- [7404/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88053137\ses-1\eeg\sub-88053137_ses-1_task-restEO_eeg.json   (0.00 MB)
+    JSON decoded. Top-level class: struct
+      json : struct 1x1 with 8 fields: TaskName, SamplingFrequency, EEGReference, PowerLineFrequency, SoftwareFilters, EEGChannelCount, RecordingType, Manufacturer
+          TaskName : char 1x6  "restEO"
+          SamplingFrequency : double 1x1  min=500 max=500 mean=500 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 500   counts: 1
+            values: 500
+          EEGReference : char 1x22  "linked mastoids (A1A2)"
+          PowerLineFrequency : double 1x1  min=50 max=50 mean=50 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 50   counts: 1
+            values: 50
+          SoftwareFilters : char 1x3  "n/a"
+          EEGChannelCount : double 1x1  min=32 max=32 mean=32 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 32   counts: 1
+            values: 32
+          RecordingType : char 1x10  "continuous"
+          Manufacturer : char 1x30  "Neuroscan (Compumedics NuAmps)"
+
+--- [7499/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88054181\ses-1\eeg\sub-88054181_ses-1_task-restEO_eeg.bdf   (5.95 MB)
+    BDF (24-bit): 33 signals, 120 records x 1 s = 120.0 s, patient="88054181 X X X", rec="Startdate X X X X", start=01.01.85 00.00.00
+    Labels : Fp1, Fp2, F7, F3, Fz, F4, F8, FC3, FCz, FC4, T7, C3, Cz, C4, T8, CP3, CPz, CP4, P7, P3, Pz, P4, P8, O1, Oz, O2, VPVA, VNVB, HPHL, HNHR, Erbs, Mass, Status
+    Fs     : 500
+    Units  : , uV
+    Prefilt:  | HP:0.0Hz LP:100Hz
+
+--- [9262/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88079017\ses-1\eeg\sub-88079017_ses-1_task-restEO_channels.tsv   (0.00 MB)
+    First 5 line(s):
+      | name	type	units
+      | Fp1	EEG	uV
+      | Fp2	EEG	uV
+      | F7	EEG	uV
+      | F3	EEG	uV
+    33 lines, ~3 columns (delim TAB)  
+
+--- [9263/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88079017\ses-1\eeg\sub-88079017_ses-1_task-restEO_eeg.bdf   (6.00 MB)
+    BDF (24-bit): 33 signals, 121 records x 1 s = 121.0 s, patient="88079017 X X X", rec="Startdate X X X X", start=01.01.85 00.00.00
+    Labels : Fp1, Fp2, F7, F3, Fz, F4, F8, FC3, FCz, FC4, T7, C3, Cz, C4, T8, CP3, CPz, CP4, P7, P3, Pz, P4, P8, O1, Oz, O2, VPVA, VNVB, HPHL, HNHR, Erbs, Mass, Status
+    Fs     : 500
+    Units  : , uV
+    Prefilt:  | HP:0.0Hz LP:100Hz
+
+--- [9264/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_Dataset_V3_1\sub-88079017\ses-1\eeg\sub-88079017_ses-1_task-restEO_eeg.json   (0.00 MB)
+    JSON decoded. Top-level class: struct
+      json : struct 1x1 with 8 fields: TaskName, SamplingFrequency, EEGReference, PowerLineFrequency, SoftwareFilters, EEGChannelCount, RecordingType, Manufacturer
+          TaskName : char 1x6  "restEO"
+          SamplingFrequency : double 1x1  min=500 max=500 mean=500 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 500   counts: 1
+            values: 500
+          EEGReference : char 1x22  "linked mastoids (A1A2)"
+          PowerLineFrequency : double 1x1  min=50 max=50 mean=50 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 50   counts: 1
+            values: 50
+          SoftwareFilters : char 1x3  "n/a"
+          EEGChannelCount : double 1x1  min=32 max=32 mean=32 std=0  NaN=0 Inf=0  [integer-valued]
+            unique values: 32   counts: 1
+            values: 32
+          RecordingType : char 1x10  "continuous"
+          Manufacturer : char 1x30  "Neuroscan (Compumedics NuAmps)"
+
+--- [9265/9270] Dataset2_TDBRAIN_Dataset_V3_1_Encr\TDBRAIN_participants_V3.xlsx   (0.60 MB)
+    Sheets (1): TDBRAIN-V3
+      [TDBRAIN-V3] could not read: Too many input arguments.
+
+--- [9266/9270] Dataset3_MENDELEY_DATA_EEG_ADHD_GCPDS\MENDELEY_DATA_EEG_ADHD_GCPDS\FADHD.mat   (7.16 MB)
+    Variables (1):
+      FADHD                     cell       [1 11]                      14.42 MB
+      FADHD : cell 1x11
+        contains 11 x double
+        FADHD{1} : double 11x7680x2  min=-366.9 max=327.4 mean=0.07627 std=15.97  NaN=0 Inf=0
+        FADHD{2} : double 11x5120x2  min=-390 max=164.2 mean=0.04575 std=16.27  NaN=0 Inf=0
+        FADHD{3} : double 11x5120x2  min=-390 max=164.2 mean=0.05095 std=16.12  NaN=0 Inf=0
+        FADHD{4} : double 11x11520x2  min=-390 max=312.3 mean=0.04422 std=16.57  NaN=0 Inf=0
+        FADHD{5} : double 11x3840x2  min=-149 max=312.3 mean=0.0469 std=17.42  NaN=0 Inf=0
+        FADHD{6} : double 11x7680x2  min=-390 max=164.2 mean=0.04684 std=15.45  NaN=0 Inf=0
+        FADHD{7} : double 11x7680x2  min=-390 max=312.3 mean=0.03371 std=17.22  NaN=0 Inf=0
+        FADHD{8} : double 11x5120x2  min=-390 max=164.2 mean=0.04575 std=16.27  NaN=0 Inf=0
+        FADHD{9} : double 11x5120x2  min=-390 max=164.2 mean=0.05095 std=16.12  NaN=0 Inf=0
+        FADHD{10} : double 11x11520x2  min=-390 max=312.3 mean=0.04422 std=16.57  NaN=0 Inf=0
+        FADHD{11} : double 11x11520x2  min=-347.5 max=319.2 mean=0.0529 std=17.12  NaN=0 Inf=0
+
+--- [9267/9270] Dataset3_MENDELEY_DATA_EEG_ADHD_GCPDS\MENDELEY_DATA_EEG_ADHD_GCPDS\FC.mat   (8.51 MB)
+    Variables (1):
+      FC                        cell       [1 11]                      17.04 MB
+      FC : cell 1x11
+        contains 11 x double
+        FC{1} : double 13x7680x2  min=-344.6 max=274.9 mean=1.139 std=13.48  NaN=0 Inf=0
+        FC{2} : double 13x5120x2  min=-104.7 max=146.3 mean=1.08 std=12.62  NaN=0 Inf=0
+        FC{3} : double 13x5120x2  min=-104.7 max=146.3 mean=1.084 std=12.68  NaN=0 Inf=0
+        FC{4} : double 13x11520x2  min=-108.3 max=230.7 mean=1.127 std=13.01  NaN=0 Inf=0
+        FC{5} : double 13x3840x2  min=-85.6 max=158.3 mean=1.232 std=13.57  NaN=0 Inf=0
+        FC{6} : double 13x7680x2  min=-104.7 max=146.3 mean=1.038 std=12.43  NaN=0 Inf=0
+        FC{7} : double 13x7680x2  min=-104.7 max=158.3 mean=1.145 std=13.11  NaN=0 Inf=0
+        FC{8} : double 13x5120x2  min=-104.7 max=146.3 mean=1.08 std=12.62  NaN=0 Inf=0
+        FC{9} : double 13x5120x2  min=-104.7 max=146.3 mean=1.084 std=12.68  NaN=0 Inf=0
+        FC{10} : double 13x11520x2  min=-108.3 max=230.7 mean=1.127 std=13.01  NaN=0 Inf=0
+        FC{11} : double 13x11520x2  min=-434.1 max=364.2 mean=1.117 std=13.56  NaN=0 Inf=0
+
+--- [9268/9270] Dataset3_MENDELEY_DATA_EEG_ADHD_GCPDS\MENDELEY_DATA_EEG_ADHD_GCPDS\MADHD.mat   (18.20 MB)
+    Variables (1):
+      MADHD                     cell       [1 11]                      35.39 MB
+      MADHD : cell 1x11
+        contains 11 x double
+        MADHD{1} : double 27x7680x2  min=-506.8 max=517.5 mean=-0.3535 std=37.47  NaN=0 Inf=0
+        MADHD{2} : double 27x5120x2  min=-494.9 max=451.8 mean=0.18 std=32.99  NaN=0 Inf=0
+        MADHD{3} : double 27x5120x2  min=-442.4 max=517.5 mean=-0.00586 std=36.78  NaN=0 Inf=0
+        MADHD{4} : double 27x11520x2  min=-511.2 max=517.5 mean=0.01489 std=36.23  NaN=0 Inf=0
+        MADHD{5} : double 27x3840x2  min=-511.2 max=462.3 mean=-0.3309 std=36.7  NaN=0 Inf=0
+        MADHD{6} : double 27x7680x2  min=-494.9 max=517.5 mean=-0.27 std=36.73  NaN=0 Inf=0
+        MADHD{7} : double 27x7680x2  min=-511.2 max=462.3 mean=0.02638 std=35.02  NaN=0 Inf=0
+        MADHD{8} : double 27x5120x2  min=-494.9 max=451.8 mean=0.18 std=32.99  NaN=0 Inf=0
+        MADHD{9} : double 27x5120x2  min=-442.4 max=517.5 mean=-0.00586 std=36.78  NaN=0 Inf=0
+        MADHD{10} : double 27x11520x2  min=-511.2 max=517.5 mean=0.01489 std=36.23  NaN=0 Inf=0
+        MADHD{11} : double 27x11520x2  min=-511.2 max=475.7 mean=-0.1018 std=32.85  NaN=0 Inf=0
+
+--- [9269/9270] Dataset3_MENDELEY_DATA_EEG_ADHD_GCPDS\MENDELEY_DATA_EEG_ADHD_GCPDS\MC.mat   (18.86 MB)
+    Variables (1):
+      MC                        cell       [1 11]                      38.01 MB
+      MC : cell 1x11
+        contains 11 x double
+        MC{1} : double 29x7680x2  min=-342.6 max=362.4 mean=-0.418 std=12  NaN=0 Inf=0
+        MC{2} : double 29x5120x2  min=-204.1 max=194.2 mean=-0.4316 std=13.67  NaN=0 Inf=0
+        MC{3} : double 29x5120x2  min=-204.1 max=194.2 mean=-0.5192 std=14.26  NaN=0 Inf=0
+        MC{4} : double 29x11520x2  min=-204.1 max=194.2 mean=-0.3848 std=12.48  NaN=0 Inf=0
+        MC{5} : double 29x3840x2  min=-91.2 max=126.7 mean=-0.3222 std=10.98  NaN=0 Inf=0
+        MC{6} : double 29x7680x2  min=-204.1 max=194.2 mean=-0.4413 std=13.58  NaN=0 Inf=0
+        MC{7} : double 29x7680x2  min=-204.1 max=194.2 mean=-0.3774 std=12.94  NaN=0 Inf=0
+        MC{8} : double 29x5120x2  min=-204.1 max=194.2 mean=-0.4316 std=13.67  NaN=0 Inf=0
+        MC{9} : double 29x5120x2  min=-204.1 max=194.2 mean=-0.5192 std=14.26  NaN=0 Inf=0
+        MC{10} : double 29x11520x2  min=-204.1 max=194.2 mean=-0.3848 std=12.48  NaN=0 Inf=0
+        MC{11} : double 29x11520x2  min=-174.9 max=126.7 mean=-0.3622 std=11.1  NaN=0 Inf=0
+
+--- [9270/9270] explore_adhd_datasets.m   (0.03 MB)
+    First 5 line(s):
+      | %% explore_adhd_datasets.m
+      | %  Deep recursive exploration of the ADHD three-dataset folder.
+      | %  Walks every sub-folder to the last file, inspects every file by type,
+      | %  and writes:
+      | %     Dataset_Exploration_Report.txt   (human-readable, send this to Claude)
+    638 lines, ~2 columns (delim SPACE)  
+
+[4] QUICK SUMMARY PER TOP-LEVEL FOLDER
+--------------------------------------------------------------------------
+
+  (root)
+    files: 1   size: 0.03 MB
+      text         1
+
+  Dataset1_IEEE Dataport (Iran, 61 ADHD + 60 HC)
+    files: 123   size: 33.12 MB
+      document     1
+      mat          121
+      text         1
+
+  Dataset2_TDBRAIN_Dataset_V3_1_Encr
+    files: 9142   size: 19556.24 MB
+      edf          6
+      excel        1
+      not opened (sampled folder) 9123
+      text         12
+
+  Dataset3_MENDELEY_DATA_EEG_ADHD_GCPDS
+    files: 4   size: 52.72 MB
+      mat          4
+
+Inventory written : C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\File_Inventory.xlsx
+Report written    : C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Dataset_Exploration_Report.txt
+
+DONE. Send Dataset_Exploration_Report.txt (and the inventory) for the next step.
