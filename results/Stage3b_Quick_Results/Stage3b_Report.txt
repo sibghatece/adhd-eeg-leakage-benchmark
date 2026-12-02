@@ -1,0 +1,134 @@
+STAGE 3b QUICK PASS - MULTICHANNEL EVALUATION   2026-09-11 23:13:29
+repeats=1 outer=5 inner=3 | K grid [10 30 100] | uniform class prior | primary metric = balanced accuracy
+Subjects removed for < 10 epochs: IEEE none | TDBRAIN sub-87961701 | MENDELEY none
+TDBRAIN matched: ADHD 56 (mean age 34.5, male 57%) vs HC 112 (mean age 34.7, male 57%)
+Cohort D1_IEEE_19ch         subjects=121 (ADHD  61 / HC  60) epochs= 6568 channels=19
+Cohort D1_IEEE_frontal7     subjects=121 (ADHD  61 / HC  60) epochs= 6568 channels=7
+Cohort D2m_TDBRAIN_26ch     subjects=168 (ADHD  56 / HC 112) epochs= 9570 channels=26
+Cohort D3_MENDELEY_2ch      subjects= 79 (ADHD  37 / HC  42) epochs= 1669 channels=2
+
+================================================================ D1_IEEE_19ch | PSR (2888 features)
+  rep 1 DT   epoch BAL 58.3 ACC 58.4 AUC 0.602 MCC 0.167 | subject BAL 66.9 ACC 66.9 SEN 75.4 SPE 58.3 AUC 0.699 MCC 0.343
+  rep 1 kNN  epoch BAL 58.7 ACC 58.9 AUC 0.614 MCC 0.176 | subject BAL 63.6 ACC 63.6 SEN 73.8 SPE 53.3 AUC 0.661 MCC 0.277
+  rep 1 SVM  epoch BAL 59.5 ACC 59.9 AUC 0.621 MCC 0.200 | subject BAL 64.3 ACC 64.5 SEN 85.2 SPE 43.3 AUC 0.668 MCC 0.315
+  rep 1 RF   epoch BAL 59.6 ACC 59.8 AUC 0.635 MCC 0.194 | subject BAL 61.9 ACC 62.0 SEN 70.5 SPE 53.3 AUC 0.686 MCC 0.242
+  K chosen per fold: [100 100 100 100 100]
+  most selected: Pz_IMF2_W1_CEM(5), Pz_IMF2_W1_ISM(5), Pz_IMF2_W1_TMS(5), Pz_IMF2_W1_PDD(5), Pz_IMF2_W1_SDD(5), Pz_IMF2_W1_RDA(5), Pz_IMF2_W1_OTS(5), Pz_IMF2_W1_OAM(5), Pz_IMF2_W1_BDI(5), Pz_IMF2_W1_ECM(5), Pz_IMF2_W1_DEM(5), T3_IMF2_W1_CEM(5)
+
+================================================================ D1_IEEE_19ch | BandPower (95 features)
+  rep 1 DT   epoch BAL 54.0 ACC 54.0 AUC 0.551 MCC 0.079 | subject BAL 63.6 ACC 63.6 SEN 72.1 SPE 55.0 AUC 0.622 MCC 0.275
+  rep 1 kNN  epoch BAL 59.1 ACC 59.5 AUC 0.627 MCC 0.192 | subject BAL 61.8 ACC 62.0 SEN 86.9 SPE 36.7 AUC 0.689 MCC 0.273
+  rep 1 SVM  epoch BAL 59.4 ACC 59.6 AUC 0.629 MCC 0.189 | subject BAL 64.4 ACC 64.5 SEN 73.8 SPE 55.0 AUC 0.719 MCC 0.293
+  rep 1 RF   epoch BAL 58.4 ACC 58.6 AUC 0.617 MCC 0.169 | subject BAL 56.9 ACC 57.0 SEN 72.1 SPE 41.7 AUC 0.690 MCC 0.145
+  K chosen per fold: [100 100 10 10 10]
+  most selected: T4_BP_delta(5), Fp2_BP_alpha(5), F8_BP_thetabeta(5), P4_BP_delta(5), P4_BP_beta(5), Fp2_BP_delta(4), F8_BP_delta(4), P4_BP_thetabeta(4), O2_BP_delta(4), O2_BP_beta(4), O2_BP_thetabeta(4), T3_BP_delta(3)
+
+================================================================ D1_IEEE_19ch | LogVar (19 features)
+  rep 1 DT   epoch BAL 58.9 ACC 59.0 AUC 0.618 MCC 0.179 | subject BAL 68.5 ACC 68.6 SEN 82.0 SPE 55.0 AUC 0.677 MCC 0.384
+  rep 1 kNN  epoch BAL 64.8 ACC 65.1 AUC 0.684 MCC 0.304 | subject BAL 68.4 ACC 68.6 SEN 90.2 SPE 46.7 AUC 0.723 MCC 0.410
+  rep 1 SVM  epoch BAL 62.9 ACC 62.9 AUC 0.699 MCC 0.259 | subject BAL 68.6 ACC 68.6 SEN 72.1 SPE 65.0 AUC 0.757 MCC 0.372
+  rep 1 RF   epoch BAL 63.2 ACC 63.4 AUC 0.681 MCC 0.267 | subject BAL 66.8 ACC 66.9 SEN 85.2 SPE 48.3 AUC 0.723 MCC 0.362
+
+================================================================ D1_IEEE_19ch | PSR+BandPower (2983 features)
+  rep 1 DT   epoch BAL 57.4 ACC 57.4 AUC 0.607 MCC 0.148 | subject BAL 66.9 ACC 66.9 SEN 72.1 SPE 61.7 AUC 0.679 MCC 0.340
+  rep 1 kNN  epoch BAL 58.6 ACC 58.8 AUC 0.613 MCC 0.174 | subject BAL 63.6 ACC 63.6 SEN 73.8 SPE 53.3 AUC 0.666 MCC 0.277
+  rep 1 SVM  epoch BAL 59.1 ACC 59.4 AUC 0.628 MCC 0.187 | subject BAL 63.5 ACC 63.6 SEN 77.0 SPE 50.0 AUC 0.692 MCC 0.281
+  rep 1 RF   epoch BAL 58.8 ACC 58.9 AUC 0.625 MCC 0.176 | subject BAL 61.9 ACC 62.0 SEN 70.5 SPE 53.3 AUC 0.673 MCC 0.242
+  K chosen per fold: [100 100 100 30 10]
+  most selected: Pz_IMF2_W1_CEM(4), Pz_IMF2_W1_TMS(4), Pz_IMF2_W1_RDA(4), Pz_IMF2_W1_OTS(4), T3_IMF2_W1_CEM(4), T3_IMF2_W1_ISM(4), T3_IMF2_W1_TMS(4), T3_IMF2_W1_OTS(4), F8_IMF2_W1_CEM(4), F8_IMF2_W1_ISM(4), F8_IMF2_W1_TMS(4), F8_IMF2_W1_PDD(4)
+
+================================================================ D1_IEEE_frontal7 | PSR (1064 features)
+  rep 1 DT   epoch BAL 55.0 ACC 55.0 AUC 0.576 MCC 0.100 | subject BAL 60.3 ACC 60.3 SEN 68.9 SPE 51.7 AUC 0.676 MCC 0.208
+  rep 1 kNN  epoch BAL 58.9 ACC 59.1 AUC 0.618 MCC 0.179 | subject BAL 65.2 ACC 65.3 SEN 77.0 SPE 53.3 AUC 0.690 MCC 0.313
+  rep 1 SVM  epoch BAL 58.6 ACC 58.9 AUC 0.621 MCC 0.178 | subject BAL 63.5 ACC 63.6 SEN 83.6 SPE 43.3 AUC 0.701 MCC 0.295
+  rep 1 RF   epoch BAL 59.2 ACC 59.4 AUC 0.624 MCC 0.186 | subject BAL 63.5 ACC 63.6 SEN 78.7 SPE 48.3 AUC 0.681 MCC 0.284
+  K chosen per fold: [30 100 100 100 30]
+  most selected: F8_IMF1_W1_TBI(5), F8_IMF2_W1_CEM(5), F8_IMF2_W1_TPS(5), F8_IMF2_W1_ISM(5), F8_IMF2_W1_TMS(5), F8_IMF2_W1_PDD(5), F8_IMF2_W1_OTS(5), F8_IMF2_W1_OAM(5), F8_IMF2_W1_BDI(5), F8_IMF2_W1_ECM(5), F8_IMF2_W1_DEM(5), F8_IMF3_W2_CEM(5)
+
+================================================================ D1_IEEE_frontal7 | BandPower (35 features)
+  rep 1 DT   epoch BAL 56.3 ACC 56.3 AUC 0.595 MCC 0.126 | subject BAL 66.8 ACC 66.9 SEN 80.3 SPE 53.3 AUC 0.733 MCC 0.350
+  rep 1 kNN  epoch BAL 59.6 ACC 59.9 AUC 0.632 MCC 0.198 | subject BAL 66.7 ACC 66.9 SEN 93.4 SPE 40.0 AUC 0.720 MCC 0.396
+  rep 1 SVM  epoch BAL 60.4 ACC 60.5 AUC 0.649 MCC 0.208 | subject BAL 65.2 ACC 65.3 SEN 73.8 SPE 56.7 AUC 0.752 MCC 0.309
+  rep 1 RF   epoch BAL 58.8 ACC 58.9 AUC 0.631 MCC 0.177 | subject BAL 61.0 ACC 61.2 SEN 75.4 SPE 46.7 AUC 0.714 MCC 0.231
+
+================================================================ D1_IEEE_frontal7 | LogVar (7 features)
+  rep 1 DT   epoch BAL 56.7 ACC 56.8 AUC 0.595 MCC 0.134 | subject BAL 64.4 ACC 64.5 SEN 77.0 SPE 51.7 AUC 0.665 MCC 0.297
+  rep 1 kNN  epoch BAL 59.7 ACC 59.9 AUC 0.626 MCC 0.197 | subject BAL 65.1 ACC 65.3 SEN 83.6 SPE 46.7 AUC 0.663 MCC 0.326
+  rep 1 SVM  epoch BAL 59.1 ACC 59.1 AUC 0.622 MCC 0.183 | subject BAL 62.0 ACC 62.0 SEN 62.3 SPE 61.7 AUC 0.700 MCC 0.240
+  rep 1 RF   epoch BAL 58.9 ACC 59.1 AUC 0.627 MCC 0.180 | subject BAL 61.0 ACC 61.2 SEN 78.7 SPE 43.3 AUC 0.666 MCC 0.236
+
+================================================================ D1_IEEE_frontal7 | PSR+BandPower (1099 features)
+  rep 1 DT   epoch BAL 56.9 ACC 56.9 AUC 0.593 MCC 0.138 | subject BAL 62.8 ACC 62.8 SEN 68.9 SPE 56.7 AUC 0.687 MCC 0.257
+  rep 1 kNN  epoch BAL 58.6 ACC 58.8 AUC 0.617 MCC 0.173 | subject BAL 62.7 ACC 62.8 SEN 75.4 SPE 50.0 AUC 0.690 MCC 0.263
+  rep 1 SVM  epoch BAL 58.8 ACC 59.2 AUC 0.615 MCC 0.184 | subject BAL 63.5 ACC 63.6 SEN 85.2 SPE 41.7 AUC 0.678 MCC 0.299
+  rep 1 RF   epoch BAL 59.1 ACC 59.2 AUC 0.627 MCC 0.183 | subject BAL 63.5 ACC 63.6 SEN 75.4 SPE 51.7 AUC 0.690 MCC 0.279
+  K chosen per fold: [30 100 100 100 30]
+  most selected: F8_IMF1_W1_TBI(5), F8_IMF2_W1_CEM(5), F8_IMF2_W1_TPS(5), F8_IMF2_W1_ISM(5), F8_IMF2_W1_TMS(5), F8_IMF2_W1_PDD(5), F8_IMF2_W1_OTS(5), F8_IMF2_W1_OAM(5), F8_IMF2_W1_BDI(5), F8_IMF2_W1_ECM(5), F8_IMF2_W1_DEM(5), F8_IMF3_W2_CEM(5)
+
+================================================================ D2m_TDBRAIN_26ch | PSR (3952 features)
+  rep 1 DT   epoch BAL 54.5 ACC 56.2 AUC 0.564 MCC 0.085 | subject BAL 62.5 ACC 64.9 SEN 55.4 SPE 69.6 AUC 0.665 MCC 0.242
+  rep 1 kNN  epoch BAL 59.6 ACC 57.6 AUC 0.622 MCC 0.181 | subject BAL 66.5 ACC 62.5 SEN 78.6 SPE 54.5 AUC 0.672 MCC 0.314
+  rep 1 SVM  epoch BAL 60.7 ACC 61.3 AUC 0.638 MCC 0.204 | subject BAL 67.0 ACC 66.7 SEN 67.9 SPE 66.1 AUC 0.682 MCC 0.321
+  rep 1 RF   epoch BAL 59.7 ACC 62.6 AUC 0.634 MCC 0.189 | subject BAL 64.3 ACC 66.7 SEN 57.1 SPE 71.4 AUC 0.671 MCC 0.277
+  K chosen per fold: [100 100 100 100 100]
+  most selected: F7_IMF2_W1_CEM(5), F7_IMF2_W1_TPS(5), F7_IMF2_W1_ICA(5), F7_IMF2_W1_ISM(5), F7_IMF2_W1_TMS(5), F7_IMF2_W1_PDD(5), F7_IMF2_W1_OTS(5), F7_IMF2_W1_DEM(5), F3_IMF2_W1_CEM(5), F3_IMF2_W1_TPS(5), F3_IMF2_W1_ISM(5), F3_IMF2_W1_TMS(5)
+
+================================================================ D2m_TDBRAIN_26ch | BandPower (130 features)
+  rep 1 DT   epoch BAL 53.9 ACC 57.1 AUC 0.553 MCC 0.074 | subject BAL 58.5 ACC 67.3 SEN 32.1 SPE 84.8 AUC 0.640 MCC 0.197
+  rep 1 kNN  epoch BAL 57.0 ACC 60.6 AUC 0.601 MCC 0.137 | subject BAL 64.7 ACC 67.9 SEN 55.4 SPE 74.1 AUC 0.665 MCC 0.290
+  rep 1 SVM  epoch BAL 58.4 ACC 59.0 AUC 0.616 MCC 0.159 | subject BAL 64.3 ACC 64.9 SEN 62.5 SPE 66.1 AUC 0.670 MCC 0.272
+  rep 1 RF   epoch BAL 58.2 ACC 62.3 AUC 0.622 MCC 0.162 | subject BAL 59.4 ACC 64.9 SEN 42.9 SPE 75.9 AUC 0.687 MCC 0.192
+  K chosen per fold: [100 30 100 30 10]
+  most selected: Fp2_BP_thetabeta(5), F7_BP_delta(5), F7_BP_beta(5), F7_BP_thetabeta(5), F3_BP_delta(5), FCz_BP_theta(5), T7_BP_delta(5), T7_BP_beta(5), Cz_BP_theta(5), CPz_BP_theta(5), Fp1_BP_thetabeta(4), Fz_BP_theta(4)
+
+================================================================ D2m_TDBRAIN_26ch | LogVar (26 features)
+  rep 1 DT   epoch BAL 73.5 ACC 73.8 AUC 0.780 MCC 0.450 | subject BAL 82.6 ACC 81.0 SEN 87.5 SPE 77.7 AUC 0.887 MCC 0.619
+  rep 1 kNN  epoch BAL 75.5 ACC 75.4 AUC 0.820 MCC 0.488 | subject BAL 79.9 ACC 78.0 SEN 85.7 SPE 74.1 AUC 0.864 MCC 0.566
+  rep 1 SVM  epoch BAL 74.3 ACC 74.1 AUC 0.818 MCC 0.464 | subject BAL 76.8 ACC 75.6 SEN 80.4 SPE 73.2 AUC 0.862 MCC 0.508
+  rep 1 RF   epoch BAL 76.8 ACC 77.0 AUC 0.852 MCC 0.514 | subject BAL 81.7 ACC 81.0 SEN 83.9 SPE 79.5 AUC 0.883 MCC 0.606
+
+================================================================ D2m_TDBRAIN_26ch | PSR+BandPower (4082 features)
+  rep 1 DT   epoch BAL 54.5 ACC 55.4 AUC 0.574 MCC 0.084 | subject BAL 64.7 ACC 64.3 SEN 66.1 SPE 63.4 AUC 0.654 MCC 0.279
+  rep 1 kNN  epoch BAL 59.6 ACC 57.5 AUC 0.623 MCC 0.181 | subject BAL 66.1 ACC 61.3 SEN 80.4 SPE 51.8 AUC 0.674 MCC 0.308
+  rep 1 SVM  epoch BAL 60.8 ACC 61.2 AUC 0.638 MCC 0.204 | subject BAL 68.3 ACC 67.3 SEN 71.4 SPE 65.2 AUC 0.682 MCC 0.346
+  rep 1 RF   epoch BAL 59.8 ACC 62.7 AUC 0.635 MCC 0.190 | subject BAL 63.8 ACC 66.1 SEN 57.1 SPE 70.5 AUC 0.672 MCC 0.268
+  K chosen per fold: [100 100 100 100 100]
+  most selected: F7_IMF2_W1_CEM(5), F7_IMF2_W1_TPS(5), F7_IMF2_W1_ICA(5), F7_IMF2_W1_ISM(5), F7_IMF2_W1_TMS(5), F7_IMF2_W1_PDD(5), F7_IMF2_W1_OTS(5), F7_IMF2_W1_DEM(5), F3_IMF2_W1_CEM(5), F3_IMF2_W1_TPS(5), F3_IMF2_W1_ISM(5), F3_IMF2_W1_TMS(5)
+
+================================================================ D3_MENDELEY_2ch | PSR (304 features)
+  rep 1 DT   epoch BAL 89.7 ACC 89.6 AUC 0.916 MCC 0.793 | subject BAL 94.9 ACC 94.9 SEN 94.6 SPE 95.2 AUC 0.988 MCC 0.898
+  rep 1 kNN  epoch BAL 89.5 ACC 89.5 AUC 0.941 MCC 0.790 | subject BAL 94.9 ACC 94.9 SEN 94.6 SPE 95.2 AUC 0.988 MCC 0.898
+  rep 1 SVM  epoch BAL 89.8 ACC 89.8 AUC 0.949 MCC 0.795 | subject BAL 94.9 ACC 94.9 SEN 94.6 SPE 95.2 AUC 0.985 MCC 0.898
+  rep 1 RF   epoch BAL 90.6 ACC 90.6 AUC 0.951 MCC 0.811 | subject BAL 93.6 ACC 93.7 SEN 91.9 SPE 95.2 AUC 0.988 MCC 0.873
+  K chosen per fold: [30 30 100 100 30]
+  most selected: Cz_IMF3_W2_SDD(5), Cz_IMF3_W2_RDA(5), F4_IMF1_W1_CEM(5), F4_IMF1_W1_TPS(5), F4_IMF1_W1_ISM(5), F4_IMF1_W1_TMS(5), F4_IMF1_W1_PDD(5), F4_IMF1_W1_RDA(5), F4_IMF1_W1_OTS(5), F4_IMF1_W1_OAM(5), F4_IMF1_W1_BDI(5), F4_IMF1_W1_ECM(5)
+
+================================================================ D3_MENDELEY_2ch | BandPower (10 features)
+  rep 1 DT   epoch BAL 88.4 ACC 88.4 AUC 0.947 MCC 0.768 | subject BAL 91.0 ACC 91.1 SEN 89.2 SPE 92.9 AUC 0.994 MCC 0.822
+  rep 1 kNN  epoch BAL 89.5 ACC 89.4 AUC 0.945 MCC 0.789 | subject BAL 96.1 ACC 96.2 SEN 94.6 SPE 97.6 AUC 0.992 MCC 0.924
+  rep 1 SVM  epoch BAL 89.3 ACC 89.2 AUC 0.945 MCC 0.784 | subject BAL 96.1 ACC 96.2 SEN 94.6 SPE 97.6 AUC 0.995 MCC 0.924
+  rep 1 RF   epoch BAL 89.6 ACC 89.6 AUC 0.958 MCC 0.792 | subject BAL 94.9 ACC 94.9 SEN 94.6 SPE 95.2 AUC 0.995 MCC 0.898
+
+================================================================ D3_MENDELEY_2ch | LogVar (2 features)
+  rep 1 DT   epoch BAL 72.4 ACC 72.6 AUC 0.778 MCC 0.449 | subject BAL 83.2 ACC 83.5 SEN 78.4 SPE 88.1 AUC 0.886 MCC 0.670
+  rep 1 kNN  epoch BAL 72.8 ACC 73.1 AUC 0.812 MCC 0.459 | subject BAL 79.3 ACC 79.7 SEN 73.0 SPE 85.7 AUC 0.888 MCC 0.594
+  rep 1 SVM  epoch BAL 66.8 ACC 66.8 AUC 0.712 MCC 0.336 | subject BAL 75.6 ACC 75.9 SEN 70.3 SPE 81.0 AUC 0.833 MCC 0.516
+  rep 1 RF   epoch BAL 72.7 ACC 72.9 AUC 0.799 MCC 0.455 | subject BAL 79.2 ACC 79.7 SEN 70.3 SPE 88.1 AUC 0.896 MCC 0.596
+
+================================================================ D3_MENDELEY_2ch | PSR+BandPower (314 features)
+  rep 1 DT   epoch BAL 89.8 ACC 89.9 AUC 0.932 MCC 0.797 | subject BAL 93.7 ACC 93.7 SEN 94.6 SPE 92.9 AUC 0.993 MCC 0.873
+  rep 1 kNN  epoch BAL 89.0 ACC 88.9 AUC 0.938 MCC 0.778 | subject BAL 94.9 ACC 94.9 SEN 94.6 SPE 95.2 AUC 0.990 MCC 0.898
+  rep 1 SVM  epoch BAL 89.8 ACC 89.8 AUC 0.950 MCC 0.796 | subject BAL 94.9 ACC 94.9 SEN 94.6 SPE 95.2 AUC 0.986 MCC 0.898
+  rep 1 RF   epoch BAL 91.2 ACC 91.3 AUC 0.956 MCC 0.824 | subject BAL 97.5 ACC 97.5 SEN 97.3 SPE 97.6 AUC 0.994 MCC 0.949
+  K chosen per fold: [30 30 100 30 100]
+  most selected: Cz_IMF3_W2_SDD(5), Cz_IMF3_W2_RDA(5), F4_IMF1_W1_CEM(5), F4_IMF1_W1_TPS(5), F4_IMF1_W1_TMS(5), F4_IMF1_W1_PDD(5), F4_IMF1_W1_RDA(5), F4_IMF1_W1_OTS(5), F4_IMF1_W1_OAM(5), F4_IMF1_W1_BDI(5), F4_IMF1_W1_ECM(5), F4_IMF1_W2_ISM(5)
+
+================================================================ CROSS-COHORT TRANSFER (PSR on Cz+F4, RF uniform prior)
+  train D2m_TDBRAIN  -> test D3_MENDELEY  : epoch BAL 69.5 AUC 0.771 MCC 0.389 | subject BAL 85.1 AUC 0.937 MCC 0.701
+  train D3_MENDELEY  -> test D2m_TDBRAIN  : epoch BAL 56.3 AUC 0.587 MCC 0.122 | subject BAL 60.7 AUC 0.606 MCC 0.209
+  train D2m_TDBRAIN  -> test D1_IEEE      : epoch BAL 51.9 AUC 0.533 MCC 0.041 | subject BAL 50.9 AUC 0.551 MCC 0.027
+  train D3_MENDELEY  -> test D1_IEEE      : epoch BAL 47.4 AUC 0.416 MCC -0.075 | subject BAL 48.4 AUC 0.369 MCC -0.064
+  train D1_IEEE      -> test D2m_TDBRAIN  : epoch BAL 48.1 AUC 0.444 MCC -0.043 | subject BAL 49.6 AUC 0.381 MCC -0.020
+  train D1_IEEE      -> test D3_MENDELEY  : epoch BAL 37.9 AUC 0.284 MCC -0.281 | subject BAL 40.5 AUC 0.066 MCC -0.332
+
+DONE. Send Stage3b_Report.txt, T_results.csv and T_transfer.csv.
