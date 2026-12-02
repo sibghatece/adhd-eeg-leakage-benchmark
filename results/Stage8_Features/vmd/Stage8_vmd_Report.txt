@@ -1,0 +1,24 @@
+STAGE 8 - family "vmd"   2026-09-12 20:05:50
+features per channel (16): M1_logE, M1_relE, M1_mobility, M1_centroid, M2_logE, M2_relE, M2_mobility, M2_centroid, M3_logE, M3_relE, M3_mobility, M3_centroid, M4_logE, M4_relE, M4_mobility, M4_centroid
+
+=== IEEE : 6568 epochs x 19 ch -> 304 features | 14.0 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\vmd\D1_IEEE_vmd.mat
+  top-5 subject-level |AUC|: O2_M4_centroid 0.78, O2_M4_mobility 0.78, T3_M4_centroid 0.76, F8_M4_centroid 0.76, T3_M4_mobility 0.76
+
+=== TDBRAIN : 13204 epochs x 26 ch -> 416 features | 38.7 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\vmd\D2_TDBRAIN_vmd.mat
+  top-5 subject-level |AUC|: FC3_M3_centroid 0.71, FC3_M3_mobility 0.71, F3_M3_centroid 0.71, F3_M3_mobility 0.71, Fz_M3_centroid 0.70
+
+=== MENDELEY : 1669 epochs x 2 ch -> 32 features | 0.4 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\vmd\D3_MENDELEY_vmd.mat
+  top-5 subject-level |AUC|: F4_M1_logE 0.98, F4_M1_relE 0.98, F4_M3_mobility 0.98, F4_M3_centroid 0.97, F4_M4_mobility 0.96
+
+=== BALLADEER : 7134 epochs x 29 ch -> 464 features | 23.2 min | epochs with errors 1916 | NaN 1.14% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\vmd\D4_BALLADEER_vmd.mat
+  top-5 subject-level |AUC|: CP5_M1_mobility 0.69, CP5_M1_centroid 0.69, P7_M1_centroid 0.69, C3_M3_relE 0.69, P7_M1_mobility 0.69
+
+=== OSF : 8617 epochs x 56 ch -> 896 features | 32.5 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\vmd\D5_OSF_vmd.mat
+  top-5 subject-level |AUC|: CSD44_M3_mobility 0.75, CSD44_M3_centroid 0.75, CSD44_M1_mobility 0.74, CSD44_M1_centroid 0.74, CSD36_M3_mobility 0.74
+
+DONE.
