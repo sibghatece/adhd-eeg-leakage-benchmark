@@ -1,0 +1,59 @@
+STAGE 7 - LEAKY vs LEAKAGE-FREE PROTOCOLS   2026-09-12 12:59:31
+RF 100 trees uniform prior | top-100 t-ranked features (when > 100 available) | 3 repeats
+TDBRAIN matched: ADHD 56 vs HC 112 (mean age 34.5 / 34.7)
+
+=== D1_IEEE_19ch | PSR (2888 features)
+  P1_epochCV_selAll      epoch ACC 66.1 +/- 0.2  BAL 65.9  AUC 0.722  MCC 0.321
+  P2_epochCV_selFold     epoch ACC 65.8 +/- 0.3  BAL 65.6  AUC 0.720  MCC 0.314
+  P3_subjectCV_selFold   epoch ACC 59.8 +/- 0.7  BAL 59.7  AUC 0.636  MCC 0.194
+                         subject ACC 62.3 +/- 2.1  BAL 62.2  AUC 0.696  MCC 0.248
+
+=== D1_IEEE_19ch | BandPower (95 features)
+  P1_epochCV_selAll      epoch ACC 77.7 +/- 0.4  BAL 77.6  AUC 0.862  MCC 0.556
+  P2_epochCV_selFold     epoch ACC 77.7 +/- 0.4  BAL 77.6  AUC 0.862  MCC 0.556
+  P3_subjectCV_selFold   epoch ACC 61.1 +/- 0.2  BAL 60.9  AUC 0.655  MCC 0.220
+                         subject ACC 62.5 +/- 2.9  BAL 62.4  AUC 0.725  MCC 0.263
+
+=== D1_IEEE_19ch | LogVar (19 features)
+  P1_epochCV_selAll      epoch ACC 80.5 +/- 0.4  BAL 80.3  AUC 0.885  MCC 0.612
+  P2_epochCV_selFold     epoch ACC 80.5 +/- 0.4  BAL 80.3  AUC 0.885  MCC 0.612
+  P3_subjectCV_selFold   epoch ACC 64.7 +/- 1.3  BAL 64.6  AUC 0.702  MCC 0.293
+                         subject ACC 66.9 +/- 1.4  BAL 66.8  AUC 0.761  MCC 0.352
+
+=== D2m_TDBRAIN_26ch | PSR (3952 features)
+  P1_epochCV_selAll      epoch ACC 67.4 +/- 0.2  BAL 62.7  AUC 0.687  MCC 0.258
+  P2_epochCV_selFold     epoch ACC 67.4 +/- 0.1  BAL 62.7  AUC 0.687  MCC 0.257
+  P3_subjectCV_selFold   epoch ACC 63.7 +/- 0.4  BAL 58.8  AUC 0.632  MCC 0.177
+                         subject ACC 68.1 +/- 0.9  BAL 63.1  AUC 0.677  MCC 0.267
+
+=== D2m_TDBRAIN_26ch | BandPower (130 features)
+  P1_epochCV_selAll      epoch ACC 77.2 +/- 0.2  BAL 73.1  AUC 0.838  MCC 0.475
+  P2_epochCV_selFold     epoch ACC 77.4 +/- 0.2  BAL 73.2  AUC 0.838  MCC 0.478
+  P3_subjectCV_selFold   epoch ACC 63.7 +/- 0.8  BAL 57.1  AUC 0.634  MCC 0.150
+                         subject ACC 66.7 +/- 1.0  BAL 56.4  AUC 0.702  MCC 0.160
+
+=== D2m_TDBRAIN_26ch | LogVar (26 features)
+  P1_epochCV_selAll      epoch ACC 87.1 +/- 0.2  BAL 87.5  AUC 0.945  MCC 0.726
+  P2_epochCV_selFold     epoch ACC 87.1 +/- 0.2  BAL 87.5  AUC 0.945  MCC 0.726
+  P3_subjectCV_selFold   epoch ACC 76.8 +/- 0.3  BAL 75.7  AUC 0.847  MCC 0.499
+                         subject ACC 77.2 +/- 1.8  BAL 77.7  AUC 0.880  MCC 0.528
+
+=== D3_MENDELEY_2ch | PSR (304 features)
+  P1_epochCV_selAll      epoch ACC 91.9 +/- 0.2  BAL 91.9  AUC 0.965  MCC 0.837
+  P2_epochCV_selFold     epoch ACC 91.7 +/- 0.2  BAL 91.7  AUC 0.964  MCC 0.834
+  P3_subjectCV_selFold   epoch ACC 90.5 +/- 0.1  BAL 90.5  AUC 0.951  MCC 0.809
+                         subject ACC 94.5 +/- 0.7  BAL 94.5  AUC 0.989  MCC 0.890
+
+=== D3_MENDELEY_2ch | BandPower (10 features)
+  P1_epochCV_selAll      epoch ACC 91.5 +/- 0.0  BAL 91.4  AUC 0.970  MCC 0.829
+  P2_epochCV_selFold     epoch ACC 91.5 +/- 0.0  BAL 91.4  AUC 0.970  MCC 0.829
+  P3_subjectCV_selFold   epoch ACC 89.4 +/- 0.4  BAL 89.3  AUC 0.956  MCC 0.787
+                         subject ACC 94.9 +/- 0.0  BAL 94.9  AUC 0.995  MCC 0.898
+
+=== D3_MENDELEY_2ch | LogVar (2 features)
+  P1_epochCV_selAll      epoch ACC 74.8 +/- 0.7  BAL 74.6  AUC 0.828  MCC 0.493
+  P2_epochCV_selFold     epoch ACC 74.8 +/- 0.7  BAL 74.6  AUC 0.828  MCC 0.493
+  P3_subjectCV_selFold   epoch ACC 72.2 +/- 0.5  BAL 72.1  AUC 0.794  MCC 0.442
+                         subject ACC 80.6 +/- 3.2  BAL 80.0  AUC 0.901  MCC 0.614
+
+DONE. Send Stage7_Report.txt and T_stage7_leakage.csv.
