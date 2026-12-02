@@ -1,0 +1,29 @@
+STAGE 10b - RIEMANNIAN, MONTAGE COMPARISON   2026-09-13 16:39:38
+repeats=5 outer=5 RF uniform prior | permutations=200 on IEEE frontal7 full native
+  IEEE      frontal7  ( 7 ch,  28 feat) full native subject BAL 62.6 +/- 3.3  SEN 68.5 SPE 56.7  AUC 0.700 +/- 0.026  MCC 0.254  perm p=0.0199
+  IEEE      frontal7  ( 7 ch,  21 feat) corr native subject BAL 64.3 +/- 1.9  SEN 65.2 SPE 63.3  AUC 0.715 +/- 0.020  MCC 0.286
+  IEEE      frontal7  ( 7 ch,  28 feat) full CAR    subject BAL 59.9 +/- 1.7  SEN 67.5 SPE 52.3  AUC 0.643 +/- 0.027  MCC 0.202
+  IEEE      frontal7  ( 7 ch,  21 feat) corr CAR    subject BAL 61.9 +/- 1.0  SEN 71.5 SPE 52.3  AUC 0.661 +/- 0.026  MCC 0.243
+  IEEE      central9  ( 9 ch,  45 feat) full native subject BAL 74.0 +/- 1.4  SEN 78.7 SPE 69.3  AUC 0.839 +/- 0.023  MCC 0.483
+  IEEE      central9  ( 9 ch,  36 feat) corr native subject BAL 73.0 +/- 2.1  SEN 76.4 SPE 69.7  AUC 0.822 +/- 0.023  MCC 0.462
+  IEEE      central9  ( 9 ch,  45 feat) full CAR    subject BAL 75.5 +/- 2.8  SEN 82.0 SPE 69.0  AUC 0.831 +/- 0.021  MCC 0.515
+  IEEE      central9  ( 9 ch,  36 feat) corr CAR    subject BAL 75.2 +/- 1.9  SEN 82.0 SPE 68.3  AUC 0.829 +/- 0.010  MCC 0.508
+  IEEE      all19     (19 ch, 190 feat) full native subject BAL 79.2 +/- 0.6  SEN 91.1 SPE 67.3  AUC 0.857 +/- 0.024  MCC 0.603
+  IEEE      all19     (19 ch, 171 feat) corr native subject BAL 77.9 +/- 1.7  SEN 89.2 SPE 66.7  AUC 0.847 +/- 0.017  MCC 0.574
+  IEEE      all19     (19 ch, 190 feat) full CAR    subject BAL 78.3 +/- 2.0  SEN 89.5 SPE 67.0  AUC 0.855 +/- 0.024  MCC 0.581
+  IEEE      all19     (19 ch, 171 feat) corr CAR    subject BAL 76.9 +/- 1.2  SEN 91.5 SPE 62.3  AUC 0.849 +/- 0.025  MCC 0.563
+  BALLADEER frontal7  ( 7 ch,  28 feat) full native subject BAL 55.6 +/- 3.2  SEN 61.9 SPE 49.3  AUC 0.604 +/- 0.025  MCC 0.113
+  BALLADEER frontal7  ( 7 ch,  21 feat) corr native subject BAL 61.6 +/- 2.2  SEN 64.7 SPE 58.6  AUC 0.643 +/- 0.028  MCC 0.234
+  BALLADEER frontal7  ( 7 ch,  28 feat) full CAR    subject BAL 55.8 +/- 2.8  SEN 64.2 SPE 47.4  AUC 0.578 +/- 0.024  MCC 0.118
+  BALLADEER frontal7  ( 7 ch,  21 feat) corr CAR    subject BAL 56.3 +/- 4.8  SEN 60.5 SPE 52.1  AUC 0.619 +/- 0.044  MCC 0.126
+  BALLADEER central9  ( 9 ch,  45 feat) full native subject BAL 56.0 +/- 4.1  SEN 57.7 SPE 54.4  AUC 0.590 +/- 0.028  MCC 0.121
+  BALLADEER central9  ( 9 ch,  36 feat) corr native subject BAL 60.5 +/- 2.6  SEN 67.4 SPE 53.5  AUC 0.649 +/- 0.024  MCC 0.212
+  BALLADEER central9  ( 9 ch,  45 feat) full CAR    subject BAL 57.4 +/- 2.5  SEN 62.3 SPE 52.6  AUC 0.584 +/- 0.032  MCC 0.150
+  BALLADEER central9  ( 9 ch,  36 feat) corr CAR    subject BAL 59.8 +/- 1.3  SEN 62.8 SPE 56.7  AUC 0.601 +/- 0.041  MCC 0.196
+  BALLADEER all19     (19 ch, 190 feat) full native subject BAL 55.8 +/- 5.9  SEN 59.5 SPE 52.1  AUC 0.568 +/- 0.036  MCC 0.117
+  BALLADEER all19     (19 ch, 171 feat) corr native subject BAL 57.7 +/- 4.8  SEN 60.0 SPE 55.3  AUC 0.623 +/- 0.048  MCC 0.154
+  BALLADEER all19     (19 ch, 190 feat) full CAR    subject BAL 54.2 +/- 4.5  SEN 59.1 SPE 49.3  AUC 0.560 +/- 0.031  MCC 0.084
+  BALLADEER all19     (19 ch, 171 feat) corr CAR    subject BAL 56.3 +/- 5.6  SEN 60.5 SPE 52.1  AUC 0.592 +/- 0.046  MCC 0.126
+
+Reference: published nested-CV benchmark on IEEE, 7 frontal channels: balanced accuracy 73.5% (95% CI 69.8-77.0), AUC 0.796, MCC 0.483.
+DONE. Send Stage10b_Report.txt.

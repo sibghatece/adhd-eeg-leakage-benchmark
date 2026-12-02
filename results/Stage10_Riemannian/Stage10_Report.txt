@@ -1,0 +1,40 @@
+STAGE 10 - RIEMANNIAN FOLLOW-UP   2026-09-13 13:51:41
+IEEE: 121 subjects (ADHD 61), 6568 epochs | BALLADEER matched: 86 subjects (ADHD 43), 5062 epochs | 19 common channels
+features computed (native)
+features computed (CAR19)
+  IEEE         full    native   subject BAL 79.5 +/- 0.5  SEN 90.7 SPE 68.3  AUC 0.868 +/- 0.012  MCC 0.607 | epoch BAL 76.0 AUC 0.843
+  IEEE         diag    native   subject BAL 71.6 +/- 2.1  SEN 76.0 SPE 67.2  AUC 0.803 +/- 0.022  MCC 0.434 | epoch BAL 68.0 AUC 0.748
+  IEEE         offdiag native   subject BAL 79.5 +/- 0.9  SEN 91.3 SPE 67.8  AUC 0.855 +/- 0.014  MCC 0.608 | epoch BAL 75.0 AUC 0.826
+  IEEE         corr    native   subject BAL 78.4 +/- 0.8  SEN 89.6 SPE 67.2  AUC 0.855 +/- 0.013  MCC 0.584 | epoch BAL 75.3 AUC 0.827
+  IEEE         full    CAR19    subject BAL 79.0 +/- 2.1  SEN 90.2 SPE 67.8  AUC 0.866 +/- 0.010  MCC 0.595 | epoch BAL 75.8 AUC 0.843  perm p=0.0050
+  IEEE         diag    CAR19    subject BAL 72.7 +/- 3.6  SEN 76.0 SPE 69.4  AUC 0.774 +/- 0.024  MCC 0.455 | epoch BAL 67.1 AUC 0.722
+  IEEE         offdiag CAR19    subject BAL 80.6 +/- 1.7  SEN 92.9 SPE 68.3  AUC 0.853 +/- 0.020  MCC 0.633 | epoch BAL 76.0 AUC 0.831
+  IEEE         corr    CAR19    subject BAL 77.3 +/- 1.0  SEN 91.3 SPE 63.3  AUC 0.855 +/- 0.023  MCC 0.569 | epoch BAL 74.7 AUC 0.825  perm p=0.0050
+  BALLADEER19  full    native   subject BAL 52.3 +/- 4.0  SEN 55.0 SPE 49.6  AUC 0.543 +/- 0.015  MCC 0.047 | epoch BAL 52.3 AUC 0.533
+  BALLADEER19  diag    native   subject BAL 48.4 +/- 2.4  SEN 51.2 SPE 45.7  AUC 0.516 +/- 0.018  MCC -0.031 | epoch BAL 50.0 AUC 0.507
+  BALLADEER19  offdiag native   subject BAL 56.6 +/- 3.7  SEN 58.9 SPE 54.3  AUC 0.591 +/- 0.032  MCC 0.133 | epoch BAL 55.2 AUC 0.569
+  BALLADEER19  corr    native   subject BAL 54.7 +/- 3.5  SEN 56.6 SPE 52.7  AUC 0.591 +/- 0.016  MCC 0.093 | epoch BAL 55.3 AUC 0.568
+  BALLADEER19  full    CAR19    subject BAL 51.2 +/- 2.0  SEN 55.0 SPE 47.3  AUC 0.538 +/- 0.010  MCC 0.023 | epoch BAL 52.5 AUC 0.528  perm p=0.4851
+  BALLADEER19  diag    CAR19    subject BAL 48.4 +/- 4.7  SEN 53.5 SPE 43.4  AUC 0.509 +/- 0.038  MCC -0.031 | epoch BAL 49.1 AUC 0.502
+  BALLADEER19  offdiag CAR19    subject BAL 56.6 +/- 2.7  SEN 57.4 SPE 55.8  AUC 0.597 +/- 0.019  MCC 0.132 | epoch BAL 54.9 AUC 0.565
+  BALLADEER19  corr    CAR19    subject BAL 52.3 +/- 1.2  SEN 57.4 SPE 47.3  AUC 0.565 +/- 0.027  MCC 0.047 | epoch BAL 53.2 AUC 0.547
+
+=== C. Transfer, CAR-19 features, RF uniform prior
+  IEEE->BALLADEER  full    trainStats epoch BAL 50.0 AUC 0.497 | subject BAL 50.0 AUC 0.474 MCC 0.000
+  IEEE->BALLADEER  full    perDataset epoch BAL 51.5 AUC 0.515 | subject BAL 52.3 AUC 0.534 MCC 0.049
+  BALLADEER->IEEE  full    trainStats epoch BAL 50.0 AUC 0.559 | subject BAL 50.0 AUC 0.577 MCC 0.000
+  BALLADEER->IEEE  full    perDataset epoch BAL 52.2 AUC 0.533 | subject BAL 55.4 AUC 0.555 MCC 0.107
+  IEEE->BALLADEER  diag    trainStats epoch BAL 50.1 AUC 0.499 | subject BAL 50.0 AUC 0.517 MCC 0.000
+  IEEE->BALLADEER  diag    perDataset epoch BAL 55.4 AUC 0.554 | subject BAL 61.6 AUC 0.564 MCC 0.236
+  BALLADEER->IEEE  diag    trainStats epoch BAL 50.0 AUC 0.518 | subject BAL 50.0 AUC 0.541 MCC 0.000
+  BALLADEER->IEEE  diag    perDataset epoch BAL 52.3 AUC 0.536 | subject BAL 53.8 AUC 0.552 MCC 0.077
+  IEEE->BALLADEER  offdiag trainStats epoch BAL 49.9 AUC 0.486 | subject BAL 50.0 AUC 0.445 MCC 0.000
+  IEEE->BALLADEER  offdiag perDataset epoch BAL 51.2 AUC 0.514 | subject BAL 55.8 AUC 0.512 MCC 0.125
+  BALLADEER->IEEE  offdiag trainStats epoch BAL 54.1 AUC 0.584 | subject BAL 53.3 AUC 0.699 MCC 0.183
+  BALLADEER->IEEE  offdiag perDataset epoch BAL 51.8 AUC 0.519 | subject BAL 54.6 AUC 0.538 MCC 0.095
+  IEEE->BALLADEER  corr    trainStats epoch BAL 50.0 AUC 0.523 | subject BAL 50.0 AUC 0.554 MCC 0.000
+  IEEE->BALLADEER  corr    perDataset epoch BAL 53.1 AUC 0.537 | subject BAL 57.0 AUC 0.578 MCC 0.146
+  BALLADEER->IEEE  corr    trainStats epoch BAL 55.2 AUC 0.595 | subject BAL 57.4 AUC 0.671 MCC 0.256
+  BALLADEER->IEEE  corr    perDataset epoch BAL 52.4 AUC 0.531 | subject BAL 56.3 AUC 0.563 MCC 0.128
+
+DONE. Send Stage10_Report.txt and T_stage10.csv.
