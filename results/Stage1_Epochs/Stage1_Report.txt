@@ -1,0 +1,512 @@
+STAGE 1 - EPOCH STORE BUILD   2026-09-11 20:42:37
+Target fs = 128 Hz, epoch = 2 s (256 samples), band = 0.5-45 Hz, notch = 50 Hz
+Rejection: ptp > median + 5*MAD per subject/channel; abs limit 400 uV where units known; cap 60 epochs/subject
+
+=============================== DATASET 1 : IEEE DataPort (children)
+Assumed column order: Fz Cz Pz C3 T3 C4 T4 Fp1 Fp2 F3 F4 F7 F8 P3 P4 T5 T6 O1 O2
+Using column 2 (Cz) and column 11 (F4).  ** CONFIRM against Channel_Labels.docx **
+  v10p.mat               label=1  dur= 111.8s  epochs total= 55 rejected=  6 kept= 49
+  v12p.mat               label=1  dur= 137.5s  epochs total= 68 rejected=  5 kept= 60
+  v14p.mat               label=1  dur= 137.2s  epochs total= 68 rejected=  8 kept= 60
+  v15p.mat               label=1  dur= 337.9s  epochs total=168 rejected= 45 kept= 60
+  v173.mat               label=1  dur= 189.4s  epochs total= 94 rejected=  3 kept= 60
+  v18p.mat               label=1  dur= 195.3s  epochs total= 97 rejected=  2 kept= 60
+  v19p.mat               label=1  dur= 180.2s  epochs total= 90 rejected=  2 kept= 60
+  v1p.mat                label=1  dur=  95.8s  epochs total= 47 rejected=  6 kept= 41
+  v20p.mat               label=1  dur= 276.0s  epochs total=138 rejected=  6 kept= 60
+  v21p.mat               label=1  dur= 129.5s  epochs total= 64 rejected=  3 kept= 60
+  v22p.mat               label=1  dur=  94.5s  epochs total= 47 rejected=  3 kept= 44
+  v24p.mat               label=1  dur= 128.0s  epochs total= 64 rejected= 15 kept= 49
+  v25p.mat               label=1  dur=  77.3s  epochs total= 38 rejected=  2 kept= 36
+  v27p.mat               label=1  dur= 225.6s  epochs total=112 rejected=  8 kept= 60
+  v28p.mat               label=1  dur= 215.7s  epochs total=107 rejected= 19 kept= 60
+  v29p.mat               label=1  dur= 189.0s  epochs total= 94 rejected= 12 kept= 60
+  v30p.mat               label=1  dur= 169.2s  epochs total= 84 rejected=  1 kept= 60
+  v31p.mat               label=1  dur=  91.2s  epochs total= 45 rejected=  3 kept= 42
+  v32p.mat               label=1  dur= 141.0s  epochs total= 70 rejected=  5 kept= 60
+  v33p.mat               label=1  dur= 228.3s  epochs total=114 rejected=  1 kept= 60
+  v34p.mat               label=1  dur= 152.8s  epochs total= 76 rejected=  5 kept= 60
+  v35p.mat               label=1  dur= 119.6s  epochs total= 59 rejected=  1 kept= 58
+  v36p.mat               label=1  dur= 135.9s  epochs total= 67 rejected=  5 kept= 60
+  v37p.mat               label=1  dur=  72.5s  epochs total= 36 rejected=  0 kept= 36
+  v38p.mat               label=1  dur= 192.9s  epochs total= 96 rejected=  2 kept= 60
+  v39p.mat               label=1  dur= 142.0s  epochs total= 71 rejected=  2 kept= 60
+  v3p.mat                label=1  dur= 262.3s  epochs total=131 rejected=  0 kept= 60
+  v40p.mat               label=1  dur= 157.0s  epochs total= 78 rejected=  6 kept= 60
+  v6p.mat                label=1  dur= 137.2s  epochs total= 68 rejected=  6 kept= 60
+  v8p.mat                label=1  dur= 123.2s  epochs total= 61 rejected= 12 kept= 49
+  v177.mat               label=1  dur= 130.4s  epochs total= 65 rejected=  5 kept= 60
+  v179.mat               label=1  dur=  99.0s  epochs total= 49 rejected=  3 kept= 46
+  v181.mat               label=1  dur=  83.3s  epochs total= 41 rejected=  4 kept= 37
+  v183.mat               label=1  dur= 145.2s  epochs total= 72 rejected=  6 kept= 60
+  v190.mat               label=1  dur= 120.8s  epochs total= 60 rejected=  0 kept= 60
+  v196.mat               label=1  dur= 104.6s  epochs total= 52 rejected=  1 kept= 51
+  v198.mat               label=1  dur= 153.3s  epochs total= 76 rejected=  1 kept= 60
+  v200.mat               label=1  dur=  99.5s  epochs total= 49 rejected=  2 kept= 47
+  v204.mat               label=1  dur= 159.8s  epochs total= 79 rejected=  9 kept= 60
+  v206.mat               label=1  dur= 157.6s  epochs total= 78 rejected=  6 kept= 60
+  v209.mat               label=1  dur= 236.5s  epochs total=118 rejected= 11 kept= 60
+  v213.mat               label=1  dur=  96.5s  epochs total= 48 rejected=  0 kept= 48
+  v215.mat               label=1  dur= 167.0s  epochs total= 83 rejected=  1 kept= 60
+  v219.mat               label=1  dur= 212.2s  epochs total=106 rejected=  0 kept= 60
+  v227.mat               label=1  dur= 219.4s  epochs total=109 rejected=  1 kept= 60
+  v231.mat               label=1  dur= 154.0s  epochs total= 77 rejected= 14 kept= 60
+  v234.mat               label=1  dur= 267.1s  epochs total=133 rejected= 27 kept= 60
+  v236.mat               label=1  dur= 105.5s  epochs total= 52 rejected=  1 kept= 51
+  v238.mat               label=1  dur=  77.0s  epochs total= 38 rejected=  0 kept= 38
+  v244.mat               label=1  dur= 304.9s  epochs total=152 rejected=  0 kept= 60
+  v246.mat               label=1  dur= 166.5s  epochs total= 83 rejected=  4 kept= 60
+  v250.mat               label=1  dur= 108.2s  epochs total= 54 rejected=  1 kept= 53
+  v254.mat               label=1  dur=  81.9s  epochs total= 40 rejected=  0 kept= 40
+  v263.mat               label=1  dur= 145.8s  epochs total= 72 rejected= 11 kept= 60
+  v265.mat               label=1  dur= 143.7s  epochs total= 71 rejected=  7 kept= 60
+  v270.mat               label=1  dur= 185.0s  epochs total= 92 rejected= 19 kept= 60
+  v274.mat               label=1  dur= 135.3s  epochs total= 67 rejected=  5 kept= 60
+  v279.mat               label=1  dur= 157.3s  epochs total= 78 rejected=  3 kept= 60
+  v284.mat               label=1  dur= 120.2s  epochs total= 60 rejected=  7 kept= 53
+  v286.mat               label=1  dur=  89.6s  epochs total= 44 rejected=  2 kept= 42
+  v288.mat               label=1  dur= 157.1s  epochs total= 78 rejected=  6 kept= 60
+  v107.mat               label=0  dur= 154.6s  epochs total= 77 rejected= 11 kept= 60
+  v108.mat               label=0  dur= 148.6s  epochs total= 74 rejected=  7 kept= 60
+  v109.mat               label=0  dur= 125.3s  epochs total= 62 rejected=  1 kept= 60
+  v110.mat               label=0  dur= 129.3s  epochs total= 64 rejected=  1 kept= 60
+  v111.mat               label=0  dur= 119.6s  epochs total= 59 rejected=  0 kept= 59
+  v112.mat               label=0  dur= 124.6s  epochs total= 62 rejected=  4 kept= 58
+  v113.mat               label=0  dur= 121.7s  epochs total= 60 rejected=  3 kept= 57
+  v114.mat               label=0  dur= 103.9s  epochs total= 51 rejected=  3 kept= 48
+  v115.mat               label=0  dur= 122.3s  epochs total= 61 rejected=  2 kept= 59
+  v116.mat               label=0  dur= 150.8s  epochs total= 75 rejected=  2 kept= 60
+  v41p.mat               label=0  dur=  97.7s  epochs total= 48 rejected=  6 kept= 42
+  v42p.mat               label=0  dur= 130.5s  epochs total= 65 rejected=  6 kept= 59
+  v43p.mat               label=0  dur=  99.6s  epochs total= 49 rejected=  1 kept= 48
+  v44p.mat               label=0  dur=  89.0s  epochs total= 44 rejected=  2 kept= 42
+  v45p.mat               label=0  dur=  84.9s  epochs total= 42 rejected=  0 kept= 42
+  v46p.mat               label=0  dur=  76.7s  epochs total= 38 rejected= 11 kept= 27
+  v47p.mat               label=0  dur=  84.9s  epochs total= 42 rejected=  3 kept= 39
+  v48p.mat               label=0  dur=  81.7s  epochs total= 40 rejected=  1 kept= 39
+  v49p.mat               label=0  dur= 131.0s  epochs total= 65 rejected=  7 kept= 58
+  v50p.mat               label=0  dur= 126.9s  epochs total= 63 rejected=  0 kept= 60
+  v51p.mat               label=0  dur=  62.4s  epochs total= 31 rejected=  3 kept= 28
+  v52p.mat               label=0  dur= 108.5s  epochs total= 54 rejected=  3 kept= 51
+  v53p.mat               label=0  dur= 149.4s  epochs total= 74 rejected= 10 kept= 60
+  v54p.mat               label=0  dur= 150.3s  epochs total= 75 rejected=  0 kept= 60
+  v55p.mat               label=0  dur= 111.6s  epochs total= 55 rejected=  4 kept= 51
+  v56p.mat               label=0  dur= 110.5s  epochs total= 55 rejected=  1 kept= 54
+  v57p.mat               label=0  dur= 114.8s  epochs total= 57 rejected=  4 kept= 53
+  v58p.mat               label=0  dur= 108.7s  epochs total= 54 rejected=  3 kept= 51
+  v59p.mat               label=0  dur= 129.0s  epochs total= 64 rejected=  3 kept= 60
+  v60p.mat               label=0  dur= 101.0s  epochs total= 50 rejected=  0 kept= 50
+  v117.mat               label=0  dur= 200.5s  epochs total=100 rejected=  4 kept= 60
+  v118.mat               label=0  dur=  93.8s  epochs total= 46 rejected=  2 kept= 44
+  v120.mat               label=0  dur=  94.0s  epochs total= 47 rejected=  1 kept= 46
+  v121.mat               label=0  dur= 127.9s  epochs total= 63 rejected=  0 kept= 60
+  v123.mat               label=0  dur= 113.7s  epochs total= 56 rejected=  1 kept= 55
+  v125.mat               label=0  dur= 120.1s  epochs total= 60 rejected=  4 kept= 56
+  v127.mat               label=0  dur= 115.0s  epochs total= 57 rejected=  0 kept= 57
+  v129.mat               label=0  dur=  87.6s  epochs total= 43 rejected=  3 kept= 40
+  v131.mat               label=0  dur= 130.4s  epochs total= 65 rejected=  2 kept= 60
+  v133.mat               label=0  dur= 117.8s  epochs total= 58 rejected=  4 kept= 54
+  v134.mat               label=0  dur= 104.4s  epochs total= 52 rejected=  4 kept= 48
+  v138.mat               label=0  dur=  97.6s  epochs total= 48 rejected=  0 kept= 48
+  v140.mat               label=0  dur= 134.3s  epochs total= 67 rejected=  1 kept= 60
+  v143.mat               label=0  dur= 121.9s  epochs total= 60 rejected=  3 kept= 57
+  v147.mat               label=0  dur= 111.0s  epochs total= 55 rejected=  1 kept= 54
+  v149.mat               label=0  dur= 133.6s  epochs total= 66 rejected=  2 kept= 60
+  v151.mat               label=0  dur= 163.4s  epochs total= 81 rejected=  8 kept= 60
+  v297.mat               label=0  dur= 107.0s  epochs total= 53 rejected=  7 kept= 46
+  v298.mat               label=0  dur= 138.9s  epochs total= 69 rejected=  3 kept= 60
+  v299.mat               label=0  dur= 173.9s  epochs total= 86 rejected=  0 kept= 60
+  v300.mat               label=0  dur= 203.0s  epochs total=101 rejected=  0 kept= 60
+  v302.mat               label=0  dur= 139.4s  epochs total= 69 rejected= 15 kept= 54
+  v303.mat               label=0  dur= 150.2s  epochs total= 75 rejected=  6 kept= 60
+  v304.mat               label=0  dur= 104.7s  epochs total= 52 rejected=  1 kept= 51
+  v305.mat               label=0  dur= 174.0s  epochs total= 87 rejected=  0 kept= 60
+  v306.mat               label=0  dur= 143.0s  epochs total= 71 rejected=  2 kept= 60
+  v307.mat               label=0  dur= 178.2s  epochs total= 89 rejected= 14 kept= 60
+  v308.mat               label=0  dur= 133.0s  epochs total= 66 rejected= 11 kept= 55
+  v309.mat               label=0  dur= 193.9s  epochs total= 96 rejected=  6 kept= 60
+  v310.mat               label=0  dur= 139.0s  epochs total= 69 rejected=  2 kept= 60
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage1_Epochs\D1_IEEE_epochs.mat  (X: 6590 x 256 x 2, 27.0 MB)
+
+=============================== DATASET 2 : TDBRAIN (restEC, session 1)
+participants rows: 1363 | session-1 rows with ADHD=95, HEALTHY=183
+  sub-87957837     HEALTHY  age= 22.1 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87957881     HEALTHY  age= 41.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87957969     HEALTHY  age= 33.4 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87958013     HEALTHY  age= 41.6 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87958057     HEALTHY  age= 22.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87958061     HEALTHY  age= 32.8 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87958105     HEALTHY  age= 23.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87958149     HEALTHY  age= 33.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87958197     HEALTHY  age= 28.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  0 kept= 60
+  sub-87958285     HEALTHY  age= 27.9 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87958417     HEALTHY  age= 32.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87958509     HEALTHY  age= 26.8 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87958601     HEALTHY  age= 36.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87958645     HEALTHY  age= 27.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87958733     HEALTHY  age= 26.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87958957     HEALTHY  age= 24.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87959005     HEALTHY  age= 30.2 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87959049     HEALTHY  age= 51.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87959093     HEALTHY  age= 23.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87959137     HEALTHY  age= 29.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87959141     HEALTHY  age= 72.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87959185     HEALTHY  age= 26.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87959229     HEALTHY  age= 25.1 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87959273     HEALTHY  age= 27.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87959317     HEALTHY  age= 30.7 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87959361     HEALTHY  age= 36.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  6 kept= 54
+  sub-87959409     HEALTHY  age= 71.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87959545     HEALTHY  age= 58.9 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87959589     HEALTHY  age= 58.4 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87959633     HEALTHY  age= 29.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  -- sub-87959677: no restEC file, skipped
+  sub-87959721     HEALTHY  age= 38.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87959765     HEALTHY  age= 20.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87959813     HEALTHY  age= 61.9 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87959857     HEALTHY  age= 26.9 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87959861     HEALTHY  age= 48.1 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87959905     HEALTHY  age= 48.6 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87959949     HEALTHY  age= 22.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87959993     HEALTHY  age= 22.1 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  6 kept= 54
+  sub-87960081     HEALTHY  age= 20.5 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960125     HEALTHY  age= 31.7 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  0 kept= 60
+  sub-87960169     HEALTHY  age= 30.7 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87960221     HEALTHY  age= 23.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87960265     HEALTHY  age= 24.8 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960309     HEALTHY  age= 62.8 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960353     HEALTHY  age= 38.7 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960397     HEALTHY  age= 71.7 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87960401     HEALTHY  age= 82.4 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960485     HEALTHY  age= 55.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960529     HEALTHY  age= 56.9 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87960573     HEALTHY  age= 19.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87960581     HEALTHY  age= 19.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960625     HEALTHY  age= 19.4 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87960669     HEALTHY  age= 44.9 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87960713     HEALTHY  age= 19.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960757     HEALTHY  age= 79.1 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960801     HEALTHY  age= 38.7 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  5 kept= 55
+  sub-87960845     HEALTHY  age= 35.9 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87960889     HEALTHY  age= 58.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  5 kept= 55
+  sub-87960933     HEALTHY  age= 58.6 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960977     HEALTHY  age= 51.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87960985     HEALTHY  age= 36.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87961029     HEALTHY  age= 19.6 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  5 kept= 55
+  sub-87961073     HEALTHY  age= 40.4 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87961117     HEALTHY  age= 19.7 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87961161     HEALTHY  age= 39.7 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87961205     HEALTHY  age= 60.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87961249     HEALTHY  age= 36.8 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87961293     HEALTHY  age= 33.1 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87961337     HEALTHY  age= 43.2 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87961341     HEALTHY  age= 18.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87961389     HEALTHY  age= 19.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87961433     HEALTHY  age= 68.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87961477     HEALTHY  age= 68.6 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87961521     HEALTHY  age= 18.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87961653     HEALTHY  age= 32.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87961697     HEALTHY  age= 67.8 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87961701     HEALTHY  age= 32.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87961797     HEALTHY  age= 35.5 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87961841     HEALTHY  age= 47.8 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87961885     HEALTHY  age= 46.9 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87961929     HEALTHY  age= 19.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87961973     HEALTHY  age= 27.7 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87962017     HEALTHY  age= 21.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  -- sub-87962021: no restEC file, skipped
+  sub-87962065     HEALTHY  age= 56.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87962245     HEALTHY  age= 31.4 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87962289     HEALTHY  age= 48.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87962333     HEALTHY  age= 63.8 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87962377     HEALTHY  age= 50.5 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87962381     HEALTHY  age= 55.2 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87962425     HEALTHY  age= 34.9 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87962469     HEALTHY  age= 37.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87962513     HEALTHY  age= 36.8 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  -- sub-87962557: no restEC file, skipped
+  sub-87962605     HEALTHY  age= 62.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87962649     HEALTHY  age= 66.1 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87962693     HEALTHY  age= 73.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87962873     HEALTHY  age= 82.7 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87962917     HEALTHY  age= 59.6 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87962961     HEALTHY  age= 58.1 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87963053     HEALTHY  age= 69.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87963145     HEALTHY  age= 59.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87963233     HEALTHY  age= 63.4 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87963277     HEALTHY  age= 68.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87963461     HEALTHY  age= 54.6 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87963505     HEALTHY  age= 49.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87963821     HEALTHY  age= 44.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87963909     HEALTHY  age= 40.8 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87963953     HEALTHY  age= 40.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87963997     HEALTHY  age= 59.3 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87964041     HEALTHY  age= 49.2 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87964085     HEALTHY  age= 45.9 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87964129     HEALTHY  age= 45.6 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87964173     HEALTHY  age= 53.8 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87964181     HEALTHY  age= 62.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87964225     HEALTHY  age= 65.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87964269     HEALTHY  age= 48.7 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  5 kept= 55
+  sub-87964357     HEALTHY  age= 45.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87964401     HEALTHY  age= 52.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87964445     HEALTHY  age= 49.1 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  0 kept= 60
+  sub-87964489     HEALTHY  age= 41.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87964533     HEALTHY  age= 47.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87964577     HEALTHY  age= 45.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87964585     HEALTHY  age= 48.1 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87964761     HEALTHY  age= 51.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87965209     HEALTHY  age= 69.8 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87965297     HEALTHY  age= 61.7 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  -- sub-87965345: no restEC file, skipped
+  sub-87965705     HEALTHY  age= 62.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87965749     HEALTHY  age= 64.3 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87966069     HEALTHY  age= 52.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87966113     HEALTHY  age= 23.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87970521     HEALTHY  age= 68.7 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87971285     HEALTHY  age= 79.2 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87971381     HEALTHY  age= 53.8 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87974617     HEALTHY  age= 22.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87974621     HEALTHY  age= 21.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87974665     HEALTHY  age= 23.4 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87974709     HEALTHY  age= 20.3 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87974841     HEALTHY  age= 21.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87974973     HEALTHY  age= 24.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87976193     HEALTHY  age= 21.8 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87976369     HEALTHY  age= 20.9 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87976413     HEALTHY  age= 33.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87976457     HEALTHY  age= 20.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87976461     HEALTHY  age= 21.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87976505     HEALTHY  age= 40.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87976641     HEALTHY  age= 21.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87976773     HEALTHY  age= 20.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87976817     HEALTHY  age= 19.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87976953     HEALTHY  age= 20.9 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87977045     HEALTHY  age= 18.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87980197     HEALTHY  age= 27.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87980241     HEALTHY  age= 20.4 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87980329     HEALTHY  age= 20.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-87980373     HEALTHY  age= 22.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87980417     HEALTHY  age= 21.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-87980689     HEALTHY  age= 30.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87980869     HEALTHY  age= 20.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87980913     HEALTHY  age= 21.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-87982225     HEALTHY  age= 20.9 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-87982849     HEALTHY  age= 30.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88008997     HEALTHY  age= 23.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88015117     ADHD     age= 38.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88015565     ADHD     age= 47.3 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88020065     ADHD     age= 31.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88021365     ADHD     age= 37.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  5 kept= 55
+  sub-88022537     ADHD     age= 47.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88022853     ADHD     age= 18.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88024205     ADHD     age=  9.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88025325     ADHD     age= 27.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88025421     ADHD     age= 14.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88025785     ADHD     age= 40.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88025917     ADHD     age= 15.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88026545     ADHD     age= 55.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88026949     ADHD     age= 10.9 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88027805     ADHD     age= 52.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88028433     ADHD     age= 38.2 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88028613     ADHD     age= 55.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88029425     ADHD     age= 34.8 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88029557     ADHD     age= 27.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88029733     ADHD     age=  9.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88029921     ADHD     age= 14.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88030505     ADHD     age= 10.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88032753     ADHD     age= 13.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88034013     ADHD     age= 10.7 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88035273     ADHD     age= 23.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88035317     ADHD     age=  7.2 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88036265     ADHD     age=  9.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88037801     ADHD     age= 50.2 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88038473     ADHD     age= 11.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88038609     ADHD     age= 12.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88038697     ADHD     age=  8.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88038789     ADHD     age= 31.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88039281     ADHD     age=  6.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88040317     ADHD     age= 45.4 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  6 kept= 54
+  sub-88040853     ADHD     age= 20.2 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88040901     ADHD     age= 10.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88041081     ADHD     age= 21.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88041257     ADHD     age= 25.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88041349     ADHD     age= 12.2 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88041441     ADHD     age= 53.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88041485     ADHD     age=  9.9 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88041849     ADHD     age= 11.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88041893     HEALTHY  age= 47.3 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88041941     HEALTHY  age= 47.6 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88041985     ADHD     age=  8.5 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88042161     ADHD     age= 17.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88042661     ADHD     age=  7.3 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88042705     ADHD     age= 43.8 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88044189     ADHD     age= 10.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88045173     ADHD     age=  7.4 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88046213     ADHD     age= 17.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88046753     ADHD     age= 50.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88048729     HEALTHY  age= 32.8 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88049585     HEALTHY  age= 55.3 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88049761     ADHD     age= 16.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88050529     ADHD     age= 11.9 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88051073     HEALTHY  age= 26.5 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88051337     ADHD     age= 23.5 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88051837     ADHD     age= 39.8 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88052645     ADHD     age= 50.1 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88053137     ADHD     age= 20.4 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88053185     ADHD     age= 11.2 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88053273     ADHD     age=  9.4 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88053361     ADHD     age= 10.4 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88053453     HEALTHY  age= 44.4 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88053545     HEALTHY  age= 77.3 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88055121     HEALTHY  age= 58.5 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88055301     HEALTHY  age= 40.0 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88056021     ADHD     age=  8.7 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88056693     ADHD     age= 32.0 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88057101     ADHD     age= 37.4 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88057189     ADHD     age= 10.8 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88057461     HEALTHY  age= 33.1 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88057781     ADHD     age= 20.8 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88057869     HEALTHY  age= 28.5 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88058001     HEALTHY  age= 30.9 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88058589     ADHD     age= 48.6 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88058633     HEALTHY  age= 35.0 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88059305     ADHD     age= 20.0 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88059397     HEALTHY  age= 25.0 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88060609     ADHD     age= 28.2 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88060833     ADHD     age= 37.5 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88061325     ADHD     age= 28.8 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88061829     ADHD     age= 48.2 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88062189     ADHD     age= 41.0 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88063217     ADHD     age= 27.6 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88063265     ADHD     age= 45.0 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88064433     ADHD     age= 25.3 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88064477     ADHD     age= 46.8 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88065021     ADHD     age= 20.5 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  6 kept= 54
+  sub-88065285     ADHD     age= 26.1 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88065921     ADHD     age= 23.8 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88066909     ADHD     age= 36.0 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88067357     HEALTHY  age= 35.2 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88067449     ADHD     age= 34.0 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88067493     ADHD     age= 37.1 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88067541     ADHD     age= 19.8 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88067629     ADHD     age= 14.2 sex=1 fs=500  dur= 120.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88067717     ADHD     age= 32.3 sex=0 fs=500  dur= 120.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88067853     HEALTHY  age= 37.9 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88068841     HEALTHY  age= 52.3 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88069245     ADHD     age= 33.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88069289     ADHD     age= 30.1 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88070105     ADHD     age= 17.7 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88070417     ADHD     age=  8.3 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88070825     ADHD     age=  6.4 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88071185     ADHD     age= 14.8 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88071453     ADHD     age= 18.4 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88072037     ADHD     age= 36.9 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+  sub-88073029     HEALTHY  age= 28.7 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  3 kept= 57
+  sub-88073205     ADHD     age=  9.3 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88074021     ADHD     age= 30.0 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  1 kept= 59
+  sub-88075053     HEALTHY  age= 45.5 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88075101     ADHD     age= 10.0 sex=0 fs=500  dur= 121.0s  epochs total= 60 rejected=  4 kept= 56
+  sub-88076989     ADHD     age= 24.7 sex=1 fs=500  dur= 121.0s  epochs total= 60 rejected=  2 kept= 58
+TDBRAIN: 274 subjects loaded, 4 without restEC file, 0 unreadable
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage1_Epochs\D2_TDBRAIN_epochs.mat  (X: 15824 x 256 x 2, 64.8 MB)
+
+=============================== DATASET 3 : Mendeley adults (cell 4)
+  FADHD cell 4: 11 subjects x 11520 samples x 2 ch (45.0 s at 256 Hz)
+  FADHD_01   label=1 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FADHD_02   label=1 sex=0  epochs total= 22 rejected=  2 kept= 20
+  FADHD_03   label=1 sex=0  epochs total= 22 rejected=  2 kept= 20
+  FADHD_04   label=1 sex=0  epochs total= 22 rejected=  1 kept= 21
+  FADHD_05   label=1 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FADHD_06   label=1 sex=0  epochs total= 22 rejected=  0 kept= 22
+  -- FADHD subject 7 excluded (documented as corrupted)
+  FADHD_08   label=1 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FADHD_09   label=1 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FADHD_10   label=1 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FADHD_11   label=1 sex=0  epochs total= 22 rejected=  3 kept= 19
+  MADHD cell 4: 27 subjects x 11520 samples x 2 ch (45.0 s at 256 Hz)
+  MADHD_01   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_02   label=1 sex=1  epochs total= 22 rejected=  1 kept= 21
+  MADHD_03   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_04   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_05   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_06   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_07   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_08   label=1 sex=1  epochs total= 22 rejected=  1 kept= 21
+  MADHD_09   label=1 sex=1  epochs total= 22 rejected=  2 kept= 20
+  MADHD_10   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_11   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_12   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_13   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_14   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_15   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_16   label=1 sex=1  epochs total= 22 rejected=  1 kept= 21
+  MADHD_17   label=1 sex=1  epochs total= 22 rejected=  1 kept= 21
+  MADHD_18   label=1 sex=1  epochs total= 22 rejected=  2 kept= 20
+  MADHD_19   label=1 sex=1  epochs total= 22 rejected=  4 kept= 18
+  MADHD_20   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_21   label=1 sex=1  epochs total= 22 rejected=  1 kept= 21
+  MADHD_22   label=1 sex=1  epochs total= 22 rejected=  1 kept= 21
+  MADHD_23   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_24   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_25   label=1 sex=1  epochs total= 22 rejected= 10 kept= 12
+  MADHD_26   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MADHD_27   label=1 sex=1  epochs total= 22 rejected=  0 kept= 22
+  FC cell 4: 13 subjects x 11520 samples x 2 ch (45.0 s at 256 Hz)
+  FC_01      label=0 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FC_02      label=0 sex=0  epochs total= 22 rejected=  3 kept= 19
+  FC_03      label=0 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FC_04      label=0 sex=0  epochs total= 22 rejected=  1 kept= 21
+  FC_05      label=0 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FC_06      label=0 sex=0  epochs total= 22 rejected=  1 kept= 21
+  FC_07      label=0 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FC_08      label=0 sex=0  epochs total= 22 rejected=  1 kept= 21
+  FC_09      label=0 sex=0  epochs total= 22 rejected=  8 kept= 14
+  FC_10      label=0 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FC_11      label=0 sex=0  epochs total= 22 rejected=  1 kept= 21
+  FC_12      label=0 sex=0  epochs total= 22 rejected=  0 kept= 22
+  FC_13      label=0 sex=0  epochs total= 22 rejected=  0 kept= 22
+  MC cell 4: 29 subjects x 11520 samples x 2 ch (45.0 s at 256 Hz)
+  MC_01      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_02      label=0 sex=1  epochs total= 22 rejected=  2 kept= 20
+  MC_03      label=0 sex=1  epochs total= 22 rejected=  4 kept= 18
+  MC_04      label=0 sex=1  epochs total= 22 rejected=  5 kept= 17
+  MC_05      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_06      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_07      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_08      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_09      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_10      label=0 sex=1  epochs total= 22 rejected=  1 kept= 21
+  MC_11      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_12      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_13      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_14      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_15      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_16      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_17      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_18      label=0 sex=1  epochs total= 22 rejected=  2 kept= 20
+  MC_19      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_20      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_21      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_22      label=0 sex=1  epochs total= 22 rejected=  6 kept= 16
+  MC_23      label=0 sex=1  epochs total= 22 rejected=  1 kept= 21
+  MC_24      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_25      label=0 sex=1  epochs total= 22 rejected=  1 kept= 21
+  MC_26      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_27      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_28      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  MC_29      label=0 sex=1  epochs total= 22 rejected=  0 kept= 22
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage1_Epochs\D3_MENDELEY_epochs.mat  (X: 1669 x 256 x 2, 6.8 MB)
+
+=============================== SUMMARY
+IEEE      subjects=121 (ADHD  61 / HC  60)  epochs= 6590 (ADHD  3370 / HC  3220)  epochs/subject: min 27, median 60, max 60
+TDBRAIN   subjects=274 (ADHD  95 / HC 179)  epochs=15824 (ADHD  5477 / HC 10347)  epochs/subject: min 54, median 58, max 60
+MENDELEY  subjects= 79 (ADHD  37 / HC  42)  epochs= 1669 (ADHD   782 / HC   887)  epochs/subject: min 12, median 22, max 22
+PSD figure written: C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage1_Epochs\Stage1_GroupPSD.png
+
+Checks to make by eye on the PSD figure:
+  - TDBRAIN (eyes closed) must show a clear alpha peak near 8-12 Hz in both channels.
+  - No spike at 50 Hz in any panel (notch working); smooth roll-off above 45 Hz.
+  - IEEE/Mendeley (task) alpha is weaker but 1/f shape and no line noise expected.
+
+DONE. Send Stage1_Report.txt and Stage1_GroupPSD.png.
