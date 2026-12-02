@@ -1,0 +1,321 @@
+STAGE 4 - AMPLITUDE FEATURE VALIDATION   2026-09-11 23:44:20
+repeats=3 outer=5 inner=3 | uniform prior | permutations=100
+Cohort D1_IEEE      subjects=121 (ADHD  61 / HC  60) epochs= 6568 channels=19
+TDBRAIN matched: ADHD 56 (mean age 34.5, male 57%) vs HC 112 (mean age 34.7, male 57%)
+Cohort D2m_TDBRAIN  subjects=168 (ADHD  56 / HC 112) epochs= 9570 channels=26
+Cohort D3_MENDELEY  subjects= 79 (ADHD  37 / HC  42) epochs= 1669 channels=2
+
+================================================================ D1_IEEE | LV_full (19 features)
+  rep 1 DT   epoch BAL 59.4 AUC 0.622 | subject BAL 68.5 SEN 85.2 SPE 51.7 AUC 0.706 MCC 0.392
+  rep 1 kNN  epoch BAL 65.0 AUC 0.682 | subject BAL 69.2 SEN 93.4 SPE 45.0 AUC 0.713 MCC 0.440
+  rep 1 SVM  epoch BAL 64.7 AUC 0.707 | subject BAL 71.9 SEN 75.4 SPE 68.3 AUC 0.786 MCC 0.439
+  rep 1 RF   epoch BAL 63.3 AUC 0.686 | subject BAL 66.0 SEN 80.3 SPE 51.7 AUC 0.728 MCC 0.334
+  rep 2 DT   epoch BAL 59.5 AUC 0.632 | subject BAL 67.7 SEN 80.3 SPE 55.0 AUC 0.749 MCC 0.365
+  rep 2 kNN  epoch BAL 65.7 AUC 0.693 | subject BAL 68.4 SEN 93.4 SPE 43.3 AUC 0.748 MCC 0.426
+  rep 2 SVM  epoch BAL 64.7 AUC 0.709 | subject BAL 73.5 SEN 77.0 SPE 70.0 AUC 0.792 MCC 0.472
+  rep 2 RF   epoch BAL 65.5 AUC 0.718 | subject BAL 66.8 SEN 83.6 SPE 50.0 AUC 0.786 MCC 0.357
+  rep 3 DT   epoch BAL 61.2 AUC 0.647 | subject BAL 74.3 SEN 86.9 SPE 61.7 AUC 0.775 MCC 0.502
+  rep 3 kNN  epoch BAL 64.9 AUC 0.689 | subject BAL 68.4 SEN 88.5 SPE 48.3 AUC 0.742 MCC 0.403
+  rep 3 SVM  epoch BAL 64.7 AUC 0.704 | subject BAL 71.0 SEN 78.7 SPE 63.3 AUC 0.814 MCC 0.425
+  rep 3 RF   epoch BAL 63.9 AUC 0.703 | subject BAL 67.7 SEN 82.0 SPE 53.3 AUC 0.768 MCC 0.369
+  MEAN  DT   subject BAL 70.1 +/- 3.6  AUC 0.743 +/- 0.035
+  MEAN  kNN  subject BAL 68.7 +/- 0.5  AUC 0.734 +/- 0.019
+  MEAN  SVM  subject BAL 72.1 +/- 1.3  AUC 0.797 +/- 0.015
+  MEAN  RF   subject BAL 66.8 +/- 0.8  AUC 0.760 +/- 0.030
+
+================================================================ D1_IEEE | LV_1_30 (19 features)
+  rep 1 DT   epoch BAL 59.1 AUC 0.625 | subject BAL 65.2 SEN 75.4 SPE 55.0 AUC 0.715 MCC 0.311
+  rep 1 kNN  epoch BAL 64.9 AUC 0.679 | subject BAL 69.2 SEN 93.4 SPE 45.0 AUC 0.713 MCC 0.440
+  rep 1 SVM  epoch BAL 63.6 AUC 0.704 | subject BAL 68.6 SEN 68.9 SPE 68.3 AUC 0.763 MCC 0.372
+  rep 1 RF   epoch BAL 63.8 AUC 0.688 | subject BAL 66.8 SEN 83.6 SPE 50.0 AUC 0.733 MCC 0.357
+  rep 2 DT   epoch BAL 60.2 AUC 0.639 | subject BAL 65.2 SEN 77.0 SPE 53.3 AUC 0.733 MCC 0.313
+  rep 2 kNN  epoch BAL 65.3 AUC 0.693 | subject BAL 68.4 SEN 93.4 SPE 43.3 AUC 0.744 MCC 0.426
+  rep 2 SVM  epoch BAL 64.6 AUC 0.711 | subject BAL 72.7 SEN 78.7 SPE 66.7 AUC 0.793 MCC 0.457
+  rep 2 RF   epoch BAL 65.4 AUC 0.714 | subject BAL 67.6 SEN 86.9 SPE 48.3 AUC 0.783 MCC 0.382
+  rep 3 DT   epoch BAL 60.3 AUC 0.637 | subject BAL 67.7 SEN 80.3 SPE 55.0 AUC 0.745 MCC 0.365
+  rep 3 kNN  epoch BAL 64.5 AUC 0.686 | subject BAL 69.2 SEN 90.2 SPE 48.3 AUC 0.739 MCC 0.425
+  rep 3 SVM  epoch BAL 64.0 AUC 0.702 | subject BAL 69.3 SEN 80.3 SPE 58.3 AUC 0.810 MCC 0.397
+  rep 3 RF   epoch BAL 64.7 AUC 0.706 | subject BAL 67.7 SEN 82.0 SPE 53.3 AUC 0.772 MCC 0.369
+  MEAN  DT   subject BAL 66.0 +/- 1.4  AUC 0.731 +/- 0.015
+  MEAN  kNN  subject BAL 69.0 +/- 0.5  AUC 0.732 +/- 0.017
+  MEAN  SVM  subject BAL 70.2 +/- 2.2  AUC 0.789 +/- 0.024
+  MEAN  RF   subject BAL 67.4 +/- 0.5  AUC 0.763 +/- 0.026
+
+================================================================ D1_IEEE | ABP (76 features)
+  rep 1 DT   epoch BAL 58.4 AUC 0.617 | subject BAL 62.0 SEN 65.6 SPE 58.3 AUC 0.684 MCC 0.240
+  rep 1 kNN  epoch BAL 65.2 AUC 0.686 | subject BAL 66.7 SEN 95.1 SPE 38.3 AUC 0.722 MCC 0.407
+  rep 1 SVM  epoch BAL 62.0 AUC 0.687 | subject BAL 59.4 SEN 68.9 SPE 50.0 AUC 0.715 MCC 0.192
+  rep 1 RF   epoch BAL 61.9 AUC 0.680 | subject BAL 64.3 SEN 78.7 SPE 50.0 AUC 0.702 MCC 0.300
+  rep 2 DT   epoch BAL 56.7 AUC 0.602 | subject BAL 66.0 SEN 75.4 SPE 56.7 AUC 0.650 MCC 0.327
+  rep 2 kNN  epoch BAL 65.6 AUC 0.716 | subject BAL 65.9 SEN 95.1 SPE 36.7 AUC 0.769 MCC 0.392
+  rep 2 SVM  epoch BAL 66.1 AUC 0.715 | subject BAL 69.3 SEN 80.3 SPE 58.3 AUC 0.752 MCC 0.397
+  rep 2 RF   epoch BAL 65.3 AUC 0.705 | subject BAL 66.0 SEN 82.0 SPE 50.0 AUC 0.734 MCC 0.338
+  rep 3 DT   epoch BAL 59.9 AUC 0.617 | subject BAL 66.8 SEN 82.0 SPE 51.7 AUC 0.717 MCC 0.353
+  rep 3 kNN  epoch BAL 64.9 AUC 0.687 | subject BAL 66.7 SEN 96.7 SPE 36.7 AUC 0.733 MCC 0.419
+  rep 3 SVM  epoch BAL 66.1 AUC 0.722 | subject BAL 68.5 SEN 80.3 SPE 56.7 AUC 0.749 MCC 0.381
+  rep 3 RF   epoch BAL 64.3 AUC 0.700 | subject BAL 69.3 SEN 80.3 SPE 58.3 AUC 0.727 MCC 0.397
+  MEAN  DT   subject BAL 64.9 +/- 2.6  AUC 0.684 +/- 0.033
+  MEAN  kNN  subject BAL 66.4 +/- 0.5  AUC 0.741 +/- 0.024
+  MEAN  SVM  subject BAL 65.8 +/- 5.5  AUC 0.739 +/- 0.021
+  MEAN  RF   subject BAL 66.6 +/- 2.5  AUC 0.721 +/- 0.017
+
+================================================================ D1_IEEE | HF_30_45 (19 features)
+  rep 1 DT   epoch BAL 57.3 AUC 0.598 | subject BAL 66.9 SEN 70.5 SPE 63.3 AUC 0.689 MCC 0.339
+  rep 1 kNN  epoch BAL 59.3 AUC 0.617 | subject BAL 61.9 SEN 77.0 SPE 46.7 AUC 0.656 MCC 0.249
+  rep 1 SVM  epoch BAL 61.5 AUC 0.652 | subject BAL 66.9 SEN 67.2 SPE 66.7 AUC 0.690 MCC 0.339
+  rep 1 RF   epoch BAL 62.3 AUC 0.654 | subject BAL 67.8 SEN 68.9 SPE 66.7 AUC 0.687 MCC 0.355
+  rep 2 DT   epoch BAL 58.3 AUC 0.597 | subject BAL 66.9 SEN 70.5 SPE 63.3 AUC 0.708 MCC 0.339
+  rep 2 kNN  epoch BAL 62.1 AUC 0.660 | subject BAL 63.5 SEN 80.3 SPE 46.7 AUC 0.712 MCC 0.287
+  rep 2 SVM  epoch BAL 65.8 AUC 0.696 | subject BAL 72.7 SEN 73.8 SPE 71.7 AUC 0.747 MCC 0.454
+  rep 2 RF   epoch BAL 64.4 AUC 0.677 | subject BAL 72.7 SEN 80.3 SPE 65.0 AUC 0.727 MCC 0.459
+  rep 3 DT   epoch BAL 57.6 AUC 0.608 | subject BAL 62.8 SEN 63.9 SPE 61.7 AUC 0.673 MCC 0.256
+  rep 3 kNN  epoch BAL 61.1 AUC 0.646 | subject BAL 61.9 SEN 77.0 SPE 46.7 AUC 0.692 MCC 0.249
+  rep 3 SVM  epoch BAL 65.7 AUC 0.700 | subject BAL 71.9 SEN 72.1 SPE 71.7 AUC 0.742 MCC 0.438
+  rep 3 RF   epoch BAL 63.5 AUC 0.677 | subject BAL 67.7 SEN 70.5 SPE 65.0 AUC 0.725 MCC 0.356
+  MEAN  DT   subject BAL 65.5 +/- 2.4  AUC 0.690 +/- 0.017
+  MEAN  kNN  subject BAL 62.4 +/- 0.9  AUC 0.687 +/- 0.028
+  MEAN  SVM  subject BAL 70.5 +/- 3.1  AUC 0.727 +/- 0.032
+  MEAN  RF   subject BAL 69.4 +/- 2.8  AUC 0.713 +/- 0.022
+
+================================================================ D1_IEEE | RelBP (95 features)
+  rep 1 DT   epoch BAL 56.8 AUC 0.592 | subject BAL 63.6 SEN 73.8 SPE 53.3 AUC 0.687 MCC 0.277
+  rep 1 kNN  epoch BAL 61.6 AUC 0.662 | subject BAL 64.2 SEN 93.4 SPE 35.0 AUC 0.747 MCC 0.351
+  rep 1 SVM  epoch BAL 61.6 AUC 0.668 | subject BAL 67.7 SEN 73.8 SPE 61.7 AUC 0.750 MCC 0.357
+  rep 1 RF   epoch BAL 60.8 AUC 0.657 | subject BAL 64.3 SEN 78.7 SPE 50.0 AUC 0.722 MCC 0.300
+  rep 2 DT   epoch BAL 56.7 AUC 0.603 | subject BAL 67.7 SEN 73.8 SPE 61.7 AUC 0.718 MCC 0.357
+  rep 2 kNN  epoch BAL 61.4 AUC 0.664 | subject BAL 63.4 SEN 93.4 SPE 33.3 AUC 0.757 MCC 0.336
+  rep 2 SVM  epoch BAL 61.7 AUC 0.667 | subject BAL 68.5 SEN 77.0 SPE 60.0 AUC 0.775 MCC 0.376
+  rep 2 RF   epoch BAL 61.5 AUC 0.658 | subject BAL 65.1 SEN 83.6 SPE 46.7 AUC 0.728 MCC 0.326
+  rep 3 DT   epoch BAL 55.7 AUC 0.575 | subject BAL 59.5 SEN 63.9 SPE 55.0 AUC 0.679 MCC 0.190
+  rep 3 kNN  epoch BAL 62.1 AUC 0.661 | subject BAL 65.9 SEN 95.1 SPE 36.7 AUC 0.736 MCC 0.392
+  rep 3 SVM  epoch BAL 61.5 AUC 0.671 | subject BAL 71.0 SEN 80.3 SPE 61.7 AUC 0.777 MCC 0.428
+  rep 3 RF   epoch BAL 60.2 AUC 0.648 | subject BAL 60.2 SEN 73.8 SPE 46.7 AUC 0.707 MCC 0.212
+  MEAN  DT   subject BAL 63.6 +/- 4.1  AUC 0.695 +/- 0.020
+  MEAN  kNN  subject BAL 64.5 +/- 1.3  AUC 0.747 +/- 0.011
+  MEAN  SVM  subject BAL 69.1 +/- 1.7  AUC 0.767 +/- 0.015
+  MEAN  RF   subject BAL 63.2 +/- 2.6  AUC 0.719 +/- 0.011
+
+================================================================ D2m_TDBRAIN | LV_full (26 features)
+  rep 1 DT   epoch BAL 72.3 AUC 0.788 | subject BAL 80.4 SEN 87.5 SPE 73.2 AUC 0.881 MCC 0.573
+  rep 1 kNN  epoch BAL 75.2 AUC 0.825 | subject BAL 80.4 SEN 83.9 SPE 76.8 AUC 0.864 MCC 0.577
+  rep 1 SVM  epoch BAL 75.6 AUC 0.825 | subject BAL 79.0 SEN 92.9 SPE 65.2 AUC 0.860 MCC 0.549
+  rep 1 RF   epoch BAL 76.7 AUC 0.846 | subject BAL 79.0 SEN 82.1 SPE 75.9 AUC 0.878 MCC 0.552
+  rep 2 DT   epoch BAL 73.3 AUC 0.801 | subject BAL 81.2 SEN 89.3 SPE 73.2 AUC 0.863 MCC 0.590
+  rep 2 kNN  epoch BAL 75.1 AUC 0.810 | subject BAL 80.8 SEN 85.7 SPE 75.9 AUC 0.854 MCC 0.584
+  rep 2 SVM  epoch BAL 75.3 AUC 0.823 | subject BAL 79.5 SEN 89.3 SPE 69.6 AUC 0.865 MCC 0.556
+  rep 2 RF   epoch BAL 75.6 AUC 0.838 | subject BAL 80.4 SEN 83.9 SPE 76.8 AUC 0.871 MCC 0.577
+  rep 3 DT   epoch BAL 72.6 AUC 0.807 | subject BAL 79.9 SEN 85.7 SPE 74.1 AUC 0.877 MCC 0.566
+  rep 3 kNN  epoch BAL 75.1 AUC 0.807 | subject BAL 80.8 SEN 85.7 SPE 75.9 AUC 0.860 MCC 0.584
+  rep 3 SVM  epoch BAL 76.1 AUC 0.830 | subject BAL 79.9 SEN 91.1 SPE 68.8 AUC 0.868 MCC 0.564
+  rep 3 RF   epoch BAL 76.8 AUC 0.849 | subject BAL 80.4 SEN 85.7 SPE 75.0 AUC 0.882 MCC 0.575
+  MEAN  DT   subject BAL 80.5 +/- 0.7  AUC 0.874 +/- 0.009
+  MEAN  kNN  subject BAL 80.7 +/- 0.3  AUC 0.860 +/- 0.005
+  MEAN  SVM  subject BAL 79.5 +/- 0.4  AUC 0.865 +/- 0.004
+  MEAN  RF   subject BAL 79.9 +/- 0.8  AUC 0.877 +/- 0.005
+
+================================================================ D2m_TDBRAIN | LV_1_30 (26 features)
+  rep 1 DT   epoch BAL 72.2 AUC 0.808 | subject BAL 79.0 SEN 82.1 SPE 75.9 AUC 0.866 MCC 0.552
+  rep 1 kNN  epoch BAL 74.4 AUC 0.816 | subject BAL 78.6 SEN 83.9 SPE 73.2 AUC 0.863 MCC 0.541
+  rep 1 SVM  epoch BAL 76.0 AUC 0.831 | subject BAL 81.7 SEN 96.4 SPE 67.0 AUC 0.864 MCC 0.600
+  rep 1 RF   epoch BAL 76.9 AUC 0.849 | subject BAL 79.0 SEN 82.1 SPE 75.9 AUC 0.880 MCC 0.552
+  rep 2 DT   epoch BAL 72.2 AUC 0.804 | subject BAL 78.6 SEN 82.1 SPE 75.0 AUC 0.868 MCC 0.543
+  rep 2 kNN  epoch BAL 75.7 AUC 0.822 | subject BAL 83.0 SEN 89.3 SPE 76.8 AUC 0.866 MCC 0.626
+  rep 2 SVM  epoch BAL 76.0 AUC 0.827 | subject BAL 79.9 SEN 89.3 SPE 70.5 AUC 0.867 MCC 0.564
+  rep 2 RF   epoch BAL 76.3 AUC 0.843 | subject BAL 79.0 SEN 82.1 SPE 75.9 AUC 0.875 MCC 0.552
+  rep 3 DT   epoch BAL 73.8 AUC 0.815 | subject BAL 79.5 SEN 85.7 SPE 73.2 AUC 0.881 MCC 0.557
+  rep 3 kNN  epoch BAL 75.6 AUC 0.820 | subject BAL 80.8 SEN 87.5 SPE 74.1 AUC 0.867 MCC 0.582
+  rep 3 SVM  epoch BAL 77.3 AUC 0.835 | subject BAL 80.8 SEN 91.1 SPE 70.5 AUC 0.869 MCC 0.581
+  rep 3 RF   epoch BAL 77.0 AUC 0.856 | subject BAL 80.8 SEN 85.7 SPE 75.9 AUC 0.889 MCC 0.584
+  MEAN  DT   subject BAL 79.0 +/- 0.4  AUC 0.872 +/- 0.008
+  MEAN  kNN  subject BAL 80.8 +/- 2.2  AUC 0.865 +/- 0.002
+  MEAN  SVM  subject BAL 80.8 +/- 0.9  AUC 0.866 +/- 0.003
+  MEAN  RF   subject BAL 79.6 +/- 1.0  AUC 0.881 +/- 0.007
+
+================================================================ D2m_TDBRAIN | ABP (104 features)
+  rep 1 DT   epoch BAL 70.2 AUC 0.737 | subject BAL 73.2 SEN 71.4 SPE 75.0 AUC 0.844 MCC 0.446
+  rep 1 kNN  epoch BAL 72.1 AUC 0.803 | subject BAL 74.6 SEN 75.0 SPE 74.1 AUC 0.844 MCC 0.469
+  rep 1 SVM  epoch BAL 76.3 AUC 0.830 | subject BAL 79.5 SEN 83.9 SPE 75.0 AUC 0.857 MCC 0.559
+  rep 1 RF   epoch BAL 74.1 AUC 0.836 | subject BAL 75.9 SEN 75.0 SPE 76.8 AUC 0.855 MCC 0.497
+  rep 2 DT   epoch BAL 70.2 AUC 0.776 | subject BAL 77.7 SEN 78.6 SPE 76.8 AUC 0.849 MCC 0.529
+  rep 2 kNN  epoch BAL 72.6 AUC 0.802 | subject BAL 74.6 SEN 75.0 SPE 74.1 AUC 0.841 MCC 0.469
+  rep 2 SVM  epoch BAL 77.5 AUC 0.842 | subject BAL 82.6 SEN 87.5 SPE 77.7 AUC 0.877 MCC 0.619
+  rep 2 RF   epoch BAL 74.8 AUC 0.833 | subject BAL 79.5 SEN 82.1 SPE 76.8 AUC 0.857 MCC 0.561
+  rep 3 DT   epoch BAL 71.4 AUC 0.770 | subject BAL 78.1 SEN 82.1 SPE 74.1 AUC 0.850 MCC 0.533
+  rep 3 kNN  epoch BAL 72.4 AUC 0.802 | subject BAL 77.2 SEN 78.6 SPE 75.9 AUC 0.851 MCC 0.520
+  rep 3 SVM  epoch BAL 77.7 AUC 0.843 | subject BAL 81.2 SEN 87.5 SPE 75.0 AUC 0.876 MCC 0.591
+  rep 3 RF   epoch BAL 74.6 AUC 0.836 | subject BAL 78.6 SEN 80.4 SPE 76.8 AUC 0.862 MCC 0.545
+  MEAN  DT   subject BAL 76.3 +/- 2.7  AUC 0.848 +/- 0.004
+  MEAN  kNN  subject BAL 75.4 +/- 1.5  AUC 0.845 +/- 0.005
+  MEAN  SVM  subject BAL 81.1 +/- 1.6  AUC 0.870 +/- 0.011
+  MEAN  RF   subject BAL 78.0 +/- 1.9  AUC 0.858 +/- 0.003
+
+================================================================ D2m_TDBRAIN | HF_30_45 (26 features)
+  rep 1 DT   epoch BAL 60.3 AUC 0.635 | subject BAL 68.3 SEN 62.5 SPE 74.1 AUC 0.700 MCC 0.355
+  rep 1 kNN  epoch BAL 66.6 AUC 0.704 | subject BAL 68.3 SEN 66.1 SPE 70.5 AUC 0.739 MCC 0.350
+  rep 1 SVM  epoch BAL 66.5 AUC 0.731 | subject BAL 67.0 SEN 64.3 SPE 69.6 AUC 0.761 MCC 0.324
+  rep 1 RF   epoch BAL 65.6 AUC 0.716 | subject BAL 69.6 SEN 60.7 SPE 78.6 AUC 0.750 MCC 0.390
+  rep 2 DT   epoch BAL 61.6 AUC 0.644 | subject BAL 67.4 SEN 57.1 SPE 77.7 AUC 0.715 MCC 0.347
+  rep 2 kNN  epoch BAL 66.4 AUC 0.714 | subject BAL 69.2 SEN 66.1 SPE 72.3 AUC 0.750 MCC 0.369
+  rep 2 SVM  epoch BAL 66.6 AUC 0.738 | subject BAL 66.1 SEN 67.9 SPE 64.3 AUC 0.760 MCC 0.304
+  rep 2 RF   epoch BAL 64.9 AUC 0.721 | subject BAL 67.9 SEN 57.1 SPE 78.6 AUC 0.752 MCC 0.357
+  rep 3 DT   epoch BAL 59.1 AUC 0.592 | subject BAL 62.5 SEN 55.4 SPE 69.6 AUC 0.669 MCC 0.242
+  rep 3 kNN  epoch BAL 65.2 AUC 0.689 | subject BAL 68.8 SEN 66.1 SPE 71.4 AUC 0.724 MCC 0.359
+  rep 3 SVM  epoch BAL 63.9 AUC 0.718 | subject BAL 65.2 SEN 64.3 SPE 66.1 AUC 0.743 MCC 0.288
+  rep 3 RF   epoch BAL 64.1 AUC 0.702 | subject BAL 68.3 SEN 60.7 SPE 75.9 AUC 0.734 MCC 0.359
+  MEAN  DT   subject BAL 66.1 +/- 3.1  AUC 0.695 +/- 0.023
+  MEAN  kNN  subject BAL 68.8 +/- 0.4  AUC 0.738 +/- 0.013
+  MEAN  SVM  subject BAL 66.1 +/- 0.9  AUC 0.755 +/- 0.010
+  MEAN  RF   subject BAL 68.6 +/- 0.9  AUC 0.746 +/- 0.010
+
+================================================================ D2m_TDBRAIN | RelBP (130 features)
+  rep 1 DT   epoch BAL 55.7 AUC 0.572 | subject BAL 58.5 SEN 41.1 SPE 75.9 AUC 0.683 MCC 0.175
+  rep 1 kNN  epoch BAL 55.7 AUC 0.598 | subject BAL 57.1 SEN 30.4 SPE 83.9 AUC 0.657 MCC 0.166
+  rep 1 SVM  epoch BAL 60.7 AUC 0.664 | subject BAL 63.8 SEN 53.6 SPE 74.1 AUC 0.744 MCC 0.273
+  rep 1 RF   epoch BAL 58.2 AUC 0.637 | subject BAL 62.1 SEN 41.1 SPE 83.0 AUC 0.703 MCC 0.262
+  rep 2 DT   epoch BAL 57.0 AUC 0.585 | subject BAL 60.7 SEN 39.3 SPE 82.1 AUC 0.751 MCC 0.233
+  rep 2 kNN  epoch BAL 56.6 AUC 0.609 | subject BAL 59.4 SEN 33.9 SPE 84.8 AUC 0.683 MCC 0.215
+  rep 2 SVM  epoch BAL 60.9 AUC 0.669 | subject BAL 65.6 SEN 53.6 SPE 77.7 AUC 0.761 MCC 0.314
+  rep 2 RF   epoch BAL 59.8 AUC 0.659 | subject BAL 58.0 SEN 28.6 SPE 87.5 AUC 0.755 MCC 0.198
+  rep 3 DT   epoch BAL 55.8 AUC 0.561 | subject BAL 65.6 SEN 46.4 SPE 84.8 AUC 0.696 MCC 0.338
+  rep 3 kNN  epoch BAL 56.4 AUC 0.590 | subject BAL 60.3 SEN 33.9 SPE 86.6 AUC 0.677 MCC 0.241
+  rep 3 SVM  epoch BAL 59.1 AUC 0.648 | subject BAL 62.5 SEN 44.6 SPE 80.4 AUC 0.738 MCC 0.263
+  rep 3 RF   epoch BAL 58.1 AUC 0.635 | subject BAL 58.5 SEN 30.4 SPE 86.6 AUC 0.698 MCC 0.204
+  MEAN  DT   subject BAL 61.6 +/- 3.7  AUC 0.710 +/- 0.036
+  MEAN  kNN  subject BAL 58.9 +/- 1.6  AUC 0.673 +/- 0.014
+  MEAN  SVM  subject BAL 64.0 +/- 1.6  AUC 0.748 +/- 0.012
+  MEAN  RF   subject BAL 59.5 +/- 2.2  AUC 0.718 +/- 0.031
+
+================================================================ D2m_TDBRAIN | LV_1_30_ageResid (26 features)
+  rep 1 DT   epoch BAL 72.7 AUC 0.806 | subject BAL 79.9 SEN 83.9 SPE 75.9 AUC 0.876 MCC 0.568
+  rep 1 kNN  epoch BAL 75.6 AUC 0.832 | subject BAL 80.8 SEN 85.7 SPE 75.9 AUC 0.875 MCC 0.584
+  rep 1 SVM  epoch BAL 75.7 AUC 0.828 | subject BAL 78.6 SEN 92.9 SPE 64.3 AUC 0.861 MCC 0.541
+  rep 1 RF   epoch BAL 76.5 AUC 0.846 | subject BAL 79.0 SEN 82.1 SPE 75.9 AUC 0.880 MCC 0.552
+  rep 2 DT   epoch BAL 73.6 AUC 0.803 | subject BAL 80.4 SEN 85.7 SPE 75.0 AUC 0.875 MCC 0.575
+  rep 2 kNN  epoch BAL 76.0 AUC 0.832 | subject BAL 82.1 SEN 87.5 SPE 76.8 AUC 0.874 MCC 0.610
+  rep 2 SVM  epoch BAL 75.1 AUC 0.823 | subject BAL 79.5 SEN 85.7 SPE 73.2 AUC 0.873 MCC 0.557
+  rep 2 RF   epoch BAL 75.9 AUC 0.841 | subject BAL 79.5 SEN 82.1 SPE 76.8 AUC 0.883 MCC 0.561
+  rep 3 DT   epoch BAL 74.7 AUC 0.816 | subject BAL 80.8 SEN 87.5 SPE 74.1 AUC 0.898 MCC 0.582
+  rep 3 kNN  epoch BAL 76.4 AUC 0.827 | subject BAL 82.1 SEN 91.1 SPE 73.2 AUC 0.877 MCC 0.606
+  rep 3 SVM  epoch BAL 76.7 AUC 0.834 | subject BAL 77.7 SEN 89.3 SPE 66.1 AUC 0.868 MCC 0.523
+  rep 3 RF   epoch BAL 77.0 AUC 0.855 | subject BAL 79.9 SEN 85.7 SPE 74.1 AUC 0.891 MCC 0.566
+  MEAN  DT   subject BAL 80.4 +/- 0.4  AUC 0.883 +/- 0.013
+  MEAN  kNN  subject BAL 81.7 +/- 0.8  AUC 0.875 +/- 0.002
+  MEAN  SVM  subject BAL 78.6 +/- 0.9  AUC 0.867 +/- 0.006
+  MEAN  RF   subject BAL 79.5 +/- 0.4  AUC 0.885 +/- 0.006
+
+================================================================ D3_MENDELEY | LV_full (2 features)
+  rep 1 DT   epoch BAL 69.2 AUC 0.775 | subject BAL 76.6 SEN 67.6 SPE 85.7 AUC 0.870 MCC 0.545
+  rep 1 kNN  epoch BAL 70.5 AUC 0.802 | subject BAL 76.6 SEN 67.6 SPE 85.7 AUC 0.878 MCC 0.545
+  rep 1 SVM  epoch BAL 65.5 AUC 0.705 | subject BAL 74.3 SEN 67.6 SPE 81.0 AUC 0.839 MCC 0.491
+  rep 1 RF   epoch BAL 69.9 AUC 0.777 | subject BAL 78.2 SEN 73.0 SPE 83.3 AUC 0.866 MCC 0.567
+  rep 2 DT   epoch BAL 70.9 AUC 0.760 | subject BAL 82.0 SEN 78.4 SPE 85.7 AUC 0.875 MCC 0.644
+  rep 2 kNN  epoch BAL 72.7 AUC 0.810 | subject BAL 80.5 SEN 73.0 SPE 88.1 AUC 0.900 MCC 0.621
+  rep 2 SVM  epoch BAL 65.8 AUC 0.698 | subject BAL 74.1 SEN 64.9 SPE 83.3 AUC 0.847 MCC 0.493
+  rep 2 RF   epoch BAL 71.9 AUC 0.781 | subject BAL 82.9 SEN 73.0 SPE 92.9 AUC 0.882 MCC 0.677
+  rep 3 DT   epoch BAL 71.2 AUC 0.785 | subject BAL 75.9 SEN 75.7 SPE 76.2 AUC 0.885 MCC 0.518
+  rep 3 kNN  epoch BAL 71.9 AUC 0.804 | subject BAL 79.2 SEN 70.3 SPE 88.1 AUC 0.891 MCC 0.596
+  rep 3 SVM  epoch BAL 65.0 AUC 0.706 | subject BAL 70.0 SEN 56.8 SPE 83.3 AUC 0.834 MCC 0.418
+  rep 3 RF   epoch BAL 70.2 AUC 0.778 | subject BAL 76.8 SEN 70.3 SPE 83.3 AUC 0.878 MCC 0.542
+  MEAN  DT   subject BAL 78.2 +/- 3.3  AUC 0.876 +/- 0.008
+  MEAN  kNN  subject BAL 78.8 +/- 2.0  AUC 0.890 +/- 0.011
+  MEAN  SVM  subject BAL 72.8 +/- 2.4  AUC 0.840 +/- 0.006
+  MEAN  RF   subject BAL 79.3 +/- 3.2  AUC 0.876 +/- 0.008
+
+================================================================ D3_MENDELEY | LV_1_30 (2 features)
+  rep 1 DT   epoch BAL 70.7 AUC 0.792 | subject BAL 75.6 SEN 70.3 SPE 81.0 AUC 0.885 MCC 0.516
+  rep 1 kNN  epoch BAL 70.5 AUC 0.804 | subject BAL 76.8 SEN 70.3 SPE 83.3 AUC 0.885 MCC 0.542
+  rep 1 SVM  epoch BAL 66.5 AUC 0.704 | subject BAL 70.9 SEN 51.4 SPE 90.5 AUC 0.832 MCC 0.459
+  rep 1 RF   epoch BAL 70.0 AUC 0.779 | subject BAL 76.6 SEN 67.6 SPE 85.7 AUC 0.859 MCC 0.545
+  rep 2 DT   epoch BAL 70.6 AUC 0.773 | subject BAL 79.3 SEN 73.0 SPE 85.7 AUC 0.902 MCC 0.594
+  rep 2 kNN  epoch BAL 72.6 AUC 0.815 | subject BAL 83.1 SEN 75.7 SPE 90.5 AUC 0.896 MCC 0.672
+  rep 2 SVM  epoch BAL 65.1 AUC 0.688 | subject BAL 71.7 SEN 64.9 SPE 78.6 AUC 0.811 MCC 0.439
+  rep 2 RF   epoch BAL 70.3 AUC 0.780 | subject BAL 80.5 SEN 73.0 SPE 88.1 AUC 0.882 MCC 0.621
+  rep 3 DT   epoch BAL 70.9 AUC 0.794 | subject BAL 77.0 SEN 73.0 SPE 81.0 AUC 0.897 MCC 0.542
+  rep 3 kNN  epoch BAL 71.5 AUC 0.805 | subject BAL 83.2 SEN 78.4 SPE 88.1 AUC 0.894 MCC 0.670
+  rep 3 SVM  epoch BAL 65.6 AUC 0.713 | subject BAL 73.8 SEN 59.5 SPE 88.1 AUC 0.840 MCC 0.500
+  rep 3 RF   epoch BAL 70.4 AUC 0.787 | subject BAL 77.0 SEN 73.0 SPE 81.0 AUC 0.885 MCC 0.542
+  MEAN  DT   subject BAL 77.3 +/- 1.9  AUC 0.894 +/- 0.009
+  MEAN  kNN  subject BAL 81.0 +/- 3.7  AUC 0.892 +/- 0.006
+  MEAN  SVM  subject BAL 72.1 +/- 1.5  AUC 0.828 +/- 0.015
+  MEAN  RF   subject BAL 78.0 +/- 2.2  AUC 0.875 +/- 0.014
+
+================================================================ D3_MENDELEY | ABP (8 features)
+  rep 1 DT   epoch BAL 85.7 AUC 0.902 | subject BAL 92.4 SEN 91.9 SPE 92.9 AUC 0.986 MCC 0.847
+  rep 1 kNN  epoch BAL 89.1 AUC 0.948 | subject BAL 96.1 SEN 94.6 SPE 97.6 AUC 0.994 MCC 0.924
+  rep 1 SVM  epoch BAL 88.4 AUC 0.940 | subject BAL 93.4 SEN 89.2 SPE 97.6 AUC 0.990 MCC 0.875
+  rep 1 RF   epoch BAL 89.3 AUC 0.945 | subject BAL 94.8 SEN 91.9 SPE 97.6 AUC 0.993 MCC 0.899
+  rep 2 DT   epoch BAL 85.1 AUC 0.898 | subject BAL 93.4 SEN 89.2 SPE 97.6 AUC 0.988 MCC 0.875
+  rep 2 kNN  epoch BAL 89.5 AUC 0.952 | subject BAL 94.8 SEN 91.9 SPE 97.6 AUC 0.997 MCC 0.899
+  rep 2 SVM  epoch BAL 87.9 AUC 0.939 | subject BAL 93.4 SEN 89.2 SPE 97.6 AUC 0.988 MCC 0.875
+  rep 2 RF   epoch BAL 89.6 AUC 0.950 | subject BAL 93.4 SEN 89.2 SPE 97.6 AUC 0.994 MCC 0.875
+  rep 3 DT   epoch BAL 86.7 AUC 0.901 | subject BAL 93.4 SEN 89.2 SPE 97.6 AUC 0.992 MCC 0.875
+  rep 3 kNN  epoch BAL 89.6 AUC 0.950 | subject BAL 94.8 SEN 91.9 SPE 97.6 AUC 0.995 MCC 0.899
+  rep 3 SVM  epoch BAL 87.8 AUC 0.937 | subject BAL 93.4 SEN 89.2 SPE 97.6 AUC 0.989 MCC 0.875
+  rep 3 RF   epoch BAL 89.1 AUC 0.945 | subject BAL 94.8 SEN 91.9 SPE 97.6 AUC 0.993 MCC 0.899
+  MEAN  DT   subject BAL 93.1 +/- 0.6  AUC 0.989 +/- 0.003
+  MEAN  kNN  subject BAL 95.2 +/- 0.8  AUC 0.995 +/- 0.002
+  MEAN  SVM  subject BAL 93.4 +/- 0.0  AUC 0.989 +/- 0.001
+  MEAN  RF   subject BAL 94.3 +/- 0.8  AUC 0.993 +/- 0.000
+
+================================================================ D3_MENDELEY | HF_30_45 (2 features)
+  rep 1 DT   epoch BAL 46.4 AUC 0.496 | subject BAL 40.5 SEN 40.5 SPE 40.5 AUC 0.476 MCC -0.189
+  rep 1 kNN  epoch BAL 49.1 AUC 0.499 | subject BAL 48.9 SEN 62.2 SPE 35.7 AUC 0.490 MCC -0.022
+  rep 1 SVM  epoch BAL 49.5 AUC 0.503 | subject BAL 49.6 SEN 54.1 SPE 45.2 AUC 0.488 MCC -0.007
+  rep 1 RF   epoch BAL 48.5 AUC 0.489 | subject BAL 40.7 SEN 43.2 SPE 38.1 AUC 0.466 MCC -0.187
+  rep 2 DT   epoch BAL 49.7 AUC 0.499 | subject BAL 51.3 SEN 62.2 SPE 40.5 AUC 0.489 MCC 0.027
+  rep 2 kNN  epoch BAL 47.8 AUC 0.483 | subject BAL 43.5 SEN 51.4 SPE 35.7 AUC 0.447 MCC -0.131
+  rep 2 SVM  epoch BAL 51.2 AUC 0.512 | subject BAL 52.5 SEN 62.2 SPE 42.9 AUC 0.535 MCC 0.051
+  rep 2 RF   epoch BAL 48.1 AUC 0.476 | subject BAL 50.0 SEN 59.5 SPE 40.5 AUC 0.447 MCC -0.001
+  rep 3 DT   epoch BAL 50.5 AUC 0.499 | subject BAL 51.2 SEN 59.5 SPE 42.9 AUC 0.501 MCC 0.023
+  rep 3 kNN  epoch BAL 49.5 AUC 0.495 | subject BAL 48.5 SEN 54.1 SPE 42.9 AUC 0.474 MCC -0.031
+  rep 3 SVM  epoch BAL 50.2 AUC 0.507 | subject BAL 54.1 SEN 48.6 SPE 59.5 AUC 0.495 MCC 0.082
+  rep 3 RF   epoch BAL 48.6 AUC 0.492 | subject BAL 45.6 SEN 45.9 SPE 45.2 AUC 0.472 MCC -0.088
+  MEAN  DT   subject BAL 47.7 +/- 6.2  AUC 0.489 +/- 0.013
+  MEAN  kNN  subject BAL 47.0 +/- 3.0  AUC 0.470 +/- 0.021
+  MEAN  SVM  subject BAL 52.1 +/- 2.3  AUC 0.506 +/- 0.025
+  MEAN  RF   subject BAL 45.4 +/- 4.7  AUC 0.462 +/- 0.013
+
+================================================================ D3_MENDELEY | RelBP (10 features)
+  rep 1 DT   epoch BAL 88.4 AUC 0.947 | subject BAL 91.0 SEN 89.2 SPE 92.9 AUC 0.994 MCC 0.822
+  rep 1 kNN  epoch BAL 89.5 AUC 0.945 | subject BAL 96.1 SEN 94.6 SPE 97.6 AUC 0.992 MCC 0.924
+  rep 1 SVM  epoch BAL 89.3 AUC 0.945 | subject BAL 96.1 SEN 94.6 SPE 97.6 AUC 0.995 MCC 0.924
+  rep 1 RF   epoch BAL 89.6 AUC 0.958 | subject BAL 94.9 SEN 94.6 SPE 95.2 AUC 0.995 MCC 0.898
+  rep 2 DT   epoch BAL 89.1 AUC 0.947 | subject BAL 94.9 SEN 94.6 SPE 95.2 AUC 0.995 MCC 0.898
+  rep 2 kNN  epoch BAL 89.4 AUC 0.948 | subject BAL 94.9 SEN 94.6 SPE 95.2 AUC 0.993 MCC 0.898
+  rep 2 SVM  epoch BAL 89.1 AUC 0.944 | subject BAL 96.1 SEN 94.6 SPE 97.6 AUC 0.994 MCC 0.924
+  rep 2 RF   epoch BAL 89.7 AUC 0.961 | subject BAL 93.6 SEN 91.9 SPE 95.2 AUC 0.994 MCC 0.873
+  rep 3 DT   epoch BAL 88.6 AUC 0.945 | subject BAL 93.7 SEN 94.6 SPE 92.9 AUC 0.995 MCC 0.873
+  rep 3 kNN  epoch BAL 89.0 AUC 0.949 | subject BAL 94.9 SEN 94.6 SPE 95.2 AUC 0.994 MCC 0.898
+  rep 3 SVM  epoch BAL 89.4 AUC 0.943 | subject BAL 94.9 SEN 94.6 SPE 95.2 AUC 0.995 MCC 0.898
+  rep 3 RF   epoch BAL 89.6 AUC 0.959 | subject BAL 94.9 SEN 94.6 SPE 95.2 AUC 0.996 MCC 0.898
+  MEAN  DT   subject BAL 93.2 +/- 2.0  AUC 0.995 +/- 0.000
+  MEAN  kNN  subject BAL 95.3 +/- 0.7  AUC 0.993 +/- 0.001
+  MEAN  SVM  subject BAL 95.7 +/- 0.7  AUC 0.995 +/- 0.001
+  MEAN  RF   subject BAL 94.5 +/- 0.8  AUC 0.995 +/- 0.001
+
+================================================================ B. PER-CHANNEL SUBJECT-LEVEL AUC / COHEN d (LV_1_30)
+  D1_IEEE: channels by AUC: Cz 0.63 (d=0.34), C3 0.59 (d=0.22), C4 0.58 (d=0.14), O1 0.58 (d=0.09), Fz 0.55 (d=0.05), T6 0.54 (d=-0.04), Fp1 0.53 (d=-0.06), Pz 0.53 (d=-0.08), F7 0.52 (d=-0.07), T3 0.51 (d=-0.12), P3 0.49 (d=-0.13), T4 0.48 (d=-0.21), F4 0.46 (d=-0.34), F3 0.43 (d=-0.30), O2 0.43 (d=-0.44), F8 0.42 (d=-0.42), T5 0.39 (d=-0.37), Fp2 0.37 (d=-0.54), P4 0.31 (d=-0.76)
+  D2m_TDBRAIN: channels by AUC: O1 0.38 (d=-0.41), P7 0.38 (d=-0.42), F3 0.38 (d=-0.51), Fp1 0.37 (d=-0.46), FC3 0.37 (d=-0.52), P3 0.36 (d=-0.51), CP3 0.36 (d=-0.52), C3 0.36 (d=-0.56), Fp2 0.36 (d=-0.54), FCz 0.35 (d=-0.59), Fz 0.35 (d=-0.61), Cz 0.35 (d=-0.60), F7 0.35 (d=-0.56), T7 0.35 (d=-0.55), Oz 0.34 (d=-0.56), Pz 0.33 (d=-0.65), F4 0.33 (d=-0.70), CPz 0.32 (d=-0.67), O2 0.32 (d=-0.67), FC4 0.30 (d=-0.81), P4 0.29 (d=-0.83), CP4 0.28 (d=-0.86), C4 0.27 (d=-0.87), F8 0.25 (d=-0.97), P8 0.24 (d=-1.06), T8 0.16 (d=-1.44)
+    correlation of LV_1_30 with age, median over channels r = -0.13 (max |r| = 0.25)
+  D3_MENDELEY: channels by AUC: F4 0.89 (d=1.43), Cz 0.85 (d=1.40)
+
+================================================================ C. PERMUTATION TEST (D2m TDBRAIN, LV_1_30, RF, 100 permutations)
+  20 permutations done (null BAL so far: mean 50.4, max 59.8)
+  40 permutations done (null BAL so far: mean 49.6, max 59.8)
+  60 permutations done (null BAL so far: mean 50.3, max 62.9)
+  80 permutations done (null BAL so far: mean 50.3, max 62.9)
+  100 permutations done (null BAL so far: mean 50.0, max 62.9)
+  observed subject BAL 78.6 (null mean 50.0, 95th pct 57.1)  p = 0.0099
+  observed subject AUC 0.882 (null mean 0.500, 95th pct 0.611)  p = 0.0099
+
+================================================================ D. TRANSFER on Cz+F4 (RF uniform prior)
+  LV_1_30  train D2m_TDBRAIN  -> test D3_MENDELEY  : epoch BAL 34.5 AUC 0.283 | subject BAL 27.6 AUC 0.145 MCC -0.447
+  LV_1_30  train D3_MENDELEY  -> test D2m_TDBRAIN  : epoch BAL 41.2 AUC 0.369 | subject BAL 39.7 AUC 0.336 MCC -0.194
+  LV_1_30  train D2m_TDBRAIN  -> test D1_IEEE      : epoch BAL 50.0 AUC 0.500 | subject BAL 50.0 AUC 0.500 MCC 0.000
+  LV_1_30  train D1_IEEE      -> test D2m_TDBRAIN  : epoch BAL 50.0 AUC 0.500 | subject BAL 50.0 AUC 0.500 MCC 0.000
+  ABP      train D2m_TDBRAIN  -> test D3_MENDELEY  : epoch BAL 49.0 AUC 0.409 | subject BAL 50.1 AUC 0.367 MCC 0.002
+  ABP      train D3_MENDELEY  -> test D2m_TDBRAIN  : epoch BAL 50.1 AUC 0.497 | subject BAL 50.0 AUC 0.500 MCC 0.000
+  ABP      train D2m_TDBRAIN  -> test D1_IEEE      : epoch BAL 50.0 AUC 0.505 | subject BAL 50.0 AUC 0.541 MCC 0.000
+  ABP      train D1_IEEE      -> test D2m_TDBRAIN  : epoch BAL 50.0 AUC 0.524 | subject BAL 50.0 AUC 0.554 MCC 0.000
+
+DONE. Send Stage4_Report.txt, the two CSVs and the two PNGs.
