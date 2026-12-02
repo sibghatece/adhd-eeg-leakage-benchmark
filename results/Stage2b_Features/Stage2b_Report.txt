@@ -1,0 +1,17 @@
+STAGE 2b - MULTICHANNEL FEATURES   2026-09-12 15:45:47
+
+=== D1_IEEE_epochs.mat already has features - skipped (SKIP_EXISTING)
+
+=== D2_TDBRAIN_epochs.mat already has features - skipped (SKIP_EXISTING)
+
+=== D3_MENDELEY_epochs.mat already has features - skipped (SKIP_EXISTING)
+
+=== BALLADEER : 7134 epochs x 29 ch -> 4408 PSR + 145 BP + 29 LV features
+  elapsed 4.5 min; epochs with an emd/ewt error: 2585; NaN fraction PSR 1.53%
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage2b_Features\D4_BALLADEER_features.mat
+
+=== OSF : 8617 epochs x 56 ch -> 8512 PSR + 280 BP + 56 LV features
+  elapsed 9.6 min; epochs with an emd/ewt error: 5572; NaN fraction PSR 1.26%
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage2b_Features\D5_OSF_features.mat
+
+DONE. Send Stage2b_Report.txt.
