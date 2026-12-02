@@ -1,0 +1,24 @@
+STAGE 8 - family "timedomain"   2026-09-12 19:02:55
+features per channel (7): logvar, mobility, complexity, skewness, kurtosis, zcr, linelength
+
+=== IEEE : 6568 epochs x 19 ch -> 133 features | 0.0 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\timedomain\D1_IEEE_timedomain.mat
+  top-5 subject-level |AUC|: O2_mobility 0.74, O2_zcr 0.73, P4_mobility 0.71, F8_zcr 0.70, F8_mobility 0.70
+
+=== TDBRAIN : 13204 epochs x 26 ch -> 182 features | 0.1 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\timedomain\D2_TDBRAIN_timedomain.mat
+  top-5 subject-level |AUC|: T8_logvar 0.84, T8_linelength 0.82, P8_linelength 0.79, F8_linelength 0.78, C4_linelength 0.77
+
+=== MENDELEY : 1669 epochs x 2 ch -> 14 features | 0.0 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\timedomain\D3_MENDELEY_timedomain.mat
+  top-5 subject-level |AUC|: F4_complexity 0.98, F4_mobility 0.97, F4_zcr 0.97, Cz_zcr 0.91, Cz_mobility 0.91
+
+=== BALLADEER : 7134 epochs x 29 ch -> 203 features | 0.0 min | epochs with errors 0 | NaN 0.98% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\timedomain\D4_BALLADEER_timedomain.mat
+  top-5 subject-level |AUC|: P8_skewness 0.66, Cz_skewness 0.66, P8_kurtosis 0.65, Fp1_kurtosis 0.65, Fz_skewness 0.65
+
+=== OSF : 8617 epochs x 56 ch -> 392 features | 0.1 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\timedomain\D5_OSF_timedomain.mat
+  top-5 subject-level |AUC|: CSD36_zcr 0.73, CSD36_mobility 0.73, CSD40_complexity 0.73, CSD09_zcr 0.72, CSD30_zcr 0.71
+
+DONE.
