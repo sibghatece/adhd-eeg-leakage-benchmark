@@ -1,0 +1,10 @@
+experiment,controls,n_pos,n_neg,age_pos,age_neg,BAL,BAL_sd,BAL_CI_lo,BAL_CI_hi,SEN,SPE,AUC,AUC_sd,MCC,perm_obs,perm_p,null_mean,null_max,MDD_labelledADHD,OCD_labelledADHD,INS_labelledADHD
+ADHD_vs_HC_matched,all controls,56,112,34.5,34.7,75.31,2.00,68.92,81.61,70.89,79.73,0.859,0.012,0.494,75.45,0.0010,50.17,65.62,77.5,77.8,73.3
+ADHD_vs_MDD_matched,none,56,112,34.5,41.6,41.03,3.08,36.47,45.84,22.05,60.00,0.353,0.040,-0.179,38.39,0.9970,50.13,64.73,NaN,NaN,NaN
+ADHD_vs_allOtherPatients,none,56,186,34.5,42.3,45.68,2.50,42.37,49.02,11.52,79.84,0.409,0.032,-0.095,44.70,0.9451,50.24,64.16,NaN,NaN,NaN
+anyPatient_vs_HC,all controls,242,176,40.5,40.4,82.80,0.81,79.22,86.20,90.37,75.23,0.871,0.006,0.670,82.28,0.0010,50.19,59.48,NaN,NaN,NaN
+MDD_vs_HC,all controls,120,176,43.2,40.4,81.36,1.12,77.24,85.23,86.04,76.68,0.872,0.006,0.616,82.25,0.0010,50.14,61.33,NaN,NaN,NaN
+ADHD_vs_HCref_matched,referred healthy,56,112,34.5,34.7,73.57,1.62,67.01,79.78,68.48,78.66,0.848,0.012,0.460,73.66,0.0010,49.87,64.73,80.0,77.8,73.3
+ADHD_vs_HCref_unmatched_ageSexReg,referred healthy,56,176,34.5,40.4,71.42,2.67,65.99,76.40,61.79,81.05,0.819,0.015,0.403,72.52,0.0010,50.08,61.69,79.2,63.9,80.0
+anyPatient_vs_HCref,referred healthy,242,176,40.5,40.4,82.80,0.81,79.22,86.20,90.37,75.23,0.871,0.006,0.670,82.28,0.0010,50.19,59.48,NaN,NaN,NaN
+MDD_vs_HCref,referred healthy,120,176,43.2,40.4,81.36,1.12,77.24,85.23,86.04,76.68,0.872,0.006,0.616,82.25,0.0010,50.14,61.33,NaN,NaN,NaN

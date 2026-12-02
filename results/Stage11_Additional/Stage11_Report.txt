@@ -1,0 +1,276 @@
+
+
+################ STAGE 11 - ADDITIONAL ANALYSES   2026-11-12 03:20:00
+permutations 1000 (PERM_TREES 50) | bootstrap 2000 | seed 2026
+
+======================================== PART A. TDBRAIN controls: formal status x referral indication
+participants sheet: 1363 rows, 1289 session-1 rows, 1303 unique IDs
+
+A1. Session-1 rows, all ages: formal_status (rows) x indication string (count)
+    HEALTHY   n= 183 : "HEALTHY"=183
+    ADHD      n=  95 : "ADHD"=94, "ADHD/OCD"=1
+    MDD       n= 166 : "MDD"=161, "MDD/BIPOLAR"=2, "MDD/ADHD"=1, "MDD/ANXIETY/TINNITUS"=1, "MDD/PAIN"=1
+    OCD       n=  37 : "OCD"=29, "MDD/OCD"=5, "NAN"=1, "OCD/ASD"=1, "OCD/DPS"=1
+    INSOMNIA  n=  30 : "INSOMNIA"=30
+
+A2. Session-1 rows, adults (>= 18 y): formal_status x indication string
+    HEALTHY   n= 182 : "HEALTHY"=182
+    ADHD      n=  56 : "ADHD"=55, "ADHD/OCD"=1
+    MDD       n= 166 : "MDD"=161, "MDD/BIPOLAR"=2, "MDD/ADHD"=1, "MDD/ANXIETY/TINNITUS"=1, "MDD/PAIN"=1
+    OCD       n=  36 : "OCD"=28, "MDD/OCD"=5, "NAN"=1, "OCD/ASD"=1, "OCD/DPS"=1
+    INSOMNIA  n=  30 : "INSOMNIA"=30
+
+A3. Indication counts over ALL session-1 rows (compare with Table 1 of the data paper, Healthy = 47 sessions)
+    MDD             350
+    ADHD            225
+    HEALTHY         183
+    SMC              86
+    OCD              53
+    TINNITUS         32
+    INSOMNIA         30
+    PARKINSON        25
+    DYSLEXIA         22
+    ANXIETY          18
+    PAIN             16
+    CHRONIC          14
+    NOS              14
+    PDD              14
+    BURNOUT          10
+    BIPOLAR           7
+    ASPERGER          6
+    ASD               5
+    WHIPLASH          4
+    DEPERSONALIZATION    3
+    MIGRAINE          3
+    EPILEPSY          2
+    GTS               2
+    PANIC             2
+    STROKE            2
+    TBI               2
+    ANOREXIA          1
+    C                 1
+    CONVERSION        1
+    DPS               1
+    DX                1
+    DYSCALCULIA       1
+    DYSPRAXIA         1
+    LYME              1
+    MSA               1
+    PTSD              1
+    TRAUMA            1
+    TUMOR             1
+    rows whose indication contains HEALTHY: 183 (all ages), 182 (adults)
+
+Stage 5 table: 419 rows; 418 meet the 10-epoch criterion. By group (all / kept): ADHD 56/56, HC 177/176, INSOMNIA 30/30, MDD 120/120, OCD 36/36
+
+A4. The 176 analysed healthy controls (formal_status HEALTHY, adult, session 1, >= 10 epochs) by referral indication:
+    indication "HEALTHY": 176
+    -> referred as healthy (indication HEALTHY only): 176 ; other or missing indication: 0
+A5. Study membership (Dataset column) of the analysed controls, referred-healthy vs other:
+    nan=176
+    
+    ADHD patients by referral indication: "ADHD"=55, "ADHD/OCD"=1
+
+A6. Global log power 1-30 Hz: Welch t, Cohen d, AUC
+    ADHD     vs HC all                           n= 56/176  d=-0.70  AUC=0.318  p=7.46e-06
+    MDD      vs HC all                           n=120/176  d=-0.61  AUC=0.342  p=4.50e-07
+    OCD      vs HC all                           n= 36/176  d=-0.79  AUC=0.298  p=1.58e-05
+    INSOMNIA vs HC all                           n= 30/176  d=-0.87  AUC=0.283  p=1.06e-04
+    ADHD     vs HC referred healthy              n= 56/176  d=-0.70  AUC=0.318  p=7.46e-06
+    MDD      vs HC referred healthy              n=120/176  d=-0.61  AUC=0.342  p=4.50e-07
+    OCD      vs HC referred healthy              n= 36/176  d=-0.79  AUC=0.298  p=1.58e-05
+    INSOMNIA vs HC referred healthy              n= 30/176  d=-0.87  AUC=0.283  p=1.06e-04
+    ADHD     vs HC other indication              insufficient n
+    MDD      vs HC other indication              insufficient n
+    OCD      vs HC other indication              insufficient n
+    INSOMNIA vs HC other indication              insufficient n
+    HC referred healthy vs HC other indication   insufficient n
+    ages: HC referred healthy 40.4 +/- 17.2 (n=176, male 42%); HC other NaN +/- NaN (n=0); ADHD 34.5 +/- 10.9 (n=56)
+
+Table 2 matched cohort recovered from the store: 56 ADHD + 112 HC (expected 56 + 112)
+
+  ADHD_vs_HC_matched                 [all controls] n=56/112 (age 34.5/34.7)
+     BAL 75.3 +/- 2.0  [95% CI 68.9, 81.6]  SEN 70.9  SPE 79.7  AUC 0.859 +/- 0.012  MCC 0.494
+     permutation: statistic 75.4, null mean 50.2, null max 65.6, p = 0.0010 (1000 shuffles)
+     other patients labelled ADHD: MDD 77.5%, OCD 77.8%, insomnia 73.3%
+
+  ADHD_vs_MDD_matched                [none] n=56/112 (age 34.5/41.6)
+     BAL 41.0 +/- 3.1  [95% CI 36.5, 45.8]  SEN 22.1  SPE 60.0  AUC 0.353 +/- 0.040  MCC -0.179
+     permutation: statistic 38.4, null mean 50.1, null max 64.7, p = 0.9970 (1000 shuffles)
+
+  ADHD_vs_allOtherPatients           [none] n=56/186 (age 34.5/42.3)
+     BAL 45.7 +/- 2.5  [95% CI 42.4, 49.0]  SEN 11.5  SPE 79.8  AUC 0.409 +/- 0.032  MCC -0.095
+     permutation: statistic 44.7, null mean 50.2, null max 64.2, p = 0.9451 (1000 shuffles)
+
+  anyPatient_vs_HC                   [all controls] n=242/176 (age 40.5/40.4)
+     BAL 82.8 +/- 0.8  [95% CI 79.2, 86.2]  SEN 90.4  SPE 75.2  AUC 0.871 +/- 0.006  MCC 0.670
+     permutation: statistic 82.3, null mean 50.2, null max 59.5, p = 0.0010 (1000 shuffles)
+
+  MDD_vs_HC                          [all controls] n=120/176 (age 43.2/40.4)
+     BAL 81.4 +/- 1.1  [95% CI 77.2, 85.2]  SEN 86.0  SPE 76.7  AUC 0.872 +/- 0.006  MCC 0.616
+     permutation: statistic 82.3, null mean 50.1, null max 61.3, p = 0.0010 (1000 shuffles)
+
+  ADHD_vs_HCref_matched              [referred healthy] n=56/112 (age 34.5/34.7)
+     BAL 73.6 +/- 1.6  [95% CI 67.0, 79.8]  SEN 68.5  SPE 78.7  AUC 0.848 +/- 0.012  MCC 0.460
+     permutation: statistic 73.7, null mean 49.9, null max 64.7, p = 0.0010 (1000 shuffles)
+     other patients labelled ADHD: MDD 80.0%, OCD 77.8%, insomnia 73.3%
+
+  ADHD_vs_HCref_unmatched_ageSexReg  [referred healthy] n=56/176 (age 34.5/40.4)
+     BAL 71.4 +/- 2.7  [95% CI 66.0, 76.4]  SEN 61.8  SPE 81.1  AUC 0.819 +/- 0.015  MCC 0.403
+     permutation: statistic 72.5, null mean 50.1, null max 61.7, p = 0.0010 (1000 shuffles)
+     other patients labelled ADHD: MDD 79.2%, OCD 63.9%, insomnia 80.0%
+
+  anyPatient_vs_HCref                [referred healthy] n=242/176 (age 40.5/40.4)
+     BAL 82.8 +/- 0.8  [95% CI 79.2, 86.2]  SEN 90.4  SPE 75.2  AUC 0.871 +/- 0.006  MCC 0.670
+     permutation: statistic 82.3, null mean 50.2, null max 59.5, p = 0.0010 (1000 shuffles)
+
+  MDD_vs_HCref                       [referred healthy] n=120/176 (age 43.2/40.4)
+     BAL 81.4 +/- 1.1  [95% CI 77.2, 85.2]  SEN 86.0  SPE 76.7  AUC 0.872 +/- 0.006  MCC 0.616
+     permutation: statistic 82.3, null mean 50.1, null max 61.3, p = 0.0010 (1000 shuffles)
+
+  ADHD_vs_HCother: too few participants (56/0), skipped
+
+======================================== PART F. Matched D2, 1-30 Hz log power (26 ch)
+cohort: 168 participants (ADHD 56), 9570 epochs
+  logpower_1_30                      BAL 80.2 +/- 1.7 [74.2, 85.7] AUC 0.881 | perm stat 78.6, null mean 50.1, 95th 57.6, max 63.4, p = 0.0010
+  logpower_1_30_ageRegressedInFold   BAL 78.6 +/- 2.3 [72.5, 84.3] AUC 0.879 | perm stat 79.9, null mean 50.0, 95th 57.1, max 64.3, p = 0.0010
+
+======================================== PART D. Cross-cohort transfer with Riemannian re-centring (per cohort, label-free)
+D1: 6568 epochs used of 6568 | matched D4: 4327 epochs used of 5062 (epochs with a missing channel among the 19 are excluded here)
+  D1_IEEE        -> D4m_BALLADEER  19 CAR full  perCohortZ             epoch BAL 51.7 AUC 0.513 | participant BAL 53.6 AUC 0.514 MCC 0.075
+  D1_IEEE        -> D4m_BALLADEER  19 CAR full  recentred              epoch BAL 51.2 AUC 0.505 | participant BAL 55.1 AUC 0.513 MCC 0.119
+  D1_IEEE        -> D4m_BALLADEER  19 CAR full  recentred+perCohortZ   epoch BAL 51.3 AUC 0.512 | participant BAL 55.0 AUC 0.531 MCC 0.104
+  D1_IEEE        -> D4m_BALLADEER  19 CAR corr  perCohortZ             epoch BAL 53.0 AUC 0.534 | participant BAL 53.6 AUC 0.565 MCC 0.075
+  D1_IEEE        -> D4m_BALLADEER  19 CAR corr  recentred              epoch BAL 52.9 AUC 0.533 | participant BAL 57.6 AUC 0.561 MCC 0.152
+  D1_IEEE        -> D4m_BALLADEER  19 CAR corr  recentred+perCohortZ   epoch BAL 53.2 AUC 0.530 | participant BAL 57.9 AUC 0.568 MCC 0.183
+  D4m_BALLADEER  -> D1_IEEE        19 CAR full  perCohortZ             epoch BAL 52.0 AUC 0.525 | participant BAL 50.5 AUC 0.527 MCC 0.010
+  D4m_BALLADEER  -> D1_IEEE        19 CAR full  recentred              epoch BAL 52.6 AUC 0.539 | participant BAL 50.4 AUC 0.543 MCC 0.007
+  D4m_BALLADEER  -> D1_IEEE        19 CAR full  recentred+perCohortZ   epoch BAL 50.9 AUC 0.516 | participant BAL 51.3 AUC 0.514 MCC 0.026
+  D4m_BALLADEER  -> D1_IEEE        19 CAR corr  perCohortZ             epoch BAL 51.4 AUC 0.518 | participant BAL 52.2 AUC 0.516 MCC 0.044
+  D4m_BALLADEER  -> D1_IEEE        19 CAR corr  recentred              epoch BAL 53.3 AUC 0.537 | participant BAL 53.8 AUC 0.571 MCC 0.078
+  D4m_BALLADEER  -> D1_IEEE        19 CAR corr  recentred+perCohortZ   epoch BAL 53.1 AUC 0.530 | participant BAL 55.5 AUC 0.558 MCC 0.118
+  D2m_TDBRAIN    -> D3_MENDELEY    Cz F4  full  perCohortZ             epoch BAL 40.5 AUC 0.357 | participant BAL 34.5 AUC 0.273 MCC -0.324
+  D2m_TDBRAIN    -> D3_MENDELEY    Cz F4  full  recentred              epoch BAL 37.5 AUC 0.307 | participant BAL 32.2 AUC 0.231 MCC -0.361
+  D2m_TDBRAIN    -> D3_MENDELEY    Cz F4  full  recentred+perCohortZ   epoch BAL 41.1 AUC 0.357 | participant BAL 36.5 AUC 0.273 MCC -0.300
+  D3_MENDELEY    -> D2m_TDBRAIN    Cz F4  full  perCohortZ             epoch BAL 41.5 AUC 0.375 | participant BAL 42.0 AUC 0.349 MCC -0.154
+  D3_MENDELEY    -> D2m_TDBRAIN    Cz F4  full  recentred              epoch BAL 41.8 AUC 0.373 | participant BAL 42.4 AUC 0.350 MCC -0.148
+  D3_MENDELEY    -> D2m_TDBRAIN    Cz F4  full  recentred+perCohortZ   epoch BAL 42.9 AUC 0.383 | participant BAL 45.1 AUC 0.362 MCC -0.094
+
+======================================== PART B. D4 known-effect check: older vs younger half (diagnosis balanced)
+all D4 participants with labels: 123 (ADHD 80, HC 43) | older half 62 (mean age 15.1, range 11-18), younger half 61 (mean age 9.1, range 6-13)
+ADHD share: older half 65%, younger half 66%
+  BandPower   ( 145 feat) P3 RF BAL 75.9 +/- 2.6 [68.1, 82.9] SEN 74.7 SPE 77.0 AUC 0.838 | perm stat 74.0 null mean 50.1 max 65.1 p = 0.0010
+  LogVar      (  29 feat) P3 RF BAL 75.7 +/- 1.4 [68.1, 82.7] SEN 67.7 SPE 83.6 AUC 0.848 | perm stat 74.9 null mean 50.1 max 67.6 p = 0.0010
+  riemannian  ( 435 feat) P3 RF BAL 71.0 +/- 2.5 [63.2, 78.9] SEN 66.7 SPE 75.4 AUC 0.844 | perm stat 75.7 null mean 50.1 max 66.0 p = 0.0010
+  Spearman correlation with age (participant means over epochs and channels): all / HC only / ADHD only
+    relative delta     rho -0.05 (p 6.0e-01) / +0.09 / -0.19
+    relative theta     rho -0.36 (p 4.2e-05) / -0.39 / -0.28
+    relative alpha     rho +0.15 (p 1.0e-01) / -0.11 / +0.39
+    relative beta      rho +0.19 (p 3.9e-02) / +0.15 / +0.20
+    relative thetabeta rho -0.17 (p 6.3e-02) / -0.02 / -0.28
+    global log variance rho -0.66 (p 1.1e-16) / -0.61 / -0.70
+
+======================================== PART C. Matched D4: P3 RF, without / with age regressed within training folds
+matched D4: 86 participants, mean age ADHD 11.8 / HC 13.4
+  BandPower   ( 145 feat) no regression BAL 67.4 +/- 1.2 [58.9, 75.6] AUC 0.675 | age regressed BAL 62.8 +/- 2.3 [54.3, 70.9] AUC 0.671
+  LogVar      (  29 feat) no regression BAL 53.1 +/- 3.7 [44.6, 61.8] AUC 0.526 | age regressed BAL 48.8 +/- 3.1 [40.7, 57.8] AUC 0.499
+  timedomain  ( 203 feat) no regression BAL 51.2 +/- 6.2 [43.8, 58.9] AUC 0.522 | age regressed BAL 52.3 +/- 1.2 [44.0, 60.5] AUC 0.534
+  entropy     ( 145 feat) no regression BAL 58.1 +/- 1.2 [48.4, 67.1] AUC 0.645 | age regressed BAL 57.8 +/- 1.8 [48.8, 66.7] AUC 0.628
+  nonlinear   ( 174 feat) no regression BAL 65.1 +/- 4.2 [56.8, 73.3] AUC 0.669 | age regressed BAL 63.6 +/- 1.8 [54.7, 72.5] AUC 0.680
+  wavelet     ( 464 feat) no regression BAL 60.1 +/- 1.3 [51.9, 67.8] AUC 0.558 | age regressed BAL 56.2 +/- 4.1 [48.8, 64.0] AUC 0.578
+  vmd         ( 464 feat) no regression BAL 64.7 +/- 2.9 [55.8, 73.3] AUC 0.651 | age regressed BAL 60.9 +/- 2.7 [51.7, 70.5] AUC 0.619
+  PSR         (4408 feat) no regression BAL 65.1 +/- 3.5 [56.2, 73.6] AUC 0.708 | age regressed BAL 66.7 +/- 0.7 [57.4, 75.2] AUC 0.709
+  riemannian  ( 435 feat) no regression BAL 63.2 +/- 5.9 [53.9, 71.7] AUC 0.673 | age regressed BAL 53.5 +/- 3.1 [45.0, 61.6] AUC 0.594
+  (the "no regression" column must equal the D4m row of Table 2; any difference means the run is not reproducing Stage 9)
+
+======================================== PART G. Table 2 participant-level 95% CIs (normal approximation, RF, P3)
+  D1_IEEE        BandPower 59.7 [51.3, 68.1]; LogVar 66.8 [58.9, 74.7]; timedomain 67.4 [59.3, 75.4]; entropy 67.4 [59.2, 75.7]; nonlinear 66.3 [58.1, 74.5]; wavelet 68.0 [59.8, 76.1]; vmd 66.0 [57.9, 74.2]; PSR 62.2 [53.7, 70.7]; riemannian 77.9 [70.7, 85.1];
+  D2m_TDBRAIN    BandPower 60.4 [53.0, 67.9]; LogVar 80.5 [74.3, 86.7]; timedomain 78.9 [72.4, 85.4]; entropy 69.2 [61.8, 76.6]; nonlinear 65.9 [58.3, 73.5]; wavelet 75.4 [68.5, 82.3]; vmd 65.5 [57.8, 73.1]; PSR 64.0 [56.3, 71.6]; riemannian 79.8 [73.5, 86.1];
+  D3_MENDELEY    BandPower 94.5 [89.4, 99.5]; LogVar 81.8 [73.4, 90.3]; timedomain 96.2 [91.9, 100.0]; entropy 94.9 [90.1, 99.8]; nonlinear 94.9 [90.1, 99.8]; wavelet 94.9 [90.1, 99.8]; vmd 96.7 [92.7, 100.0]; PSR 94.5 [89.4, 99.5]; riemannian 84.0 [76.0, 92.1];
+  D4m_BALLADEER  BandPower 67.4 [57.5, 77.3]; LogVar 53.1 [42.6, 63.6]; timedomain 51.2 [40.7, 61.6]; entropy 58.1 [47.7, 68.5]; nonlinear 65.1 [55.2, 75.1]; wavelet 60.1 [49.8, 70.3]; vmd 64.7 [54.7, 74.8]; PSR 65.1 [55.1, 75.1]; riemannian 63.2 [53.0, 73.4];
+  D5_OSF         BandPower 59.7 [51.5, 68.0]; LogVar 52.5 [45.8, 59.2]; timedomain 57.5 [49.4, 65.6]; entropy 65.2 [56.8, 73.5]; nonlinear 62.3 [54.2, 70.4]; wavelet 58.0 [49.9, 66.0]; vmd 61.0 [52.7, 69.2]; PSR 63.2 [55.1, 71.3]; riemannian 58.7 [51.4, 66.1];
+  EEGNet D1_IEEE        BAL 66.8 [59.1, 74.5]
+  EEGNet D2m_TDBRAIN    BAL 83.5 [78.0, 88.9]
+  EEGNet D3_MENDELEY    BAL 88.0 [81.0, 95.0]
+  EEGNet D4m_BALLADEER  BAL 53.5 [43.0, 64.0]
+  EEGNet D5_OSF         BAL 61.3 [52.6, 69.9]
+
+======================================== PART E. Covariance variants (Table 4(a)), 5 repetitions per row
+  D1_IEEE        frontal7/native/full     BAL 62.6 +/- 3.3 [55.1, 70.3] AUC 0.700 +/- 0.026
+  D1_IEEE        frontal7/native/diag     BAL 63.6 +/- 1.7 [56.1, 71.2] AUC 0.665 +/- 0.018
+  D1_IEEE        frontal7/native/offdiag  BAL 65.9 +/- 3.5 [58.4, 72.7] AUC 0.722 +/- 0.026
+  D1_IEEE        frontal7/native/corr     BAL 64.3 +/- 1.9 [56.8, 71.7] AUC 0.715 +/- 0.020
+  D1_IEEE        central9/native/full     BAL 74.0 +/- 1.4 [66.9, 80.8] AUC 0.839 +/- 0.023
+  D1_IEEE        central9/native/diag     BAL 67.9 +/- 1.5 [60.3, 75.8] AUC 0.751 +/- 0.016
+  D1_IEEE        central9/native/offdiag  BAL 72.7 +/- 3.8 [66.1, 79.3] AUC 0.827 +/- 0.020
+  D1_IEEE        central9/native/corr     BAL 73.0 +/- 2.1 [66.2, 79.8] AUC 0.822 +/- 0.023
+  D1_IEEE        all19/native/full        BAL 79.2 +/- 0.6 [72.5, 85.7] AUC 0.857 +/- 0.024
+  D1_IEEE        all19/native/diag        BAL 72.4 +/- 3.4 [65.2, 79.2] AUC 0.801 +/- 0.031
+  D1_IEEE        all19/native/offdiag     BAL 78.4 +/- 1.7 [71.6, 84.7] AUC 0.847 +/- 0.016
+  D1_IEEE        all19/native/corr        BAL 77.9 +/- 1.7 [71.4, 84.4] AUC 0.847 +/- 0.017
+  D1_IEEE        all19/CAR/full           BAL 78.3 +/- 2.0 [71.8, 84.6] AUC 0.855 +/- 0.024
+  D1_IEEE        all19/CAR/diag           BAL 71.5 +/- 4.0 [64.3, 78.5] AUC 0.764 +/- 0.033
+  D1_IEEE        all19/CAR/offdiag        BAL 78.7 +/- 2.9 [72.1, 85.5] AUC 0.846 +/- 0.021
+  D1_IEEE        all19/CAR/corr           BAL 76.9 +/- 1.2 [70.6, 83.2] AUC 0.849 +/- 0.025
+  D4m_BALLADEER  frontal7/native/full     BAL 55.6 +/- 3.2 [46.5, 64.2] AUC 0.604 +/- 0.025
+  D4m_BALLADEER  frontal7/native/diag     BAL 54.4 +/- 2.5 [45.6, 62.8] AUC 0.572 +/- 0.034
+  D4m_BALLADEER  frontal7/native/offdiag  BAL 59.8 +/- 2.4 [50.1, 68.4] AUC 0.636 +/- 0.028
+  D4m_BALLADEER  frontal7/native/corr     BAL 61.6 +/- 2.2 [52.4, 70.0] AUC 0.643 +/- 0.028
+  D4m_BALLADEER  central9/native/full     BAL 56.0 +/- 4.1 [47.2, 64.7] AUC 0.590 +/- 0.028
+  D4m_BALLADEER  central9/native/diag     BAL 53.5 +/- 4.7 [44.8, 62.1] AUC 0.565 +/- 0.049
+  D4m_BALLADEER  central9/native/offdiag  BAL 60.7 +/- 3.1 [51.9, 69.1] AUC 0.655 +/- 0.032
+  D4m_BALLADEER  central9/native/corr     BAL 60.5 +/- 2.6 [51.6, 68.6] AUC 0.649 +/- 0.024
+  D4m_BALLADEER  all19/native/full        BAL 55.8 +/- 5.9 [46.5, 64.4] AUC 0.568 +/- 0.036
+  D4m_BALLADEER  all19/native/diag        BAL 50.2 +/- 3.6 [41.2, 58.5] AUC 0.525 +/- 0.025
+  D4m_BALLADEER  all19/native/offdiag     BAL 58.1 +/- 3.4 [49.3, 66.5] AUC 0.623 +/- 0.050
+  D4m_BALLADEER  all19/native/corr        BAL 57.7 +/- 4.8 [48.6, 66.3] AUC 0.623 +/- 0.048
+  D4m_BALLADEER  all19/CAR/full           BAL 54.2 +/- 4.5 [44.9, 63.3] AUC 0.560 +/- 0.031
+  D4m_BALLADEER  all19/CAR/diag           BAL 50.5 +/- 5.4 [41.9, 58.8] AUC 0.512 +/- 0.031
+  D4m_BALLADEER  all19/CAR/offdiag        BAL 58.8 +/- 4.2 [49.3, 67.9] AUC 0.622 +/- 0.039
+  D4m_BALLADEER  all19/CAR/corr           BAL 56.3 +/- 5.6 [47.4, 64.4] AUC 0.592 +/- 0.046
+
+  permutations for D1: 0 already done, 1000 to go
+    40 / 1000 done (22.2 min for this chunk; about 533 min left)
+    80 / 1000 done (22.0 min for this chunk; about 506 min left)
+    120 / 1000 done (22.0 min for this chunk; about 484 min left)
+    160 / 1000 done (22.1 min for this chunk; about 465 min left)
+    200 / 1000 done (22.2 min for this chunk; about 444 min left)
+    240 / 1000 done (21.8 min for this chunk; about 414 min left)
+    280 / 1000 done (21.9 min for this chunk; about 394 min left)
+    320 / 1000 done (22.1 min for this chunk; about 376 min left)
+    360 / 1000 done (21.4 min for this chunk; about 342 min left)
+    400 / 1000 done (20.6 min for this chunk; about 309 min left)
+    440 / 1000 done (20.4 min for this chunk; about 286 min left)
+    480 / 1000 done (20.6 min for this chunk; about 268 min left)
+    520 / 1000 done (20.5 min for this chunk; about 246 min left)
+    560 / 1000 done (20.5 min for this chunk; about 225 min left)
+    600 / 1000 done (20.5 min for this chunk; about 205 min left)
+    640 / 1000 done (20.6 min for this chunk; about 185 min left)
+    680 / 1000 done (20.5 min for this chunk; about 164 min left)
+    720 / 1000 done (20.4 min for this chunk; about 143 min left)
+    760 / 1000 done (20.4 min for this chunk; about 122 min left)
+    800 / 1000 done (20.4 min for this chunk; about 102 min left)
+    840 / 1000 done (20.4 min for this chunk; about 82 min left)
+    880 / 1000 done (20.2 min for this chunk; about 61 min left)
+    920 / 1000 done (20.6 min for this chunk; about 41 min left)
+    960 / 1000 done (20.4 min for this chunk; about 20 min left)
+    1000 / 1000 done (20.6 min for this chunk; about 0 min left)
+    frontal7/native/full     statistic 59.5 | uncorrected p = 0.0310 | max-statistic p = 0.3147
+    frontal7/native/diag     statistic 65.2 | uncorrected p = 0.0010 | max-statistic p = 0.0380
+    frontal7/native/offdiag  statistic 65.3 | uncorrected p = 0.0040 | max-statistic p = 0.0330
+    frontal7/native/corr     statistic 65.3 | uncorrected p = 0.0030 | max-statistic p = 0.0310
+    central9/native/full     statistic 75.1 | uncorrected p = 0.0010 | max-statistic p = 0.0010
+    central9/native/diag     statistic 68.5 | uncorrected p = 0.0010 | max-statistic p = 0.0050
+    central9/native/offdiag  statistic 75.2 | uncorrected p = 0.0010 | max-statistic p = 0.0010
+    central9/native/corr     statistic 74.3 | uncorrected p = 0.0010 | max-statistic p = 0.0020
+    all19/native/full        statistic 78.4 | uncorrected p = 0.0010 | max-statistic p = 0.0010
+    all19/native/diag        statistic 64.4 | uncorrected p = 0.0090 | max-statistic p = 0.0519
+    all19/native/offdiag     statistic 78.4 | uncorrected p = 0.0010 | max-statistic p = 0.0010
+    all19/native/corr        statistic 79.2 | uncorrected p = 0.0010 | max-statistic p = 0.0010
+    all19/CAR/full           statistic 79.2 | uncorrected p = 0.0010 | max-statistic p = 0.0010
+    all19/CAR/diag           statistic 71.1 | uncorrected p = 0.0010 | max-statistic p = 0.0020
+    all19/CAR/offdiag        statistic 78.4 | uncorrected p = 0.0010 | max-statistic p = 0.0010
+    all19/CAR/corr           statistic 77.6 | uncorrected p = 0.0010 | max-statistic p = 0.0010
+    null of the maximum over 16 variants: mean 57.4, 95th 64.4, max 74.4
+
+STAGE 11 DONE   2026-11-12 18:21:45. Send Stage11_Report.txt and the T_stage11_*.csv files.

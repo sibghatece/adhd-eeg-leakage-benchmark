@@ -1,0 +1,3 @@
+analysis,BAL,BAL_sd,BAL_CI_lo,BAL_CI_hi,AUC,perm_obs,perm_p,null_mean,null_95,null_max
+logpower_1_30,80.18,1.66,74.24,85.71,0.881,78.57,0.0010,50.14,57.59,63.39
+logpower_1_30_ageRegressedInFold,78.57,2.28,72.50,84.29,0.879,79.91,0.0010,50.03,57.14,64.29
