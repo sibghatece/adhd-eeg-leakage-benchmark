@@ -1,0 +1,24 @@
+STAGE 8 - family "entropy"   2026-09-12 19:11:54
+features per channel (5): SampEn, PermEn3, PermEn4, SpecEn, FuzzyEn
+
+=== IEEE : 6568 epochs x 19 ch -> 95 features | 1.1 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\entropy\D1_IEEE_entropy.mat
+  top-5 subject-level |AUC|: O2_FuzzyEn 0.76, O2_SampEn 0.75, O2_SpecEn 0.74, T3_SampEn 0.74, F8_SpecEn 0.72
+
+=== TDBRAIN : 13204 epochs x 26 ch -> 130 features | 3.1 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\entropy\D2_TDBRAIN_entropy.mat
+  top-5 subject-level |AUC|: F7_SpecEn 0.69, T7_SpecEn 0.68, F3_SpecEn 0.67, F8_SpecEn 0.67, F7_SampEn 0.67
+
+=== MENDELEY : 1669 epochs x 2 ch -> 10 features | 0.0 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\entropy\D3_MENDELEY_entropy.mat
+  top-5 subject-level |AUC|: F4_SpecEn 0.98, F4_FuzzyEn 0.97, F4_SampEn 0.97, Cz_FuzzyEn 0.90, Cz_SpecEn 0.88
+
+=== BALLADEER : 7134 epochs x 29 ch -> 145 features | 1.9 min | epochs with errors 1916 | NaN 1.14% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\entropy\D4_BALLADEER_entropy.mat
+  top-5 subject-level |AUC|: CP5_PermEn4 0.73, P3_PermEn3 0.73, CP5_PermEn3 0.72, P3_PermEn4 0.72, P7_PermEn3 0.72
+
+=== OSF : 8617 epochs x 56 ch -> 280 features | 2.8 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\entropy\D5_OSF_entropy.mat
+  top-5 subject-level |AUC|: CSD36_FuzzyEn 0.76, CSD44_SampEn 0.76, CSD36_SampEn 0.75, CSD44_FuzzyEn 0.73, CSD37_SampEn 0.73
+
+DONE.
