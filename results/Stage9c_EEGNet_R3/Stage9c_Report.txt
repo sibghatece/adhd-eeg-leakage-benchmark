@@ -1,0 +1,110 @@
+
+STAGE 9c - EEGNet, repeated   2026-11-12 19:02:46
+EEGNet-8,2  F2=16 kernel=64 dropout=0.25 | epochs=30 batch=64 lr=0.001 | P3 x 3, P1 x 1, outer=5 | GPU=0
+
+================================================================ D1_IEEE : 121 subjects, 6568 epochs, 19 ch x 256 samples
+    P3_subjectCV rep 1 fold 1: 4467 train / 769 val / 1332 test epochs, 1.3 min
+    P3_subjectCV rep 1 fold 2: 4407 train / 842 val / 1319 test epochs, 0.6 min
+    P3_subjectCV rep 1 fold 3: 4466 train / 779 val / 1323 test epochs, 0.7 min
+    P3_subjectCV rep 1 fold 4: 4383 train / 853 val / 1332 test epochs, 0.8 min
+    P3_subjectCV rep 1 fold 5: 4456 train / 850 val / 1262 test epochs, 1.2 min
+    P3_subjectCV rep 2 fold 1: 4408 train / 759 val / 1401 test epochs, 1.5 min
+    P3_subjectCV rep 2 fold 2: 4479 train / 791 val / 1298 test epochs, 0.8 min
+    P3_subjectCV rep 2 fold 3: 4448 train / 822 val / 1298 test epochs, 2.1 min
+    P3_subjectCV rep 2 fold 4: 4537 train / 804 val / 1227 test epochs, 0.8 min
+    P3_subjectCV rep 2 fold 5: 4392 train / 832 val / 1344 test epochs, 0.9 min
+    P3_subjectCV rep 3 fold 1: 4409 train / 794 val / 1365 test epochs, 0.9 min
+    P3_subjectCV rep 3 fold 2: 4431 train / 794 val / 1343 test epochs, 2.0 min
+    P3_subjectCV rep 3 fold 3: 4462 train / 784 val / 1322 test epochs, 1.6 min
+    P3_subjectCV rep 3 fold 4: 4493 train / 827 val / 1248 test epochs, 1.2 min
+    P3_subjectCV rep 3 fold 5: 4443 train / 835 val / 1290 test epochs, 1.0 min
+  P3_subjectCV  epoch BAL 66.7 +/- 2.2  AUC 0.721  MCC 0.340  (3 rep)
+                subject BAL 68.5 +/- 2.9 [95% CI 61.9, 74.5]  SEN 82.0 SPE 55.0  AUC 0.753  MCC 0.385  (3 rep)
+  [Stage 9b cache] P1_epochCV rep 1
+  P1_epochCV    epoch BAL 88.1 +/- 0.0  AUC 0.952  MCC 0.766  (1 rep)
+
+================================================================ D2m_TDBRAIN : 168 subjects, 9570 epochs, 26 ch x 256 samples
+    P3_subjectCV rep 1 fold 1: 6441 train / 1135 val / 1994 test epochs, 1.9 min
+    P3_subjectCV rep 1 fold 2: 6504 train / 1141 val / 1925 test epochs, 1.8 min
+    P3_subjectCV rep 1 fold 3: 6538 train / 1147 val / 1885 test epochs, 2.7 min
+    P3_subjectCV rep 1 fold 4: 6548 train / 1139 val / 1883 test epochs, 1.8 min
+    P3_subjectCV rep 1 fold 5: 6552 train / 1135 val / 1883 test epochs, 2.0 min
+    P3_subjectCV rep 2 fold 1: 6451 train / 1137 val / 1982 test epochs, 1.1 min
+    P3_subjectCV rep 2 fold 2: 6489 train / 1134 val / 1947 test epochs, 1.0 min
+    P3_subjectCV rep 2 fold 3: 6549 train / 1142 val / 1879 test epochs, 1.8 min
+    P3_subjectCV rep 2 fold 4: 6540 train / 1146 val / 1884 test epochs, 1.4 min
+    P3_subjectCV rep 2 fold 5: 6563 train / 1129 val / 1878 test epochs, 1.3 min
+    P3_subjectCV rep 3 fold 1: 6437 train / 1139 val / 1994 test epochs, 3.6 min
+    P3_subjectCV rep 3 fold 2: 6498 train / 1137 val / 1935 test epochs, 2.1 min
+    P3_subjectCV rep 3 fold 3: 6551 train / 1133 val / 1886 test epochs, 1.7 min
+    P3_subjectCV rep 3 fold 4: 6545 train / 1142 val / 1883 test epochs, 1.5 min
+    P3_subjectCV rep 3 fold 5: 6553 train / 1145 val / 1872 test epochs, 1.0 min
+  P3_subjectCV  epoch BAL 74.6 +/- 6.3  AUC 0.813  MCC 0.466  (3 rep)
+                subject BAL 76.3 +/- 6.2 [95% CI 71.3, 81.2]  SEN 84.5 SPE 68.2  AUC 0.835  MCC 0.502  (3 rep)
+  [Stage 9b cache] P1_epochCV rep 1
+  P1_epochCV    epoch BAL 91.3 +/- 0.0  AUC 0.967  MCC 0.789  (1 rep)
+
+================================================================ D3_MENDELEY : 79 subjects, 1669 epochs, 2 ch x 256 samples
+    P3_subjectCV rep 1 fold 1: 1109 train / 197 val / 363 test epochs, 0.1 min
+    P3_subjectCV rep 1 fold 2: 1121 train / 185 val / 363 test epochs, 0.1 min
+    P3_subjectCV rep 1 fold 3: 1142 train / 212 val / 315 test epochs, 0.2 min
+    P3_subjectCV rep 1 fold 4: 1138 train / 213 val / 318 test epochs, 0.1 min
+    P3_subjectCV rep 1 fold 5: 1143 train / 216 val / 310 test epochs, 0.1 min
+    P3_subjectCV rep 2 fold 1: 1116 train / 186 val / 367 test epochs, 0.2 min
+    P3_subjectCV rep 2 fold 2: 1111 train / 194 val / 364 test epochs, 0.2 min
+    P3_subjectCV rep 2 fold 3: 1140 train / 215 val / 314 test epochs, 0.1 min
+    P3_subjectCV rep 2 fold 4: 1148 train / 206 val / 315 test epochs, 0.1 min
+    P3_subjectCV rep 2 fold 5: 1143 train / 217 val / 309 test epochs, 0.1 min
+    P3_subjectCV rep 3 fold 1: 1106 train / 194 val / 369 test epochs, 0.1 min
+    P3_subjectCV rep 3 fold 2: 1123 train / 192 val / 354 test epochs, 0.2 min
+    P3_subjectCV rep 3 fold 3: 1153 train / 212 val / 304 test epochs, 0.2 min
+    P3_subjectCV rep 3 fold 4: 1145 train / 204 val / 320 test epochs, 0.2 min
+    P3_subjectCV rep 3 fold 5: 1130 train / 217 val / 322 test epochs, 0.3 min
+  P3_subjectCV  epoch BAL 84.8 +/- 3.4  AUC 0.927  MCC 0.708  (3 rep)
+                subject BAL 90.1 +/- 2.0 [95% CI 84.3, 95.2]  SEN 81.1 SPE 99.2  AUC 0.979  MCC 0.824  (3 rep)
+  [Stage 9b cache] P1_epochCV rep 1
+  P1_epochCV    epoch BAL 90.4 +/- 0.0  AUC 0.967  MCC 0.815  (1 rep)
+
+================================================================ D4m_BALLADEER : 86 subjects, 5062 epochs, 29 ch x 256 samples
+    P3_subjectCV rep 1 fold 1: 3397 train / 587 val / 1078 test epochs, 0.7 min
+    P3_subjectCV rep 1 fold 2: 3433 train / 583 val / 1046 test epochs, 0.7 min
+    P3_subjectCV rep 1 fold 3: 3382 train / 600 val / 1080 test epochs, 0.9 min
+    P3_subjectCV rep 1 fold 4: 3504 train / 660 val / 898 test epochs, 0.9 min
+    P3_subjectCV rep 1 fold 5: 3442 train / 660 val / 960 test epochs, 1.0 min
+    P3_subjectCV rep 2 fold 1: 3412 train / 600 val / 1050 test epochs, 0.9 min
+    P3_subjectCV rep 2 fold 2: 3403 train / 600 val / 1059 test epochs, 1.1 min
+    P3_subjectCV rep 2 fold 3: 3420 train / 562 val / 1080 test epochs, 1.2 min
+    P3_subjectCV rep 2 fold 4: 3504 train / 598 val / 960 test epochs, 1.1 min
+    P3_subjectCV rep 2 fold 5: 3489 train / 660 val / 913 test epochs, 0.9 min
+    P3_subjectCV rep 3 fold 1: 3416 train / 579 val / 1067 test epochs, 0.7 min
+    P3_subjectCV rep 3 fold 2: 3382 train / 600 val / 1080 test epochs, 0.6 min
+    P3_subjectCV rep 3 fold 3: 3444 train / 555 val / 1063 test epochs, 1.2 min
+    P3_subjectCV rep 3 fold 4: 3506 train / 643 val / 913 test epochs, 1.0 min
+    P3_subjectCV rep 3 fold 5: 3476 train / 647 val / 939 test epochs, 1.4 min
+  P3_subjectCV  epoch BAL 54.9 +/- 2.4  AUC 0.570  MCC 0.099  (3 rep)
+                subject BAL 58.9 +/- 5.9 [95% CI 51.6, 65.9]  SEN 65.1 SPE 52.7  AUC 0.588  MCC 0.180  (3 rep)
+  [Stage 9b cache] P1_epochCV rep 1
+  P1_epochCV    epoch BAL 78.6 +/- 0.0  AUC 0.872  MCC 0.573  (1 rep)
+
+================================================================ D5_OSF : 144 subjects, 8617 epochs, 56 ch x 193 samples
+    P3_subjectCV rep 1 fold 1: 5866 train / 1020 val / 1731 test epochs, 1.2 min
+    P3_subjectCV rep 1 fold 2: 5857 train / 1020 val / 1740 test epochs, 1.9 min
+    P3_subjectCV rep 1 fold 3: 5857 train / 1020 val / 1740 test epochs, 1.4 min
+    P3_subjectCV rep 1 fold 4: 5880 train / 1011 val / 1726 test epochs, 1.4 min
+    P3_subjectCV rep 1 fold 5: 5931 train / 1006 val / 1680 test epochs, 1.9 min
+    P3_subjectCV rep 2 fold 1: 5857 train / 1020 val / 1740 test epochs, 1.6 min
+    P3_subjectCV rep 2 fold 2: 5857 train / 1020 val / 1740 test epochs, 1.2 min
+    P3_subjectCV rep 2 fold 3: 5857 train / 1020 val / 1740 test epochs, 1.4 min
+    P3_subjectCV rep 2 fold 4: 5857 train / 1020 val / 1740 test epochs, 2.1 min
+    P3_subjectCV rep 2 fold 5: 5940 train / 1020 val / 1657 test epochs, 2.3 min
+    P3_subjectCV rep 3 fold 1: 5871 train / 1006 val / 1740 test epochs, 1.4 min
+    P3_subjectCV rep 3 fold 2: 5866 train / 1020 val / 1731 test epochs, 1.6 min
+    P3_subjectCV rep 3 fold 3: 5871 train / 1006 val / 1740 test epochs, 1.7 min
+    P3_subjectCV rep 3 fold 4: 5871 train / 1020 val / 1726 test epochs, 1.7 min
+    P3_subjectCV rep 3 fold 5: 5917 train / 1020 val / 1680 test epochs, 1.4 min
+  P3_subjectCV  epoch BAL 57.1 +/- 0.5  AUC 0.589  MCC 0.131  (3 rep)
+                subject BAL 58.4 +/- 2.5 [95% CI 51.2, 65.3]  SEN 60.7 SPE 56.1  AUC 0.630  MCC 0.156  (3 rep)
+  [Stage 9b cache] P1_epochCV rep 1
+  P1_epochCV    epoch BAL 87.8 +/- 0.0  AUC 0.952  MCC 0.716  (1 rep)
+
+DONE. Send Stage9c_Report.txt and T_stage9c_eegnet.csv.
