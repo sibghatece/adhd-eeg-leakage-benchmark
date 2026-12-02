@@ -1,0 +1,24 @@
+STAGE 8 - family "wavelet"   2026-09-12 20:02:40
+features per channel (16): D1_logE, D2_logE, D3_logE, D4_logE, A4_logE, D1_relE, D2_relE, D3_relE, D4_relE, A4_relE, D1_std, D2_std, D3_std, D4_std, A4_std, WaveletEntropy
+
+=== IEEE : 6568 epochs x 19 ch -> 304 features | 0.3 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\wavelet\D1_IEEE_wavelet.mat
+  top-5 subject-level |AUC|: O2_D1_relE 0.76, O2_D2_relE 0.74, P4_A4_logE 0.73, O2_WaveletEntropy 0.73, P4_A4_std 0.72
+
+=== TDBRAIN : 13204 epochs x 26 ch -> 416 features | 0.5 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\wavelet\D2_TDBRAIN_wavelet.mat
+  top-5 subject-level |AUC|: T8_A4_logE 0.85, T8_A4_std 0.84, T8_D2_std 0.83, T8_D2_logE 0.83, T8_D3_logE 0.82
+
+=== MENDELEY : 1669 epochs x 2 ch -> 32 features | 0.0 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\wavelet\D3_MENDELEY_wavelet.mat
+  top-5 subject-level |AUC|: F4_D2_relE 0.99, F4_WaveletEntropy 0.97, F4_A4_std 0.96, F4_A4_logE 0.96, F4_D1_relE 0.96
+
+=== BALLADEER : 7134 epochs x 29 ch -> 464 features | 0.3 min | epochs with errors 1916 | NaN 1.14% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\wavelet\D4_BALLADEER_wavelet.mat
+  top-5 subject-level |AUC|: P3_D3_logE 0.69, P3_D3_std 0.69, P8_D3_std 0.67, P8_D3_logE 0.67, Oz_D3_logE 0.66
+
+=== OSF : 8617 epochs x 56 ch -> 896 features | 0.7 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\wavelet\D5_OSF_wavelet.mat
+  top-5 subject-level |AUC|: CSD40_D3_relE 0.75, CSD44_D1_relE 0.74, CSD44_D2_relE 0.73, CSD36_D2_relE 0.73, CSD36_D1_relE 0.73
+
+DONE.
