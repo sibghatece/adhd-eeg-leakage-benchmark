@@ -1,0 +1,23 @@
+STAGE 8 - family "riemannian"   2026-09-12 22:13:13
+
+=== IEEE : 6568 epochs x 19 ch -> 190 features | 0.0 min | NaN 0.00%
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\riemannian\D1_IEEE_riemannian.mat
+  top-5 subject-level |AUC|: Pz_T6 0.74, Cz_Fp2 0.71, C4_Fp1 0.70, P4_T5 0.70, F3_O1 0.70
+
+=== TDBRAIN : 13204 epochs x 26 ch -> 351 features | 0.0 min | NaN 0.00%
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\riemannian\D2_TDBRAIN_riemannian.mat
+  top-5 subject-level |AUC|: T8_P7 0.88, T7_P8 0.87, T8_Oz 0.86, T8_O1 0.85, F8_Oz 0.85
+
+=== MENDELEY : 1669 epochs x 2 ch -> 3 features | 0.0 min | NaN 0.00%
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\riemannian\D3_MENDELEY_riemannian.mat
+  top-5 subject-level |AUC|: F4_F4 0.85, Cz_Cz 0.84, Cz_F4 0.52
+
+=== BALLADEER : 7134 epochs x 29 ch -> 435 features | 0.0 min | NaN 2.19%
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\riemannian\D4_BALLADEER_riemannian.mat
+  top-5 subject-level |AUC|: C4_PO7 0.74, Oz_P4 0.72, P7_PO7 0.71, F7_FC5 0.70, T7_P3 0.70
+
+=== OSF : 8617 epochs x 56 ch -> 1596 features | 0.0 min | NaN 0.00%
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\riemannian\D5_OSF_riemannian.mat
+  top-5 subject-level |AUC|: CSD27_CSD47 0.71, CSD19_CSD47 0.69, CSD27_CSD46 0.68, CSD10_CSD10 0.67, CSD11_CSD55 0.67
+
+DONE.
