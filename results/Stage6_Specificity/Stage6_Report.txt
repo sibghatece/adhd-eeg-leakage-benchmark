@@ -1,0 +1,26 @@
+STAGE 6 - SPECIFICITY TEST   2026-09-12 12:43:27
+RF 200 trees, uniform prior, 5-fold subject CV x 20 repeats, matching 1:2, permutations 200
+Rows read: 419, skipped (malformed): 0
+Subjects: ADHD=56, HC=177, INSOMNIA=30, MDD=120, OCD=36
+
+=== A. ADHD (n=56, age 34.5) vs matched HC (n=112, age 34.8)
+  ADHD_vs_HC_matched       n= 56/112  BAL 74.8 +/- 1.7  SEN 70.3  SPE 79.4  AUC 0.858 +/- 0.012  MCC 0.485  perm p=0.0050
+  Other patients scored by the ADHD-vs-HC model (fraction labelled ADHD, mean ADHD-probability):
+    MDD       n=120  labelled ADHD 80.8%   mean P(ADHD) 0.650
+    OCD       n= 36  labelled ADHD 80.6%   mean P(ADHD) 0.619
+    INSOMNIA  n= 30  labelled ADHD 70.0%   mean P(ADHD) 0.625
+  For reference, in CV the model labels ADHD as ADHD 70.3% (sensitivity) and HC as ADHD 20.6% (1-specificity)
+
+=== B1. ADHD (n=56, age 34.5) vs matched MDD (n=112, age 41.6)
+  ADHD_vs_MDD_matched      n= 56/112  BAL 41.0 +/- 3.1  SEN 22.1  SPE 60.0  AUC 0.353 +/- 0.040  MCC -0.179  perm p=0.9801
+
+=== B2. ADHD (n=56) vs all other patients (n=186, unmatched)
+  ADHD_vs_otherPatients    n= 56/186  BAL 45.7 +/- 2.5  SEN 11.5  SPE 79.8  AUC 0.409 +/- 0.032  MCC -0.095  perm p=NaN
+
+=== C. Any patient (n=242) vs HC (n=177)
+  anyPatient_vs_HC         n=242/177  BAL 82.6 +/- 0.8  SEN 90.0  SPE 75.3  AUC 0.873 +/- 0.007  MCC 0.666  perm p=NaN
+
+=== C2. MDD (n=120) vs HC (n=177)  [same-protocol comparison with A]
+  MDD_vs_HC                n=120/177  BAL 81.6 +/- 1.1  SEN 86.2  SPE 76.9  AUC 0.868 +/- 0.009  MCC 0.620  perm p=NaN
+
+DONE. Send Stage6_Report.txt and Stage6_scores.png.
