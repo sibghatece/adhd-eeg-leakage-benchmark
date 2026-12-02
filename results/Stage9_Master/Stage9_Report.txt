@@ -1,0 +1,413 @@
+STAGE 9 - MASTER BENCHMARK   2026-09-13 08:21:25
+repeats=3 outer=5 inner=3 | K grid [10 30 100] | classifiers RF,SVM | uniform prior | primary metric balanced accuracy
+Cohort D1_IEEE        subjects=121 (ADHD  61 / HC  60) epochs= 6568 | age ADHD NaN / HC NaN | male ADHD NaN% / HC NaN%
+Cohort D2m_TDBRAIN    subjects=168 (ADHD  56 / HC 112) epochs= 9570 | age ADHD 34.5 / HC 34.7 | male ADHD 57% / HC 57%
+Cohort D2a_TDBRAIN    subjects=232 (ADHD  56 / HC 176) epochs=13203 | age ADHD 34.5 / HC 40.4 | male ADHD 57% / HC 42%
+Cohort D3_MENDELEY    subjects= 79 (ADHD  37 / HC  42) epochs= 1669 | age ADHD NaN / HC NaN | male ADHD 73% / HC 69%
+Cohort D4m_BALLADEER  subjects= 86 (ADHD  43 / HC  43) epochs= 5062 | age ADHD 11.8 / HC 13.4 | male ADHD 56% / HC 56%
+Cohort D4a_BALLADEER  subjects=123 (ADHD  80 / HC  43) epochs= 7134 | age ADHD 11.5 / HC 13.4 | male ADHD 72% / HC 56%
+Cohort D5_OSF         subjects=144 (ADHD 100 / HC  44) epochs= 8617 | age ADHD NaN / HC NaN | male ADHD NaN% / HC NaN%
+
+================================================================ D1_IEEE | PSR (2888 features, NaN 0.4%)
+  [cache] P3 RF   subject BAL 62.2 +/- 1.3  AUC 0.693
+  [cache] P3 SVM  subject BAL 61.8 +/- 2.5  AUC 0.687
+  [cache] P1 RF   epoch BAL 65.9
+
+================================================================ D1_IEEE | BandPower (95 features, NaN 0.0%)
+  [cache] P3 RF   subject BAL 59.7 +/- 2.4  AUC 0.697
+  [cache] P3 SVM  subject BAL 67.7 +/- 3.0  AUC 0.749
+  [cache] P1 RF   epoch BAL 76.9
+
+================================================================ D1_IEEE | LogVar (19 features, NaN 0.0%)
+  [cache] P3 RF   subject BAL 66.8 +/- 0.0  AUC 0.757
+  [cache] P3 SVM  subject BAL 68.8 +/- 0.5  AUC 0.777
+  [cache] P1 RF   epoch BAL 79.3
+
+================================================================ D1_IEEE | timedomain (133 features, NaN 0.0%)
+  P3 RF   epoch BAL 65.2 AUC 0.711 | subject BAL 67.4 +/- 2.6  SEN 80.3 SPE 54.4  AUC 0.736 +/- 0.013  MCC 0.361
+  P3 SVM  epoch BAL 65.7 AUC 0.721 | subject BAL 68.3 +/- 3.7  SEN 72.1 SPE 64.4  AUC 0.783 +/- 0.028  MCC 0.368
+  K chosen: [100 100 100 100 30 100 30 100 100 100 10 100 30 100 100]
+  P1 RF   epoch BAL 87.3 +/- 0.1  AUC 0.946   (inflation vs P3 epoch: +22.1 BAL points)
+  (3.7 min)
+
+================================================================ D1_IEEE | entropy (95 features, NaN 0.0%)
+  P3 RF   epoch BAL 61.0 AUC 0.654 | subject BAL 67.4 +/- 0.5  SEN 73.2 SPE 61.7  AUC 0.723 +/- 0.017  MCC 0.353
+  P3 SVM  epoch BAL 61.6 AUC 0.656 | subject BAL 67.2 +/- 1.3  SEN 64.5 SPE 70.0  AUC 0.758 +/- 0.009  MCC 0.347
+  K chosen: [10 10 30 10 10 30 10 10 30 30 30 10 10 10 30]
+  P1 RF   epoch BAL 82.9 +/- 0.4  AUC 0.910   (inflation vs P3 epoch: +21.9 BAL points)
+  (3.4 min)
+
+================================================================ D1_IEEE | nonlinear (114 features, NaN 0.0%)
+  P3 RF   epoch BAL 60.8 AUC 0.656 | subject BAL 66.3 +/- 1.3  SEN 77.0 SPE 55.6  AUC 0.715 +/- 0.006  MCC 0.334
+  P3 SVM  epoch BAL 61.5 AUC 0.657 | subject BAL 66.3 +/- 0.5  SEN 72.1 SPE 60.6  AUC 0.730 +/- 0.005  MCC 0.329
+  K chosen: [10 100 30 30 30 10 30 30 10 100 10 100 30 10 100]
+  P1 RF   epoch BAL 82.0 +/- 0.1  AUC 0.903   (inflation vs P3 epoch: +21.2 BAL points)
+  (3.5 min)
+
+================================================================ D1_IEEE | wavelet (304 features, NaN 0.0%)
+  P3 RF   epoch BAL 64.7 AUC 0.713 | subject BAL 68.0 +/- 1.3  SEN 78.1 SPE 57.8  AUC 0.747 +/- 0.012  MCC 0.367
+  P3 SVM  epoch BAL 64.8 AUC 0.710 | subject BAL 68.2 +/- 2.1  SEN 78.1 SPE 58.3  AUC 0.759 +/- 0.012  MCC 0.373
+  K chosen: [30 100 100 100 30 30 100 30 100 30 10 100 30 100 100]
+  P1 RF   epoch BAL 83.4 +/- 0.1  AUC 0.916   (inflation vs P3 epoch: +18.7 BAL points)
+  (3.7 min)
+
+================================================================ D1_IEEE | vmd (304 features, NaN 0.0%)
+  P3 RF   epoch BAL 60.3 AUC 0.642 | subject BAL 66.0 +/- 0.0  SEN 78.1 SPE 53.9  AUC 0.711 +/- 0.012  MCC 0.331
+  P3 SVM  epoch BAL 60.1 AUC 0.639 | subject BAL 64.6 +/- 3.3  SEN 83.6 SPE 45.6  AUC 0.715 +/- 0.003  MCC 0.316
+  K chosen: [30 30 30 30 30 30 10 100 10 100 30 100 30 30 100]
+  P1 RF   epoch BAL 69.8 +/- 0.4  AUC 0.779   (inflation vs P3 epoch: +9.6 BAL points)
+  (3.9 min)
+
+================================================================ D1_IEEE | riemannian (190 features, NaN 0.0%)
+  P3 RF   epoch BAL 74.7 AUC 0.824 | subject BAL 77.9 +/- 4.6  SEN 86.9 SPE 68.9  AUC 0.855 +/- 0.028  MCC 0.568
+  P3 SVM  epoch BAL 76.1 AUC 0.834 | subject BAL 80.9 +/- 5.0  SEN 88.5 SPE 73.3  AUC 0.880 +/- 0.023  MCC 0.627
+  K chosen: [30 30 100 30 30 30 100 100 30 100 100 100 100 30 100]
+  P1 RF   epoch BAL 95.3 +/- 0.3  AUC 0.992   (inflation vs P3 epoch: +20.6 BAL points)
+  (3.2 min)
+
+================================================================ D2m_TDBRAIN | PSR (3952 features, NaN 0.3%)
+  [cache] P3 RF   subject BAL 64.0 +/- 0.3  AUC 0.675
+  [cache] P3 SVM  subject BAL 66.2 +/- 0.9  AUC 0.677
+  [cache] P1 RF   epoch BAL 64.0
+
+================================================================ D2m_TDBRAIN | BandPower (130 features, NaN 0.0%)
+  [cache] P3 RF   subject BAL 60.4 +/- 1.8  AUC 0.686
+  [cache] P3 SVM  subject BAL 62.4 +/- 1.8  AUC 0.661
+  [cache] P1 RF   epoch BAL 74.0
+
+================================================================ D2m_TDBRAIN | LogVar (26 features, NaN 0.0%)
+  [cache] P3 RF   subject BAL 80.5 +/- 1.7  AUC 0.881
+  [cache] P3 SVM  subject BAL 78.7 +/- 2.3  AUC 0.865
+  [cache] P1 RF   epoch BAL 87.3
+
+================================================================ D2m_TDBRAIN | timedomain (182 features, NaN 0.0%)
+  P3 RF   epoch BAL 74.0 AUC 0.827 | subject BAL 78.9 +/- 1.0  SEN 80.4 SPE 77.4  AUC 0.859 +/- 0.006  MCC 0.552
+  P3 SVM  epoch BAL 72.4 AUC 0.808 | subject BAL 74.9 +/- 1.4  SEN 70.8 SPE 78.9  AUC 0.849 +/- 0.004  MCC 0.483
+  K chosen: [100 100 30 30 10 30 30 30 10 100 30 10 30 30 30]
+  P1 RF   epoch BAL 91.3 +/- 0.3  AUC 0.972   (inflation vs P3 epoch: +17.3 BAL points)
+  (3.2 min)
+
+================================================================ D2m_TDBRAIN | entropy (130 features, NaN 0.0%)
+  P3 RF   epoch BAL 62.2 AUC 0.684 | subject BAL 69.2 +/- 2.9  SEN 55.4 SPE 83.0  AUC 0.757 +/- 0.006  MCC 0.396
+  P3 SVM  epoch BAL 64.0 AUC 0.697 | subject BAL 69.8 +/- 3.0  SEN 65.5 SPE 74.1  AUC 0.774 +/- 0.028  MCC 0.383
+  K chosen: [100 100 100 100 100 100 30 100 100 100 100 100 10 100 100]
+  P1 RF   epoch BAL 78.1 +/- 0.3  AUC 0.869   (inflation vs P3 epoch: +15.9 BAL points)
+  (4.4 min)
+
+================================================================ D2m_TDBRAIN | nonlinear (156 features, NaN 0.0%)
+  P3 RF   epoch BAL 59.8 AUC 0.644 | subject BAL 65.9 +/- 1.1  SEN 54.8 SPE 77.1  AUC 0.703 +/- 0.029  MCC 0.319
+  P3 SVM  epoch BAL 61.5 AUC 0.656 | subject BAL 64.9 +/- 4.0  SEN 67.9 SPE 61.9  AUC 0.705 +/- 0.028  MCC 0.284
+  K chosen: [100 10 10 10 10 100 30 10 100 10 100 100 30 10 100]
+  P1 RF   epoch BAL 79.1 +/- 0.2  AUC 0.882   (inflation vs P3 epoch: +19.3 BAL points)
+  (3.9 min)
+
+================================================================ D2m_TDBRAIN | wavelet (416 features, NaN 0.0%)
+  P3 RF   epoch BAL 73.7 AUC 0.810 | subject BAL 75.4 +/- 1.3  SEN 75.6 SPE 75.3  AUC 0.842 +/- 0.008  MCC 0.487
+  P3 SVM  epoch BAL 73.0 AUC 0.795 | subject BAL 75.0 +/- 1.2  SEN 73.2 SPE 76.8  AUC 0.836 +/- 0.007  MCC 0.481
+  K chosen: [10 10 30 100 100 10 30 10 30 100 10 100 10 10 100]
+  P1 RF   epoch BAL 91.0 +/- 0.0  AUC 0.969   (inflation vs P3 epoch: +17.4 BAL points)
+  (3.3 min)
+
+================================================================ D2m_TDBRAIN | vmd (416 features, NaN 0.0%)
+  P3 RF   epoch BAL 60.0 AUC 0.644 | subject BAL 65.5 +/- 1.0  SEN 56.0 SPE 75.0  AUC 0.697 +/- 0.003  MCC 0.305
+  P3 SVM  epoch BAL 61.1 AUC 0.656 | subject BAL 63.2 +/- 1.0  SEN 60.7 SPE 65.8  AUC 0.700 +/- 0.012  MCC 0.253
+  K chosen: [100 100 30 100 100 30 30 10 100 100 30 100 10 100 100]
+  P1 RF   epoch BAL 69.4 +/- 0.2  AUC 0.770   (inflation vs P3 epoch: +9.4 BAL points)
+  (4.5 min)
+
+================================================================ D2m_TDBRAIN | riemannian (351 features, NaN 0.0%)
+  P3 RF   epoch BAL 79.0 AUC 0.870 | subject BAL 79.8 +/- 1.3  SEN 82.7 SPE 76.8  AUC 0.882 +/- 0.005  MCC 0.567
+  P3 SVM  epoch BAL 81.0 AUC 0.875 | subject BAL 82.4 +/- 0.5  SEN 90.5 SPE 74.4  AUC 0.895 +/- 0.005  MCC 0.613
+  K chosen: [100 30 100 100 30 100 100 100 100 30 100 30 30 100 30]
+  P1 RF   epoch BAL 86.6 +/- 0.1  AUC 0.939   (inflation vs P3 epoch: +7.5 BAL points)
+  (3.6 min)
+
+================================================================ D2a_TDBRAIN | PSR (3952 features, NaN 0.4%)
+  [cache] P3 RF   subject BAL 54.7 +/- 2.0  AUC 0.664
+  [cache] P3 SVM  subject BAL 64.4 +/- 1.5  AUC 0.659
+  [cache] P1 RF   epoch BAL 62.4
+
+================================================================ D2a_TDBRAIN | BandPower (130 features, NaN 0.0%)
+  [cache] P3 RF   subject BAL 54.7 +/- 1.3  AUC 0.703
+  [cache] P3 SVM  subject BAL 63.0 +/- 0.5  AUC 0.678
+  [cache] P1 RF   epoch BAL 71.6
+
+================================================================ D2a_TDBRAIN | LogVar (26 features, NaN 0.0%)
+  [cache] P3 RF   subject BAL 82.9 +/- 0.5  AUC 0.889
+  [cache] P3 SVM  subject BAL 82.0 +/- 0.3  AUC 0.880
+  [cache] P1 RF   epoch BAL 87.3
+
+================================================================ D2a_TDBRAIN | timedomain (182 features, NaN 0.0%)
+  P3 RF   epoch BAL 74.8 AUC 0.840 | subject BAL 79.5 +/- 1.3  SEN 76.2 SPE 82.8  AUC 0.872 +/- 0.006  MCC 0.544
+  P3 SVM  epoch BAL 74.2 AUC 0.826 | subject BAL 76.7 +/- 1.5  SEN 73.8 SPE 79.5  AUC 0.857 +/- 0.008  MCC 0.484
+  K chosen: [30 30 30 30 30 30 10 30 30 100 30 10 30 30 30]
+  P1 RF   epoch BAL 91.2 +/- 0.0  AUC 0.971   (inflation vs P3 epoch: +16.4 BAL points)
+  (3.5 min)
+
+================================================================ D2a_TDBRAIN | entropy (130 features, NaN 0.0%)
+  P3 RF   epoch BAL 60.1 AUC 0.670 | subject BAL 62.9 +/- 1.2  SEN 39.3 SPE 86.6  AUC 0.739 +/- 0.008  MCC 0.278
+  P3 SVM  epoch BAL 61.5 AUC 0.664 | subject BAL 65.2 +/- 1.1  SEN 65.5 SPE 65.0  AUC 0.710 +/- 0.003  MCC 0.264
+  K chosen: [30 30 100 100 100 30 10 100 30 100 30 100 100 30 10]
+  P1 RF   epoch BAL 75.8 +/- 0.0  AUC 0.871   (inflation vs P3 epoch: +15.7 BAL points)
+  (4.6 min)
+
+================================================================ D2a_TDBRAIN | nonlinear (156 features, NaN 0.0%)
+  P3 RF   epoch BAL 57.5 AUC 0.640 | subject BAL 59.5 +/- 1.8  SEN 34.5 SPE 84.5  AUC 0.692 +/- 0.004  MCC 0.203
+  P3 SVM  epoch BAL 60.3 AUC 0.643 | subject BAL 64.2 +/- 1.5  SEN 62.5 SPE 65.9  AUC 0.682 +/- 0.007  MCC 0.248
+  K chosen: [10 100 100 10 100 30 30 10 100 100 100 100 30 30 10]
+  P1 RF   epoch BAL 76.6 +/- 0.1  AUC 0.876   (inflation vs P3 epoch: +19.0 BAL points)
+  (4.4 min)
+
+================================================================ D2a_TDBRAIN | wavelet (416 features, NaN 0.0%)
+  P3 RF   epoch BAL 73.6 AUC 0.822 | subject BAL 77.6 +/- 1.4  SEN 74.4 SPE 80.9  AUC 0.855 +/- 0.011  MCC 0.505
+  P3 SVM  epoch BAL 75.0 AUC 0.817 | subject BAL 77.7 +/- 2.2  SEN 77.4 SPE 78.0  AUC 0.850 +/- 0.012  MCC 0.496
+  K chosen: [10 30 10 30 100 30 30 30 100 10 10 30 100 100 30]
+  P1 RF   epoch BAL 91.5 +/- 0.2  AUC 0.973   (inflation vs P3 epoch: +18.0 BAL points)
+  (3.6 min)
+
+================================================================ D2a_TDBRAIN | vmd (416 features, NaN 0.0%)
+  P3 RF   epoch BAL 58.7 AUC 0.656 | subject BAL 61.6 +/- 4.3  SEN 37.5 SPE 85.6  AUC 0.714 +/- 0.012  MCC 0.247
+  P3 SVM  epoch BAL 62.1 AUC 0.664 | subject BAL 64.2 +/- 1.5  SEN 61.3 SPE 67.0  AUC 0.711 +/- 0.009  MCC 0.248
+  K chosen: [30 100 100 100 30 100 100 30 30 30 30 100 100 30 100]
+  P1 RF   epoch BAL 68.3 +/- 0.2  AUC 0.773   (inflation vs P3 epoch: +9.5 BAL points)
+  (4.9 min)
+
+================================================================ D2a_TDBRAIN | riemannian (351 features, NaN 0.0%)
+  P3 RF   epoch BAL 80.7 AUC 0.891 | subject BAL 82.5 +/- 0.3  SEN 81.5 SPE 83.5  AUC 0.903 +/- 0.003  MCC 0.596
+  P3 SVM  epoch BAL 83.3 AUC 0.897 | subject BAL 84.5 +/- 0.6  SEN 91.1 SPE 77.8  AUC 0.912 +/- 0.007  MCC 0.605
+  K chosen: [100 100 30 100 30 100 100 100 30 100 30 100 100 100 100]
+  P1 RF   epoch BAL 86.7 +/- 0.1  AUC 0.943   (inflation vs P3 epoch: +6.0 BAL points)
+  (4.0 min)
+
+================================================================ D3_MENDELEY | PSR (304 features, NaN 0.3%)
+  [cache] P3 RF   subject BAL 94.5 +/- 0.8  AUC 0.989
+  [cache] P3 SVM  subject BAL 95.4 +/- 0.8  AUC 0.987
+  [cache] P1 RF   epoch BAL 91.6
+
+================================================================ D3_MENDELEY | BandPower (10 features, NaN 0.0%)
+  [cache] P3 RF   subject BAL 94.5 +/- 0.8  AUC 0.995
+  [cache] P3 SVM  subject BAL 95.7 +/- 0.7  AUC 0.995
+  [cache] P1 RF   epoch BAL 91.4
+
+================================================================ D3_MENDELEY | LogVar (2 features, NaN 0.0%)
+  [cache] P3 RF   subject BAL 81.8 +/- 2.6  AUC 0.906
+  [cache] P3 SVM  subject BAL 75.3 +/- 2.8  AUC 0.860
+  [cache] P1 RF   epoch BAL 76.5
+
+================================================================ D3_MENDELEY | timedomain (14 features, NaN 0.0%)
+  P3 RF   epoch BAL 91.9 AUC 0.957 | subject BAL 96.2 +/- 1.3  SEN 95.5 SPE 96.8  AUC 0.989 +/- 0.001  MCC 0.924
+  P3 SVM  epoch BAL 87.7 AUC 0.946 | subject BAL 91.8 +/- 2.1  SEN 88.3 SPE 95.2  AUC 0.987 +/- 0.001  MCC 0.840
+  P1 RF   epoch BAL 93.3 +/- 0.2  AUC 0.979   (inflation vs P3 epoch: +1.4 BAL points)
+  (0.4 min)
+
+================================================================ D3_MENDELEY | entropy (10 features, NaN 0.0%)
+  P3 RF   epoch BAL 89.4 AUC 0.946 | subject BAL 94.9 +/- 0.0  SEN 94.6 SPE 95.2  AUC 0.987 +/- 0.000  MCC 0.898
+  P3 SVM  epoch BAL 88.4 AUC 0.935 | subject BAL 94.9 +/- 0.0  SEN 94.6 SPE 95.2  AUC 0.989 +/- 0.002  MCC 0.898
+  P1 RF   epoch BAL 90.8 +/- 0.1  AUC 0.964   (inflation vs P3 epoch: +1.3 BAL points)
+  (0.4 min)
+
+================================================================ D3_MENDELEY | nonlinear (12 features, NaN 0.0%)
+  P3 RF   epoch BAL 92.0 AUC 0.960 | subject BAL 94.9 +/- 0.0  SEN 94.6 SPE 95.2  AUC 0.987 +/- 0.002  MCC 0.898
+  P3 SVM  epoch BAL 90.6 AUC 0.954 | subject BAL 93.1 +/- 0.7  SEN 90.1 SPE 96.0  AUC 0.990 +/- 0.003  MCC 0.865
+  P1 RF   epoch BAL 93.2 +/- 0.1  AUC 0.977   (inflation vs P3 epoch: +1.3 BAL points)
+  (0.4 min)
+
+================================================================ D3_MENDELEY | wavelet (32 features, NaN 0.0%)
+  P3 RF   epoch BAL 89.7 AUC 0.949 | subject BAL 94.9 +/- 0.0  SEN 94.6 SPE 95.2  AUC 0.990 +/- 0.003  MCC 0.898
+  P3 SVM  epoch BAL 88.0 AUC 0.945 | subject BAL 93.1 +/- 0.8  SEN 91.0 SPE 95.2  AUC 0.991 +/- 0.003  MCC 0.865
+  P1 RF   epoch BAL 92.2 +/- 0.2  AUC 0.976   (inflation vs P3 epoch: +2.5 BAL points)
+  (0.5 min)
+
+================================================================ D3_MENDELEY | vmd (32 features, NaN 0.0%)
+  P3 RF   epoch BAL 90.2 AUC 0.949 | subject BAL 96.7 +/- 0.7  SEN 97.3 SPE 96.0  AUC 0.993 +/- 0.001  MCC 0.932
+  P3 SVM  epoch BAL 89.4 AUC 0.949 | subject BAL 96.6 +/- 0.7  SEN 96.4 SPE 96.8  AUC 0.992 +/- 0.002  MCC 0.932
+  P1 RF   epoch BAL 91.2 +/- 0.2  AUC 0.964   (inflation vs P3 epoch: +1.0 BAL points)
+  (0.6 min)
+
+================================================================ D3_MENDELEY | riemannian (3 features, NaN 0.0%)
+  P3 RF   epoch BAL 74.8 AUC 0.813 | subject BAL 84.0 +/- 0.8  SEN 78.4 SPE 89.7  AUC 0.906 +/- 0.012  MCC 0.688
+  P3 SVM  epoch BAL 70.0 AUC 0.739 | subject BAL 78.8 +/- 1.6  SEN 76.6 SPE 81.0  AUC 0.852 +/- 0.017  MCC 0.577
+  P1 RF   epoch BAL 79.7 +/- 0.4  AUC 0.881   (inflation vs P3 epoch: +4.9 BAL points)
+  (0.5 min)
+
+================================================================ D4m_BALLADEER | PSR (4408 features, NaN 1.6%)
+  [cache] P3 RF   subject BAL 65.1 +/- 3.5  AUC 0.708
+  [cache] P3 SVM  subject BAL 64.3 +/- 2.4  AUC 0.706
+  [cache] P1 RF   epoch BAL 68.0
+
+================================================================ D4m_BALLADEER | BandPower (145 features, NaN 1.2%)
+  [cache] P3 RF   subject BAL 67.4 +/- 1.2  AUC 0.675
+  [cache] P3 SVM  subject BAL 65.9 +/- 1.3  AUC 0.677
+  [cache] P1 RF   epoch BAL 75.3
+
+================================================================ D4m_BALLADEER | LogVar (29 features, NaN 1.2%)
+  [cache] P3 RF   subject BAL 53.1 +/- 3.7  AUC 0.526
+  [cache] P3 SVM  subject BAL 51.2 +/- 5.1  AUC 0.516
+  [cache] P1 RF   epoch BAL 83.7
+
+================================================================ D4m_BALLADEER | timedomain (203 features, NaN 1.1%)
+  P3 RF   epoch BAL 50.0 AUC 0.507 | subject BAL 51.2 +/- 6.2  SEN 57.4 SPE 45.0  AUC 0.522 +/- 0.058  MCC 0.023
+  P3 SVM  epoch BAL 53.8 AUC 0.544 | subject BAL 56.2 +/- 2.9  SEN 55.0 SPE 57.4  AUC 0.571 +/- 0.056  MCC 0.124
+  K chosen: [10 100 100 30 30 30 30 30 30 100 30 100 10 30 100]
+  P1 RF   epoch BAL 94.1 +/- 0.3  AUC 0.985   (inflation vs P3 epoch: +44.1 BAL points)
+  (3.3 min)
+
+================================================================ D4m_BALLADEER | entropy (145 features, NaN 1.2%)
+  P3 RF   epoch BAL 57.3 AUC 0.603 | subject BAL 58.1 +/- 1.2  SEN 61.2 SPE 55.0  AUC 0.645 +/- 0.026  MCC 0.164
+  P3 SVM  epoch BAL 58.0 AUC 0.587 | subject BAL 59.3 +/- 0.0  SEN 66.7 SPE 51.9  AUC 0.632 +/- 0.011  MCC 0.189
+  K chosen: [10 10 30 30 30 10 30 100 30 30 10 10 30 100 10]
+  P1 RF   epoch BAL 83.7 +/- 0.2  AUC 0.916   (inflation vs P3 epoch: +26.3 BAL points)
+  (3.1 min)
+
+================================================================ D4m_BALLADEER | nonlinear (174 features, NaN 0.8%)
+  P3 RF   epoch BAL 58.2 AUC 0.611 | subject BAL 65.1 +/- 4.2  SEN 72.1 SPE 58.1  AUC 0.669 +/- 0.017  MCC 0.307
+  P3 SVM  epoch BAL 56.8 AUC 0.588 | subject BAL 60.5 +/- 2.3  SEN 64.3 SPE 56.6  AUC 0.630 +/- 0.019  MCC 0.213
+  K chosen: [10 10 30 10 30 10 10 10 10 10 10 10 30 10 30]
+  P1 RF   epoch BAL 87.0 +/- 0.1  AUC 0.943   (inflation vs P3 epoch: +28.8 BAL points)
+  (2.9 min)
+
+================================================================ D4m_BALLADEER | wavelet (464 features, NaN 1.2%)
+  P3 RF   epoch BAL 53.4 AUC 0.534 | subject BAL 60.1 +/- 1.3  SEN 67.4 SPE 52.7  AUC 0.558 +/- 0.032  MCC 0.204
+  P3 SVM  epoch BAL 52.0 AUC 0.526 | subject BAL 55.4 +/- 0.7  SEN 64.3 SPE 46.5  AUC 0.552 +/- 0.034  MCC 0.110
+  K chosen: [10 100 10 30 30 10 30 100 30 30 30 10 100 30 30]
+  P1 RF   epoch BAL 89.2 +/- 0.2  AUC 0.962   (inflation vs P3 epoch: +35.8 BAL points)
+  (3.2 min)
+
+================================================================ D4m_BALLADEER | vmd (464 features, NaN 1.2%)
+  P3 RF   epoch BAL 57.0 AUC 0.585 | subject BAL 64.7 +/- 2.9  SEN 69.8 SPE 59.7  AUC 0.651 +/- 0.007  MCC 0.296
+  P3 SVM  epoch BAL 55.8 AUC 0.578 | subject BAL 60.5 +/- 4.7  SEN 70.5 SPE 50.4  AUC 0.633 +/- 0.008  MCC 0.214
+  K chosen: [10 30 30 30 30 100 30 30 30 10 100 30 30 100 10]
+  P1 RF   epoch BAL 69.3 +/- 0.7  AUC 0.764   (inflation vs P3 epoch: +12.3 BAL points)
+  (3.6 min)
+
+================================================================ D4m_BALLADEER | riemannian (435 features, NaN 2.4%)
+  P3 RF   epoch BAL 59.6 AUC 0.627 | subject BAL 63.2 +/- 5.9  SEN 63.6 SPE 62.8  AUC 0.673 +/- 0.023  MCC 0.264
+  P3 SVM  epoch BAL 59.8 AUC 0.630 | subject BAL 65.5 +/- 4.1  SEN 71.3 SPE 59.7  AUC 0.671 +/- 0.029  MCC 0.312
+  K chosen: [30 100 30 10 30 30 30 30 30 30 30 100 100 30 100]
+  P1 RF   epoch BAL 78.5 +/- 0.2  AUC 0.868   (inflation vs P3 epoch: +18.9 BAL points)
+  (3.3 min)
+
+================================================================ D4a_BALLADEER | PSR (4408 features, NaN 1.5%)
+  [cache] P3 RF   subject BAL 62.2 +/- 3.0  AUC 0.685
+  [cache] P3 SVM  subject BAL 64.4 +/- 0.1  AUC 0.678
+  [cache] P1 RF   epoch BAL 64.5
+
+================================================================ D4a_BALLADEER | BandPower (145 features, NaN 1.1%)
+  [cache] P3 RF   subject BAL 53.1 +/- 2.9  AUC 0.596
+  [cache] P3 SVM  subject BAL 56.6 +/- 2.3  AUC 0.602
+  [cache] P1 RF   epoch BAL 74.3
+
+================================================================ D4a_BALLADEER | LogVar (29 features, NaN 1.1%)
+  [cache] P3 RF   subject BAL 50.7 +/- 2.7  AUC 0.553
+  [cache] P3 SVM  subject BAL 54.9 +/- 2.8  AUC 0.523
+  [cache] P1 RF   epoch BAL 82.5
+
+================================================================ D4a_BALLADEER | timedomain (203 features, NaN 1.0%)
+  P3 RF   epoch BAL 51.4 AUC 0.528 | subject BAL 51.7 +/- 4.5  SEN 81.7 SPE 21.7  AUC 0.549 +/- 0.051  MCC 0.041
+  P3 SVM  epoch BAL 53.1 AUC 0.540 | subject BAL 51.6 +/- 0.2  SEN 57.5 SPE 45.7  AUC 0.555 +/- 0.048  MCC 0.031
+  K chosen: [10 100 10 100 30 100 100 100 100 10 10 100 30 10 30]
+  P1 RF   epoch BAL 89.8 +/- 0.4  AUC 0.967   (inflation vs P3 epoch: +38.3 BAL points)
+  (3.8 min)
+
+================================================================ D4a_BALLADEER | entropy (145 features, NaN 1.1%)
+  P3 RF   epoch BAL 58.5 AUC 0.621 | subject BAL 60.1 +/- 0.9  SEN 82.9 SPE 37.2  AUC 0.687 +/- 0.011  MCC 0.226
+  P3 SVM  epoch BAL 58.0 AUC 0.599 | subject BAL 60.5 +/- 0.7  SEN 79.2 SPE 41.9  AUC 0.665 +/- 0.006  MCC 0.223
+  K chosen: [10 10 10 100 100 10 100 10 100 30 30 10 30 30 10]
+  P1 RF   epoch BAL 80.4 +/- 0.5  AUC 0.899   (inflation vs P3 epoch: +21.9 BAL points)
+  (3.6 min)
+
+================================================================ D4a_BALLADEER | nonlinear (174 features, NaN 0.8%)
+  P3 RF   epoch BAL 57.8 AUC 0.611 | subject BAL 62.7 +/- 1.1  SEN 85.0 SPE 40.3  AUC 0.681 +/- 0.028  MCC 0.284
+  P3 SVM  epoch BAL 57.7 AUC 0.597 | subject BAL 61.9 +/- 0.5  SEN 58.8 SPE 65.1  AUC 0.654 +/- 0.020  MCC 0.229
+  K chosen: [10 10 10 10 10 10 100 10 10 30 10 100 10 10 10]
+  P1 RF   epoch BAL 83.7 +/- 0.3  AUC 0.923   (inflation vs P3 epoch: +26.0 BAL points)
+  (3.3 min)
+
+================================================================ D4a_BALLADEER | wavelet (464 features, NaN 1.1%)
+  P3 RF   epoch BAL 54.9 AUC 0.567 | subject BAL 56.9 +/- 1.0  SEN 80.4 SPE 33.3  AUC 0.601 +/- 0.004  MCC 0.153
+  P3 SVM  epoch BAL 54.0 AUC 0.562 | subject BAL 55.5 +/- 0.5  SEN 73.8 SPE 37.2  AUC 0.586 +/- 0.020  MCC 0.114
+  K chosen: [10 10 30 10 10 100 100 100 10 10 10 30 100 10 30]
+  P1 RF   epoch BAL 83.1 +/- 0.1  AUC 0.920   (inflation vs P3 epoch: +28.2 BAL points)
+  (3.5 min)
+
+================================================================ D4a_BALLADEER | vmd (464 features, NaN 1.1%)
+  P3 RF   epoch BAL 55.2 AUC 0.574 | subject BAL 59.1 +/- 1.3  SEN 84.2 SPE 34.1  AUC 0.644 +/- 0.015  MCC 0.209
+  P3 SVM  epoch BAL 55.7 AUC 0.573 | subject BAL 59.2 +/- 4.8  SEN 70.4 SPE 48.1  AUC 0.624 +/- 0.025  MCC 0.183
+  K chosen: [30 30 30 30 100 30 10 30 30 100 30 100 100 100 100]
+  P1 RF   epoch BAL 66.9 +/- 0.5  AUC 0.745   (inflation vs P3 epoch: +11.7 BAL points)
+  (4.1 min)
+
+================================================================ D4a_BALLADEER | riemannian (435 features, NaN 2.2%)
+  P3 RF   epoch BAL 61.3 AUC 0.656 | subject BAL 63.5 +/- 0.4  SEN 80.4 SPE 46.5  AUC 0.702 +/- 0.010  MCC 0.283
+  P3 SVM  epoch BAL 62.1 AUC 0.659 | subject BAL 66.5 +/- 2.2  SEN 74.2 SPE 58.9  AUC 0.706 +/- 0.017  MCC 0.326
+  K chosen: [30 100 30 100 30 30 30 100 10 100 100 30 30 30 30]
+  P1 RF   epoch BAL 80.4 +/- 0.4  AUC 0.894   (inflation vs P3 epoch: +19.1 BAL points)
+  (3.6 min)
+
+================================================================ D5_OSF | PSR (8512 features, NaN 1.3%)
+  [cache] P3 RF   subject BAL 63.2 +/- 2.0  AUC 0.708
+  [cache] P3 SVM  subject BAL 66.7 +/- 3.0  AUC 0.693
+  [cache] P1 RF   epoch BAL 65.9
+
+================================================================ D5_OSF | BandPower (280 features, NaN 0.0%)
+  [cache] P3 RF   subject BAL 59.7 +/- 3.7  AUC 0.678
+  [cache] P3 SVM  subject BAL 63.1 +/- 2.6  AUC 0.673
+  [cache] P1 RF   epoch BAL 72.3
+
+================================================================ D5_OSF | LogVar (56 features, NaN 0.0%)
+  [cache] P3 RF   subject BAL 52.5 +/- 2.2  AUC 0.525
+  [cache] P3 SVM  subject BAL 52.5 +/- 2.6  AUC 0.517
+  [cache] P1 RF   epoch BAL 88.3
+
+================================================================ D5_OSF | timedomain (392 features, NaN 0.0%)
+  P3 RF   epoch BAL 55.7 AUC 0.587 | subject BAL 57.5 +/- 2.4  SEN 79.3 SPE 35.6  AUC 0.630 +/- 0.012  MCC 0.158
+  P3 SVM  epoch BAL 57.6 AUC 0.598 | subject BAL 61.9 +/- 1.8  SEN 69.3 SPE 54.5  AUC 0.638 +/- 0.013  MCC 0.227
+  K chosen: [10 30 30 10 10 10 10 30 10 30 30 30 10 30 30]
+  P1 RF   epoch BAL 75.9 +/- 0.3  AUC 0.851   (inflation vs P3 epoch: +20.2 BAL points)
+  (3.6 min)
+
+================================================================ D5_OSF | entropy (280 features, NaN 0.0%)
+  P3 RF   epoch BAL 60.1 AUC 0.645 | subject BAL 65.2 +/- 1.9  SEN 80.3 SPE 50.0  AUC 0.708 +/- 0.011  MCC 0.308
+  P3 SVM  epoch BAL 62.0 AUC 0.655 | subject BAL 66.3 +/- 0.8  SEN 63.7 SPE 68.9  AUC 0.712 +/- 0.017  MCC 0.302
+  K chosen: [30 30 30 30 10 30 10 30 30 30 30 10 30 30 100]
+  P1 RF   epoch BAL 71.9 +/- 0.1  AUC 0.798   (inflation vs P3 epoch: +11.7 BAL points)
+  (3.8 min)
+
+================================================================ D5_OSF | nonlinear (336 features, NaN 0.0%)
+  P3 RF   epoch BAL 58.8 AUC 0.632 | subject BAL 62.3 +/- 5.8  SEN 83.7 SPE 40.9  AUC 0.687 +/- 0.032  MCC 0.264
+  P3 SVM  epoch BAL 60.4 AUC 0.636 | subject BAL 63.5 +/- 1.8  SEN 66.3 SPE 60.6  AUC 0.683 +/- 0.041  MCC 0.252
+  K chosen: [30 30 30 10 30 10 100 100 30 30 30 30 30 30 30]
+  P1 RF   epoch BAL 71.9 +/- 0.3  AUC 0.795   (inflation vs P3 epoch: +13.0 BAL points)
+  (3.7 min)
+
+================================================================ D5_OSF | wavelet (896 features, NaN 0.0%)
+  P3 RF   epoch BAL 56.6 AUC 0.602 | subject BAL 58.0 +/- 2.0  SEN 80.3 SPE 35.6  AUC 0.648 +/- 0.025  MCC 0.170
+  P3 SVM  epoch BAL 57.6 AUC 0.601 | subject BAL 62.1 +/- 0.4  SEN 63.7 SPE 60.6  AUC 0.648 +/- 0.016  MCC 0.226
+  K chosen: [30 30 30 30 30 30 30 10 30 10 10 30 10 30 10]
+  P1 RF   epoch BAL 70.3 +/- 0.1  AUC 0.787   (inflation vs P3 epoch: +13.6 BAL points)
+  (3.8 min)
+
+================================================================ D5_OSF | vmd (896 features, NaN 0.0%)
+  P3 RF   epoch BAL 58.8 AUC 0.637 | subject BAL 61.0 +/- 1.5  SEN 81.0 SPE 40.9  AUC 0.693 +/- 0.019  MCC 0.231
+  P3 SVM  epoch BAL 60.5 AUC 0.637 | subject BAL 66.5 +/- 1.5  SEN 60.3 SPE 72.7  AUC 0.687 +/- 0.021  MCC 0.305
+  K chosen: [100 30 100 30 100 100 100 100 100 30 100 100 30 100 30]
+  P1 RF   epoch BAL 67.3 +/- 0.3  AUC 0.749   (inflation vs P3 epoch: +8.4 BAL points)
+  (4.3 min)
+
+================================================================ D5_OSF | riemannian (1596 features, NaN 0.0%)
+  P3 RF   epoch BAL 58.2 AUC 0.658 | subject BAL 58.7 +/- 3.6  SEN 88.7 SPE 28.8  AUC 0.695 +/- 0.044  MCC 0.216
+  P3 SVM  epoch BAL 59.2 AUC 0.660 | subject BAL 60.3 +/- 3.4  SEN 82.7 SPE 37.9  AUC 0.701 +/- 0.051  MCC 0.225
+  K chosen: [30 30 100 30 100 30 30 30 30 30 100 100 30 30 100]
+  P1 RF   epoch BAL 96.6 +/- 0.2  AUC 0.998   (inflation vs P3 epoch: +38.5 BAL points)
+  (3.3 min)
+
+=== SUBJECT-LEVEL BALANCED ACCURACY (P3, RF): rows = cohorts, columns = PSR BandPower LogVar timedomain entropy nonlinear wavelet vmd riemannian
+  D1_IEEE          62.2  59.7  66.8  67.4  67.4  66.3  68.0  66.0  77.9
+  D2m_TDBRAIN      64.0  60.4  80.5  78.9  69.2  65.9  75.4  65.5  79.8
+  D2a_TDBRAIN      54.7  54.7  82.9  79.5  62.9  59.5  77.6  61.6  82.5
+  D3_MENDELEY      94.5  94.5  81.8  96.2  94.9  94.9  94.9  96.7  84.0
+  D4m_BALLADEER    65.1  67.4  53.1  51.2  58.1  65.1  60.1  64.7  63.2
+  D4a_BALLADEER    62.2  53.1  50.7  51.7  60.1  62.7  56.9  59.1  63.5
+  D5_OSF           63.2  59.7  52.5  57.5  65.2  62.3  58.0  61.0  58.7
+
+DONE. Send Stage9_Report.txt, T_stage9_master.csv and T_stage9_summary.csv.
