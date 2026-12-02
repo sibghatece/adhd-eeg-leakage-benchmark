@@ -1,0 +1,62 @@
+STAGE 2 - FEATURE EXTRACTION   2026-09-11 21:10:32
+EMD IMFs = 4, EWT modes = 2, tau = 1, SCI bins = 8, DEM K = 10, per-epoch z-norm = 1
+Total features: 304
+emd resolves to: C:\Program Files\MATLAB\R2023b\toolbox\shared\signalwavelet\signalwavelet\emd.m
+ewt resolves to: C:\Program Files\MATLAB\R2023b\toolbox\wavelet\wavelet\ewt.m
+self-test emd: 256 samples -> 4 IMFs (size [256 4])
+self-test ewt: IMF1 -> 2 modes (size [256 2])
+self-test features: 19 values, 0 NaN
+Parallel pool: 1
+
+=== IEEE : 6590 epochs x 256 samples x 2 ch
+  !! 199 epochs raised errors. First error: ewt: Index exceeds the number of array elements. Index must not exceed 0.
+  elapsed 0.4 min  (3.2 ms/epoch)
+  Cz: epochs with < 4 IMFs: 1 (0.0%)
+      IMF1: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF2: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF3: epochs with < 2 EWT modes: 3 (0.0%)
+      IMF4: epochs with < 2 EWT modes: 96 (1.5%)
+  F4: epochs with < 4 IMFs: 2 (0.0%)
+      IMF1: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF2: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF3: epochs with < 2 EWT modes: 4 (0.1%)
+      IMF4: epochs with < 2 EWT modes: 102 (1.5%)
+  NaN fraction in feature matrix: 0.39%   non-finite (Inf) entries: 0
+  columns entirely NaN: 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage2_Features\D1_IEEE_features.mat
+
+=== TDBRAIN : 15824 epochs x 256 samples x 2 ch
+  !! 445 epochs raised errors. First error: ewt: Index exceeds the number of array elements. Index must not exceed 0.
+  elapsed 0.7 min  (2.5 ms/epoch)
+  Cz: epochs with < 4 IMFs: 0 (0.0%)
+      IMF1: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF2: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF3: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF4: epochs with < 2 EWT modes: 232 (1.5%)
+  F4: epochs with < 4 IMFs: 1 (0.0%)
+      IMF1: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF2: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF3: epochs with < 2 EWT modes: 1 (0.0%)
+      IMF4: epochs with < 2 EWT modes: 215 (1.4%)
+  NaN fraction in feature matrix: 0.35%   non-finite (Inf) entries: 0
+  columns entirely NaN: 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage2_Features\D2_TDBRAIN_features.mat
+
+=== MENDELEY : 1669 epochs x 256 samples x 2 ch
+  !! 43 epochs raised errors. First error: ewt: Index exceeds the number of array elements. Index must not exceed 0.
+  elapsed 0.1 min  (2.5 ms/epoch)
+  Cz: epochs with < 4 IMFs: 1 (0.1%)
+      IMF1: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF2: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF3: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF4: epochs with < 2 EWT modes: 21 (1.3%)
+  F4: epochs with < 4 IMFs: 0 (0.0%)
+      IMF1: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF2: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF3: epochs with < 2 EWT modes: 0 (0.0%)
+      IMF4: epochs with < 2 EWT modes: 23 (1.4%)
+  NaN fraction in feature matrix: 0.33%   non-finite (Inf) entries: 0
+  columns entirely NaN: 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage2_Features\D3_MENDELEY_features.mat
+
+DONE. Send Stage2_Report.txt.
