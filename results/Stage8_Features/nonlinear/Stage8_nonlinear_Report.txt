@@ -1,0 +1,24 @@
+STAGE 8 - family "nonlinear"   2026-09-12 19:55:21
+features per channel (6): HiguchiFD, KatzFD, PetrosianFD, DFA, Hurst, LZC
+
+=== IEEE : 6568 epochs x 19 ch -> 114 features | 0.8 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\nonlinear\D1_IEEE_nonlinear.mat
+  top-5 subject-level |AUC|: O2_KatzFD 0.74, O2_LZC 0.73, O2_DFA 0.71, O2_HiguchiFD 0.71, F8_LZC 0.71
+
+=== TDBRAIN : 13204 epochs x 26 ch -> 156 features | 2.2 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\nonlinear\D2_TDBRAIN_nonlinear.mat
+  top-5 subject-level |AUC|: F3_KatzFD 0.68, F3_LZC 0.67, F7_LZC 0.67, T7_DFA 0.67, F7_KatzFD 0.67
+
+=== MENDELEY : 1669 epochs x 2 ch -> 12 features | 0.0 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\nonlinear\D3_MENDELEY_nonlinear.mat
+  top-5 subject-level |AUC|: F4_DFA 0.99, F4_KatzFD 0.98, F4_LZC 0.97, F4_HiguchiFD 0.97, Cz_DFA 0.94
+
+=== BALLADEER : 7134 epochs x 29 ch -> 174 features | 1.3 min | epochs with errors 0 | NaN 0.76% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\nonlinear\D4_BALLADEER_nonlinear.mat
+  top-5 subject-level |AUC|: P3_PetrosianFD 0.73, CP5_PetrosianFD 0.72, P7_PetrosianFD 0.71, C3_PetrosianFD 0.70, P4_PetrosianFD 0.69
+
+=== OSF : 8617 epochs x 56 ch -> 336 features | 2.3 min | epochs with errors 0 | NaN 0.00% | Inf 0
+  saved C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage8_Features\nonlinear\D5_OSF_nonlinear.mat
+  top-5 subject-level |AUC|: CSD36_LZC 0.75, CSD36_KatzFD 0.73, CSD40_Hurst 0.73, CSD44_HiguchiFD 0.72, CSD55_DFA 0.72
+
+DONE.
