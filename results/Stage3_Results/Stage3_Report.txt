@@ -1,0 +1,155 @@
+STAGE 3 - EVALUATION   2026-09-11 21:18:16
+repeats=3 outer=5 inner=3 | AO/GWO pop=20 iters=40 alpha=0.99 fitness-subsample=1500 | BH q=0.05
+TDBRAIN adults (>=18 y): ADHD 56, HC 179 (excluded 39 ADHD and 0 HC under 18)
+TDBRAIN matched: ADHD 56 (mean age 34.5, male 57%) vs HC 112 (mean age 34.6, male 57%)
+Cohort D1_IEEE                  subjects=121 (ADHD  61 / HC  60)  epochs= 6590  mean age ADHD NaN / HC NaN
+Cohort D2m_TDBRAIN_matched      subjects=168 (ADHD  56 / HC 112)  epochs= 9696  mean age ADHD 34.5 / HC 34.6
+Cohort D2a_TDBRAIN_alladults    subjects=235 (ADHD  56 / HC 179)  epochs=13572  mean age ADHD 34.5 / HC 40.3
+Cohort D3_MENDELEY              subjects= 79 (ADHD  37 / HC  42)  epochs= 1669  mean age ADHD NaN / HC NaN
+
+================================================================ D1_IEEE
+--- repeat 1
+   fold 1: AO=48 GWO=101 inter=10 -> after test=10
+   fold 2: AO=31 GWO=115 inter=12 -> after test=12
+   fold 3: AO=194 GWO=103 inter=62 -> after test=62
+   fold 4: AO=32 GWO=86 inter=14 -> after test=14
+   fold 5: AO=6 GWO=107 inter=2 (union used) -> after test=111
+   DT   epoch: ACC 51.75 SEN 53.03 SPE 50.40 F1 52.92 MCC 0.034 AUC 0.521 | subject: ACC 54.55 SEN 63.93 SPE 45.00 MCC 0.091 AUC 0.557
+   kNN  epoch: ACC 54.20 SEN 53.65 SPE 54.78 F1 54.51 MCC 0.084 AUC 0.558 | subject: ACC 65.29 SEN 63.93 SPE 66.67 MCC 0.306 AUC 0.654
+   SVM  epoch: ACC 54.93 SEN 68.99 SPE 40.22 F1 61.02 MCC 0.096 AUC 0.561 | subject: ACC 57.02 SEN 80.33 SPE 33.33 MCC 0.155 AUC 0.634
+   RF   epoch: ACC 55.20 SEN 58.01 SPE 52.27 F1 56.98 MCC 0.103 AUC 0.575 | subject: ACC 62.81 SEN 68.85 SPE 56.67 MCC 0.257 AUC 0.658
+--- repeat 2
+   fold 1: AO=11 GWO=95 inter=2 (union used) -> after test=8
+   fold 2: AO=121 GWO=107 inter=48 -> after test=6
+   fold 3: AO=158 GWO=86 inter=45 -> after test=45
+   fold 4: AO=3 GWO=119 inter=0 (union used) -> after test=6
+   fold 5: AO=276 GWO=93 inter=89 -> after test=20
+   DT   epoch: ACC 51.24 SEN 54.51 SPE 47.83 F1 53.35 MCC 0.023 AUC 0.517 | subject: ACC 54.55 SEN 68.85 SPE 40.00 MCC 0.092 AUC 0.554
+   kNN  epoch: ACC 52.15 SEN 56.77 SPE 47.33 F1 54.82 MCC 0.041 AUC 0.522 | subject: ACC 57.02 SEN 70.49 SPE 43.33 MCC 0.144 AUC 0.562
+   SVM  epoch: ACC 51.62 SEN 62.40 SPE 40.34 F1 56.88 MCC 0.028 AUC 0.513 | subject: ACC 57.85 SEN 80.33 SPE 35.00 MCC 0.172 AUC 0.560
+   RF   epoch: ACC 52.28 SEN 56.53 SPE 47.83 F1 54.78 MCC 0.044 AUC 0.531 | subject: ACC 57.02 SEN 68.85 SPE 45.00 MCC 0.143 AUC 0.583
+--- repeat 3
+   fold 1: AO=159 GWO=106 inter=67 -> after test=67
+   fold 2: AO=19 GWO=103 inter=5 (union used) -> after test=11
+   fold 3: AO=172 GWO=93 inter=51 -> after test=51
+   fold 4: AO=2 GWO=115 inter=1 (union used) -> after test=6
+   fold 5: AO=168 GWO=105 inter=67 -> after test=67
+   DT   epoch: ACC 51.40 SEN 53.15 SPE 49.57 F1 52.79 MCC 0.027 AUC 0.532 | subject: ACC 53.72 SEN 57.38 SPE 50.00 MCC 0.074 AUC 0.606
+   kNN  epoch: ACC 54.40 SEN 58.75 SPE 49.84 F1 56.86 MCC 0.086 AUC 0.560 | subject: ACC 58.68 SEN 68.85 SPE 48.33 MCC 0.176 AUC 0.631
+   SVM  epoch: ACC 54.54 SEN 66.20 SPE 42.33 F1 59.83 MCC 0.088 AUC 0.558 | subject: ACC 57.85 SEN 77.05 SPE 38.33 MCC 0.167 AUC 0.632
+   RF   epoch: ACC 54.64 SEN 61.13 SPE 47.86 F1 57.95 MCC 0.091 AUC 0.565 | subject: ACC 61.98 SEN 73.77 SPE 50.00 MCC 0.245 AUC 0.641
+
+================================================================ D2m_TDBRAIN_matched
+--- repeat 1
+   fold 1: AO=142 GWO=108 inter=48 -> after test=5
+   fold 2: AO=132 GWO=101 inter=41 -> after test=41
+   fold 3: AO=147 GWO=116 inter=58 -> after test=58
+   fold 4: AO=133 GWO=104 inter=44 -> after test=44
+   fold 5: AO=154 GWO=94 inter=44 -> after test=44
+   DT   epoch: ACC 61.30 SEN 31.22 SPE 76.29 F1 34.93 MCC 0.081 AUC 0.581 | subject: ACC 66.67 SEN 5.36 SPE 97.32 MCC 0.068 AUC 0.671
+   kNN  epoch: ACC 65.39 SEN 10.33 SPE 92.83 F1 16.56 MCC 0.054 AUC 0.582 | subject: ACC 66.67 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.639
+   SVM  epoch: ACC 66.70 SEN 0.00 SPE 99.94 F1 0.00 MCC -0.014 AUC 0.580 | subject: ACC 66.67 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.670
+   RF   epoch: ACC 65.22 SEN 14.85 SPE 90.33 F1 22.12 MCC 0.077 AUC 0.594 | subject: ACC 67.26 SEN 1.79 SPE 100.00 MCC 0.109 AUC 0.654
+--- repeat 2
+   fold 1: AO=17 GWO=119 inter=7 (union used) -> after test=20
+   fold 2: AO=157 GWO=98 inter=58 -> after test=58
+   fold 3: AO=181 GWO=108 inter=61 -> after test=61
+   fold 4: AO=183 GWO=132 inter=74 -> after test=74
+   fold 5: AO=81 GWO=97 inter=24 -> after test=24
+   DT   epoch: ACC 61.88 SEN 32.78 SPE 76.39 F1 36.39 MCC 0.098 AUC 0.594 | subject: ACC 69.05 SEN 7.14 SPE 100.00 MCC 0.221 AUC 0.726
+   kNN  epoch: ACC 65.89 SEN 12.28 SPE 92.61 F1 19.32 MCC 0.080 AUC 0.586 | subject: ACC 66.67 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.652
+   SVM  epoch: ACC 66.73 SEN 0.12 SPE 99.92 F1 0.25 MCC 0.007 AUC 0.603 | subject: ACC 66.67 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.713
+   RF   epoch: ACC 66.72 SEN 17.02 SPE 91.49 F1 25.39 MCC 0.126 AUC 0.636 | subject: ACC 67.26 SEN 1.79 SPE 100.00 MCC 0.109 AUC 0.727
+--- repeat 3
+   fold 1: AO=151 GWO=89 inter=48 -> after test=48
+   fold 2: AO=45 GWO=78 inter=10 -> after test=10
+   fold 3: AO=162 GWO=94 inter=53 -> after test=53
+   fold 4: AO=90 GWO=124 inter=43 -> after test=10
+   fold 5: AO=70 GWO=107 inter=30 -> after test=7
+   DT   epoch: ACC 60.04 SEN 33.80 SPE 73.11 F1 36.00 MCC 0.072 AUC 0.559 | subject: ACC 67.86 SEN 8.93 SPE 97.32 MCC 0.138 AUC 0.648
+   kNN  epoch: ACC 65.50 SEN 10.70 SPE 92.81 F1 17.10 MCC 0.060 AUC 0.575 | subject: ACC 66.67 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.633
+   SVM  epoch: ACC 66.74 SEN 0.00 SPE 100.00 F1 0.00 MCC 0.000 AUC 0.561 | subject: ACC 66.67 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.636
+   RF   epoch: ACC 65.34 SEN 15.84 SPE 90.00 F1 23.32 MCC 0.085 AUC 0.588 | subject: ACC 67.26 SEN 1.79 SPE 100.00 MCC 0.109 AUC 0.645
+
+================================================================ D2a_TDBRAIN_alladults
+--- repeat 1
+   fold 1: AO=48 GWO=93 inter=18 -> after test=18
+   fold 2: AO=125 GWO=112 inter=50 -> after test=5
+   fold 3: AO=2 GWO=87 inter=0 (union used) -> after test=18
+   fold 4: AO=18 GWO=103 inter=7 (union used) -> after test=43
+   fold 5: AO=266 GWO=112 inter=100 -> after test=25
+   DT   epoch: ACC 70.90 SEN 18.88 SPE 87.12 F1 23.57 MCC 0.073 AUC 0.598 | subject: ACC 76.17 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.703
+   kNN  epoch: ACC 75.89 SEN 2.29 SPE 98.83 F1 4.33 MCC 0.040 AUC 0.596 | subject: ACC 76.17 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.675
+   SVM  epoch: ACC 76.24 SEN 0.00 SPE 100.00 F1 0.00 MCC 0.000 AUC 0.552 | subject: ACC 76.17 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.678
+   RF   epoch: ACC 75.85 SEN 3.97 SPE 98.25 F1 7.24 MCC 0.063 AUC 0.612 | subject: ACC 76.17 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.687
+--- repeat 2
+   fold 1: AO=69 GWO=111 inter=26 -> after test=26
+   fold 2: AO=1 GWO=120 inter=1 (union used) -> after test=29
+   fold 3: AO=1 GWO=79 inter=0 (union used) -> after test=23
+   fold 4: AO=137 GWO=118 inter=52 -> after test=20
+   fold 5: AO=49 GWO=119 inter=21 -> after test=5
+   DT   epoch: ACC 70.59 SEN 19.26 SPE 86.60 F1 23.73 MCC 0.070 AUC 0.599 | subject: ACC 76.60 SEN 1.79 SPE 100.00 MCC 0.117 AUC 0.700
+   kNN  epoch: ACC 76.06 SEN 1.98 SPE 99.15 F1 3.79 MCC 0.046 AUC 0.594 | subject: ACC 76.17 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.662
+   SVM  epoch: ACC 76.24 SEN 0.00 SPE 100.00 F1 0.00 MCC 0.000 AUC 0.549 | subject: ACC 76.17 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.667
+   RF   epoch: ACC 75.92 SEN 4.31 SPE 98.24 F1 7.84 MCC 0.071 AUC 0.616 | subject: ACC 76.17 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.699
+--- repeat 3
+   fold 1: AO=65 GWO=120 inter=28 -> after test=28
+   fold 2: AO=234 GWO=105 inter=81 -> after test=39
+   fold 3: AO=1 GWO=95 inter=0 (union used) -> after test=12
+   fold 4: AO=4 GWO=99 inter=2 (union used) -> after test=5
+   fold 5: AO=255 GWO=107 inter=89 -> after test=26
+   DT   epoch: ACC 70.19 SEN 18.82 SPE 86.20 F1 23.08 MCC 0.060 AUC 0.578 | subject: ACC 75.74 SEN 0.00 SPE 99.44 MCC -0.037 AUC 0.660
+   kNN  epoch: ACC 75.62 SEN 1.58 SPE 98.70 F1 2.99 MCC 0.010 AUC 0.582 | subject: ACC 76.17 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.639
+   SVM  epoch: ACC 76.24 SEN 0.00 SPE 100.00 F1 0.00 MCC 0.000 AUC 0.536 | subject: ACC 76.17 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.631
+   RF   epoch: ACC 75.46 SEN 3.69 SPE 97.83 F1 6.67 MCC 0.041 AUC 0.601 | subject: ACC 76.17 SEN 0.00 SPE 100.00 MCC 0.000 AUC 0.668
+
+================================================================ D3_MENDELEY
+--- repeat 1
+   fold 1: AO=49 GWO=81 inter=16 -> after test=13
+   fold 2: AO=217 GWO=71 inter=55 -> after test=41
+   fold 3: AO=2 GWO=66 inter=2 (union used) -> after test=50
+   fold 4: AO=131 GWO=76 inter=32 -> after test=22
+   fold 5: AO=10 GWO=109 inter=5 (union used) -> after test=91
+   DT   epoch: ACC 90.23 SEN 90.92 SPE 89.63 F1 89.72 MCC 0.804 AUC 0.932 | subject: ACC 97.47 SEN 97.30 SPE 97.62 MCC 0.949 AUC 0.991
+   kNN  epoch: ACC 89.10 SEN 88.87 SPE 89.29 F1 88.42 MCC 0.781 AUC 0.947 | subject: ACC 96.20 SEN 94.59 SPE 97.62 MCC 0.924 AUC 0.986
+   SVM  epoch: ACC 89.87 SEN 89.39 SPE 90.30 F1 89.22 MCC 0.797 AUC 0.953 | subject: ACC 94.94 SEN 91.89 SPE 97.62 MCC 0.899 AUC 0.991
+   RF   epoch: ACC 90.83 SEN 90.28 SPE 91.32 F1 90.22 MCC 0.816 AUC 0.952 | subject: ACC 96.20 SEN 97.30 SPE 95.24 MCC 0.924 AUC 0.988
+--- repeat 2
+   fold 1: AO=46 GWO=70 inter=14 -> after test=11
+   fold 2: AO=68 GWO=87 inter=26 -> after test=24
+   fold 3: AO=117 GWO=67 inter=31 -> after test=26
+   fold 4: AO=44 GWO=92 inter=17 -> after test=10
+   fold 5: AO=9 GWO=90 inter=5 (union used) -> after test=73
+   DT   epoch: ACC 88.38 SEN 89.51 SPE 87.37 F1 87.83 MCC 0.768 AUC 0.914 | subject: ACC 93.67 SEN 91.89 SPE 95.24 MCC 0.873 AUC 0.983
+   kNN  epoch: ACC 90.35 SEN 90.15 SPE 90.53 F1 89.75 MCC 0.806 AUC 0.946 | subject: ACC 94.94 SEN 94.59 SPE 95.24 MCC 0.898 AUC 0.988
+   SVM  epoch: ACC 88.86 SEN 88.75 SPE 88.95 F1 88.18 MCC 0.776 AUC 0.943 | subject: ACC 93.67 SEN 94.59 SPE 92.86 MCC 0.873 AUC 0.988
+   RF   epoch: ACC 90.47 SEN 90.92 SPE 90.08 F1 89.94 MCC 0.809 AUC 0.950 | subject: ACC 94.94 SEN 94.59 SPE 95.24 MCC 0.898 AUC 0.988
+--- repeat 3
+   fold 1: AO=11 GWO=109 inter=6 (union used) -> after test=78
+   fold 2: AO=1 GWO=96 inter=1 (union used) -> after test=68
+   fold 3: AO=86 GWO=98 inter=27 -> after test=21
+   fold 4: AO=3 GWO=72 inter=0 (union used) -> after test=58
+   fold 5: AO=210 GWO=72 inter=52 -> after test=41
+   DT   epoch: ACC 88.80 SEN 88.49 SPE 89.06 F1 88.10 MCC 0.775 AUC 0.913 | subject: ACC 93.67 SEN 94.59 SPE 92.86 MCC 0.873 AUC 0.986
+   kNN  epoch: ACC 88.08 SEN 88.62 SPE 87.60 F1 87.44 MCC 0.761 AUC 0.943 | subject: ACC 94.94 SEN 94.59 SPE 95.24 MCC 0.898 AUC 0.983
+   SVM  epoch: ACC 88.92 SEN 88.49 SPE 89.29 F1 88.21 MCC 0.778 AUC 0.944 | subject: ACC 93.67 SEN 91.89 SPE 95.24 MCC 0.873 AUC 0.979
+   RF   epoch: ACC 91.19 SEN 91.05 SPE 91.32 F1 90.64 MCC 0.823 AUC 0.950 | subject: ACC 93.67 SEN 94.59 SPE 92.86 MCC 0.873 AUC 0.986
+
+================================================================ CROSS-COHORT TRANSFER (RF)
+  D1_IEEE                  selected 47 features for transfer
+  D2m_TDBRAIN_matched      selected 14 features for transfer
+  D3_MENDELEY              selected 49 features for transfer
+  train D2m_TDBRAIN_matched      -> test D3_MENDELEY              : epoch ACC 66.87 AUC 0.800 MCC 0.356 | subject ACC 68.35 AUC 0.943 MCC 0.428
+  train D3_MENDELEY              -> test D2m_TDBRAIN_matched      : epoch ACC 59.85 AUC 0.608 MCC 0.142 | subject ACC 64.29 AUC 0.642 MCC 0.218
+  train D2m_TDBRAIN_matched      -> test D1_IEEE                  : epoch ACC 47.01 AUC 0.459 MCC -0.062 | subject ACC 48.76 AUC 0.426 MCC -0.028
+  train D3_MENDELEY              -> test D1_IEEE                  : epoch ACC 47.80 AUC 0.411 MCC -0.083 | subject ACC 48.76 AUC 0.366 MCC -0.064
+  train D1_IEEE                  -> test D3_MENDELEY              : epoch ACC 38.53 AUC 0.376 MCC -0.224 | subject ACC 34.18 AUC 0.280 MCC -0.362
+  train D1_IEEE                  -> test D2m_TDBRAIN_matched      : epoch ACC 43.10 AUC 0.518 MCC 0.010 | subject ACC 32.74 AUC 0.539 MCC -0.105
+
+================================================================ TABLES (mean +/- sd over 3 repeats)
+  D1_IEEE: most frequently selected features (of 15 folds): F4_IMF2_W1_TMS(7), Cz_IMF1_W1_CEM(5), Cz_IMF1_W1_TMS(5), Cz_IMF1_W2_PDD(5), Cz_IMF1_W2_OAM(5), Cz_IMF2_W1_SDD(5), Cz_IMF2_W2_TMS(5), Cz_IMF4_W2_BDI(5), F4_IMF2_W1_ISM(5), F4_IMF2_W1_BDI(5), Cz_IMF1_W2_ICA(4), Cz_IMF1_W2_IAM(4), Cz_IMF1_W2_TMS(4), Cz_IMF1_W2_SAM(4), Cz_IMF1_W2_TBI(4)
+  D2m_TDBRAIN_matched: most frequently selected features (of 15 folds): Cz_IMF2_W1_SAM(8), Cz_IMF2_W1_OTS(8), Cz_IMF1_W1_IAM(7), Cz_IMF2_W1_TPS(7), Cz_IMF3_W2_TTI(7), Cz_IMF4_W2_ISM(7), Cz_IMF1_W1_SDD(6), Cz_IMF1_W1_ECM(6), Cz_IMF2_W1_CEM(6), Cz_IMF2_W2_IAM(6), Cz_IMF2_W2_OTS(6), Cz_IMF2_W2_TTI(6), Cz_IMF3_W2_OTS(6), Cz_IMF3_W2_SCI(6), Cz_IMF4_W2_TTI(6)
+  D2a_TDBRAIN_alladults: most frequently selected features (of 15 folds): F4_IMF1_W1_BDI(6), F4_IMF2_W1_OTS(6), F4_IMF3_W2_SAM(6), F4_IMF4_W1_SAM(6), Cz_IMF1_W1_BDI(5), Cz_IMF3_W2_SAM(5), F4_IMF3_W1_IAM(5), F4_IMF3_W2_ICA(5), Cz_IMF1_W1_CEM(4), Cz_IMF1_W1_TMS(4), Cz_IMF1_W1_TBI(4), Cz_IMF2_W1_ISM(4), Cz_IMF3_W1_RDA(4), Cz_IMF3_W2_IAM(4), F4_IMF1_W1_OTS(4)
+  D3_MENDELEY: most frequently selected features (of 15 folds): F4_IMF1_W1_PDD(10), F4_IMF1_W2_ISM(10), F4_IMF1_W1_CEM(8), F4_IMF1_W1_TPS(8), F4_IMF1_W1_ISM(8), F4_IMF1_W1_IAM(8), F4_IMF1_W1_RDA(8), F4_IMF1_W1_OTS(8), F4_IMF1_W1_OAM(8), F4_IMF1_W1_DEM(8), F4_IMF1_W2_PDD(8), F4_IMF1_W2_RDA(8), Cz_IMF3_W1_SCI(7), F4_IMF1_W2_IAM(7), F4_IMF1_W2_OCM(7)
+
+DONE. Tables in C:\Users\Admin\Documents\WROK_WORK_WORK\Next_phase_Mental_Disorders\3_Problem_3_ADHD_ThreeDatasets+Paper\Stage3_Results. Send Stage3_Report.txt and the CSV files.
